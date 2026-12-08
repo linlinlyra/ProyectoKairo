@@ -1,0 +1,84 @@
+{
+  "semilla": 4080,
+  "episodio": 20,
+  "mundo": "arena_2x2",
+  "resolucion_m": 0.05,
+  "robot": {
+    "nombre": "Kairo",
+    "x": -0.307,
+    "y": -0.825,
+    "z": 0.1,
+    "yaw_rad": -1.18782
+  },
+  "meta": {
+    "x": 0.41,
+    "y": 0.624
+  },
+  "obstaculos": [
+    {
+      "nombre": "cilindro_01",
+      "x": 0.536,
+      "y": -0.282,
+      "z": 0.125
+    },
+    {
+      "nombre": "cilindro_02",
+      "x": -0.867,
+      "y": -0.748,
+      "z": 0.125
+    },
+    {
+      "nombre": "cilindro_03",
+      "x": -0.185,
+      "y": 0.655,
+      "z": 0.125
+    },
+    {
+      "nombre": "cilindro_04",
+      "x": -0.424,
+      "y": 0.005,
+      "z": 0.125
+    },
+    {
+      "nombre": "cilindro_05",
+      "x": 0.073,
+      "y": -0.772,
+      "z": 0.125
+    },
+    {
+      "nombre": "cilindro_06",
+      "x": -0.815,
+      "y": -0.244,
+      "z": 0.125
+    }
+  ],
+  "verificacion": "Conectividad aproximada en rejilla 0.05 m, obstaculos inflados",
+  "intentos": 1,
+  "estado": "listo",
+  "aplicado_en_gazebo": true,
+  "ejecucion_id": "861d09ef0dac4558991e60146cd96f15",
+  "fecha_utc": "2026-11-08T17:44:26.139293+00:00",
+  "odom_en_mundo": {
+    "frame_id": "odom",
+    "x": 3.531985706736429,
+    "y": -3.820012642111938,
+    "yaw_rad": 0.40531909481147266
+  },
+  "robot_medido": {
+    "x": -0.307127263957702,
+    "y": -0.8247928324780679,
+    "yaw_rad": -1.1878159901004304
+  },
+  "odom_al_inicio": {
+    "x": -2.3470038887630755,
+    "y": 4.2663453746627304,
+    "yaw_rad": -1.593135084911903
+  },
+  "velocidad_inicial": {
+    "v_m_s": 0.0,
+    "w_rad_s": 0.0
+  },
+  "inicio_sim_ns": 265876000000,
+  "publicar_desde_ns": 265876000000,
+  "sensores": "Sensores reiniciados; seed=42"
+}

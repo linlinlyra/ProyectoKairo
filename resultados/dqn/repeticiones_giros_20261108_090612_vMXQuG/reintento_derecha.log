@@ -1,0 +1,5 @@
+ROS_DOMAIN_ID=154 GZ_PARTITION=kairo_movimientos_344
+[INFO] [1794147285.796790693] [gestor_episodios]: Deteniendo Kairo y bloqueando el accionamiento
+[INFO] [1794147294.185676649] [gestor_episodios]: Episodio listo: /mnt/c/ProyectoKairo/resultados/dqn/repeticiones_giros_20261108_090612_vMXQuG/repeticion_3_derecha_reintento_1/cerrado_derecha/escenario_actual.json
+{"ensayo": "cerrado_derecha", "v_orden_m_s": 0.05, "w_orden_rad_s": -1.2, "duracion_orden_s": 3.0, "muestras": 40, "error_pos_final_m": 0.11471932222261058, "error_yaw_final_rad": 0.883020986158549, "real_v_proyectada_m_s": 0.01727646123694512, "real_rapidez_trayectoria_m_s": 0.060047771641384334, "real_w_rad_s": -1.0262614715033826, "odom_w_rad_s": -1.200899559823188, "odom_v_media_m_s": 0.05000000000334352}
+Resultados: /mnt/c/ProyectoKairo/resultados/dqn/repeticiones_giros_20261108_090612_vMXQuG/repeticion_3_derecha_reintento_1

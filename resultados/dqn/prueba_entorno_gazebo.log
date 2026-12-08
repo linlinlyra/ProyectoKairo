@@ -1,0 +1,20 @@
+Lote: /mnt/c/ProyectoKairo/resultados/dqn/entorno_gazebo_20261108_103109_20IlcJ
+test_recompensa_y_prioridad_terminal (test_entorno_gazebo.TestContrato.test_recompensa_y_prioridad_terminal) ... ok
+test_warm_start_conserva_q_y_replay_nuevo (test_entorno_gazebo.TestContrato.test_warm_start_conserva_q_y_replay_nuevo) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 3.278s
+
+OK
+[INFO] [1794151892.164246536] [gestor_episodios]: Deteniendo Kairo y bloqueando el accionamiento
+[INFO] [1794151896.304036138] [gestor_episodios]: Episodio listo: /mnt/c/ProyectoKairo/resultados/dqn/entorno_gazebo_20261108_103109_20IlcJ/episodios/escenario_actual.json
+[INFO] [1794151900.653525620] [gestor_episodios]: Deteniendo Kairo y bloqueando el accionamiento
+[INFO] [1794151903.836835037] [gestor_episodios]: Episodio listo: /mnt/c/ProyectoKairo/resultados/dqn/entorno_gazebo_20261108_103109_20IlcJ/episodios/escenario_actual.json
+Traceback (most recent call last):
+  File "/mnt/c/ProyectoKairo/scripts/verificar_entorno_gazebo.py", line 73, in <module>
+    main()
+    ~~~~^^
+  File "/mnt/c/ProyectoKairo/scripts/verificar_entorno_gazebo.py", line 52, in main
+    assert terminated and not truncated and goal['resultado'] == 'meta', goal
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: {'ejecucion_id': 'ddbae2d8241242dfbaaf605e942d3552', 'scan_ns': 3800000000, 'edad_scan_s': 0.053000000000000005, 'pose_real': [0.007493993808871199, 3.3136892449531233e-10, 2.742819398648277e-08], 'pose_odom_mundo': [0.009362846701418839, 4.763076565106328e-11, -6.958363837778003e-10], 'distancia_meta_m': 0.1525060061911288, 'min_centro_m': 0.7152909092903137, 'distancias_m': [1.032889985119315, 1.08022221426878, 0.7422147783562492, 1.0857515569929024, 1.0139949504532546], 'pasos': 1, 'tiempo_simulado_s': 0.2, 'longitud_trayectoria_m': 0.008073897941290152, 'resultado': None, 'exito': False, 'colision': False, 'fuente_observacion': 'scan y odometría; sin pose real en la entrada de la red', 'recompensa_componentes': {'terminal': 0.0, 'paso': -0.05, 'progreso': 0.16147795882578586, 'cercania_frontal': 0.0}, 'avance_fisica_s': 0.2}

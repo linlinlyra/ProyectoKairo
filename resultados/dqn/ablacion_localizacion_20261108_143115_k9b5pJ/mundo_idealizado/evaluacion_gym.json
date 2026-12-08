@@ -1,0 +1,33 @@
+{
+  "semilla": 4070,
+  "episodios": [
+    {
+      "episodio": 1,
+      "resultado": "meta",
+      "recompensa": 113.52431234322775,
+      "pasos": 28,
+      "tiempo_simulado_s": 5.6000000000000005,
+      "longitud_m": 0.7800000000000005
+    },
+    {
+      "episodio": 2,
+      "resultado": "meta",
+      "recompensa": 117.27456576725135,
+      "pasos": 35,
+      "tiempo_simulado_s": 7.0,
+      "longitud_m": 0.9900000000000007
+    },
+    {
+      "episodio": 3,
+      "resultado": "meta",
+      "recompensa": 119.46978898479455,
+      "pasos": 43,
+      "tiempo_simulado_s": 8.6,
+      "longitud_m": 1.1500000000000008
+    }
+  ],
+  "tasa_exito": 1.0,
+  "colisiones": 0,
+  "tiempos_agotados": 0,
+  "recompensa_media": 116.75622236509122
+}

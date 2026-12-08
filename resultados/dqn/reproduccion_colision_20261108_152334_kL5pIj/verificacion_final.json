@@ -1,0 +1,42 @@
+{
+  "repeticiones": [
+    {
+      "repeticion": 1,
+      "geometria_igual_a_colision_anterior": true,
+      "resultado": "meta",
+      "valido": true,
+      "robot_medido": {
+        "x": -0.4219935209196839,
+        "y": 0.3923121459036764,
+        "yaw_rad": -1.591550000624747
+      }
+    },
+    {
+      "repeticion": 2,
+      "geometria_igual_a_colision_anterior": true,
+      "resultado": "meta",
+      "valido": true,
+      "robot_medido": {
+        "x": -0.4219971381422667,
+        "y": 0.392137871923839,
+        "yaw_rad": -1.5915500004565024
+      }
+    },
+    {
+      "repeticion": 3,
+      "geometria_igual_a_colision_anterior": true,
+      "resultado": "meta",
+      "valido": true,
+      "robot_medido": {
+        "x": -0.4219967110384968,
+        "y": 0.3921585058041539,
+        "yaw_rad": -1.5915500072474051
+      }
+    }
+  ],
+  "politica_sin_cambios": true,
+  "modelo_sin_cambios": true,
+  "mundo_sin_cambios": true,
+  "tests_calculo_velocidad": 3,
+  "colision_reproducida": false
+}

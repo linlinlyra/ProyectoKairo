@@ -1,0 +1,328 @@
+{
+  "tipo": "Prueba funcional sint\u00e9tica; no evaluaci\u00f3n de \u00e9xito ni entrenamiento.",
+  "acciones": [
+    {
+      "accion": 0,
+      "wall_s": 0.5279862749999964,
+      "recompensa": -0.006569888350375044,
+      "ejecucion_id": "6ce3ad5fdcb4464c82c522bab6f7e26f",
+      "scan_ns": 1400000000,
+      "edad_scan_s": 0.128,
+      "pose_real": [
+        0.002646933655667393,
+        2.582065348733985e-08,
+        -9.66427509484307e-09
+      ],
+      "pose_odom_mundo": [
+        0.002750339476763381,
+        -1.666966495756043e-11,
+        -4.170264256684699e-10
+      ],
+      "distancia_meta_m": 0.7789933632902939,
+      "min_centro_m": 0.7252419643402099,
+      "distancias_m": [
+        1.0316064625314652,
+        1.0658203627743486,
+        0.7638738618109293,
+        1.077846244280984,
+        1.0346411445295944
+      ],
+      "pasos": 1,
+      "tiempo_simulado_s": 0.2,
+      "longitud_trayectoria_m": 0.0028492439017393247,
+      "resultado": null,
+      "exito": false,
+      "colision": false,
+      "fuente_observacion": "scan y odometr\u00eda; sin pose real en la entrada de la red",
+      "recompensa_componentes": {
+        "terminal": 0.0,
+        "paso": -0.05,
+        "progreso": 0.04343011164962496,
+        "cercania_frontal": 0.0
+      },
+      "avance_fisica_s": 0.2
+    },
+    {
+      "accion": 1,
+      "wall_s": 0.5256713120000001,
+      "recompensa": 0.24666121408829184,
+      "ejecucion_id": "6ce3ad5fdcb4464c82c522bab6f7e26f",
+      "scan_ns": 1600000000,
+      "edad_scan_s": 0.128,
+      "pose_real": [
+        0.022123262361468676,
+        5.558559182409744e-07,
+        0.0002981491802465637
+      ],
+      "pose_odom_mundo": [
+        0.03004659607418454,
+        0.00021657390841668732,
+        0.03799999947661633
+      ],
+      "distancia_meta_m": 0.7641603025858793,
+      "min_centro_m": 0.6999746017456054,
+      "distancias_m": [
+        1.0327477257133397,
+        1.0779198683827302,
+        0.7289362153484925,
+        1.1004103949761912,
+        1.0272913604708014
+      ],
+      "pasos": 2,
+      "tiempo_simulado_s": 0.4,
+      "longitud_trayectoria_m": 0.022325572619872433,
+      "resultado": null,
+      "exito": false,
+      "colision": false,
+      "fuente_observacion": "scan y odometr\u00eda; sin pose real en la entrada de la red",
+      "recompensa_componentes": {
+        "terminal": 0.0,
+        "paso": -0.05,
+        "progreso": 0.2966612140882918,
+        "cercania_frontal": 0.0
+      },
+      "avance_fisica_s": 0.2
+    },
+    {
+      "accion": 2,
+      "wall_s": 0.5333892789999979,
+      "recompensa": 0.3652949906486203,
+      "ejecucion_id": "6ce3ad5fdcb4464c82c522bab6f7e26f",
+      "scan_ns": 1800000000,
+      "edad_scan_s": 0.128,
+      "pose_real": [
+        0.049788932983279015,
+        9.527904613292933e-05,
+        0.033102224973633056
+      ],
+      "pose_odom_mundo": [
+        0.052357853936955356,
+        0.002049886533371735,
+        0.1911999991942123
+      ],
+      "distancia_meta_m": 0.7433955530534483,
+      "min_centro_m": 0.6781325170235468,
+      "distancias_m": [
+        1.019216834309596,
+        1.0430056408610275,
+        0.6962486572025016,
+        1.1046868812157238,
+        1.0345749572199474
+      ],
+      "pasos": 3,
+      "tiempo_simulado_s": 0.6000000000000001,
+      "longitud_trayectoria_m": 0.0499918989143625,
+      "resultado": null,
+      "exito": false,
+      "colision": false,
+      "fuente_observacion": "scan y odometr\u00eda; sin pose real en la entrada de la red",
+      "recompensa_componentes": {
+        "terminal": 0.0,
+        "paso": -0.05,
+        "progreso": 0.4152949906486203,
+        "cercania_frontal": 0.0
+      },
+      "avance_fisica_s": 0.2
+    },
+    {
+      "accion": 3,
+      "wall_s": 0.5703155109999969,
+      "recompensa": 0.012723022333153186,
+      "ejecucion_id": "6ce3ad5fdcb4464c82c522bab6f7e26f",
+      "scan_ns": 2000000000,
+      "edad_scan_s": 0.128,
+      "pose_real": [
+        0.05334000022245633,
+        0.0008539023501926617,
+        0.09587255578938131
+      ],
+      "pose_odom_mundo": [
+        0.06472275852429492,
+        0.005780490601489674,
+        0.30199999912114245
+      ],
+      "distancia_meta_m": 0.7402594019367906,
+      "min_centro_m": 0.6744096158899954,
+      "distancias_m": [
+        1.0357307535406144,
+        1.0398643088920179,
+        0.6995364962746862,
+        1.0535260652672556,
+        1.0629926528761153
+      ],
+      "pasos": 4,
+      "tiempo_simulado_s": 0.8,
+      "longitud_trayectoria_m": 0.053886571637210175,
+      "resultado": null,
+      "exito": false,
+      "colision": false,
+      "fuente_observacion": "scan y odometr\u00eda; sin pose real en la entrada de la red",
+      "recompensa_componentes": {
+        "terminal": 0.0,
+        "paso": -0.05,
+        "progreso": 0.06272302233315319,
+        "cercania_frontal": 0.0
+      },
+      "avance_fisica_s": 0.2
+    },
+    {
+      "accion": 4,
+      "wall_s": 0.5934718390000029,
+      "recompensa": 0.3865831295647471,
+      "ejecucion_id": "6ce3ad5fdcb4464c82c522bab6f7e26f",
+      "scan_ns": 2200000000,
+      "edad_scan_s": 0.128,
+      "pose_real": [
+        0.07911147087408951,
+        0.00520998614090583,
+        0.13440573943606646
+      ],
+      "pose_odom_mundo": [
+        0.086104359363681,
+        0.011411585302702039,
+        0.1487999994366382
+      ],
+      "distancia_meta_m": 0.7184302454585533,
+      "min_centro_m": 0.6488406843994174,
+      "distancias_m": [
+        0.9967846323034348,
+        1.0181583125269535,
+        0.6725029247342752,
+        1.025249339933182,
+        1.0727648363170124
+      ],
+      "pasos": 5,
+      "tiempo_simulado_s": 1.0,
+      "longitud_trayectoria_m": 0.08004122964095438,
+      "resultado": null,
+      "exito": false,
+      "colision": false,
+      "fuente_observacion": "scan y odometr\u00eda; sin pose real en la entrada de la red",
+      "recompensa_componentes": {
+        "terminal": 0.0,
+        "paso": -0.05,
+        "progreso": 0.4365831295647471,
+        "cercania_frontal": 0.0
+      },
+      "avance_fisica_s": 0.2
+    }
+  ],
+  "meta": {
+    "ejecucion_id": "aea96bfb34f148538d588277979d6f41",
+    "scan_ns": 3600000000,
+    "edad_scan_s": 0.161,
+    "pose_real": [
+      0.0320914035478888,
+      7.808752976707801e-09,
+      3.383040164131706e-08
+    ],
+    "pose_odom_mundo": [
+      0.02518485717192932,
+      2.5536379261170694e-10,
+      5.95663947973643e-10
+    ],
+    "distancia_meta_m": 0.12790859645211144,
+    "min_centro_m": 0.7016739301681518,
+    "distancias_m": [
+      1.013965202638604,
+      1.082101453102162,
+      0.7423142239662635,
+      1.0786331577413864,
+      1.0140736369447696
+    ],
+    "pasos": 2,
+    "tiempo_simulado_s": 0.4,
+    "longitud_trayectoria_m": 0.03297764325512291,
+    "resultado": "meta",
+    "exito": true,
+    "colision": false,
+    "fuente_observacion": "scan y odometr\u00eda; sin pose real en la entrada de la red",
+    "recompensa_componentes": {
+      "terminal": 100.0,
+      "paso": -0.05,
+      "progreso": 0.6528364619306926,
+      "cercania_frontal": 0.0
+    },
+    "avance_fisica_s": 0.2
+  },
+  "colision": {
+    "ejecucion_id": "ae2c02e153834e259d1029e59dad6405",
+    "scan_ns": 5200000000,
+    "edad_scan_s": 0.17500000000000002,
+    "pose_real": [
+      0.02239240733198664,
+      -8.542099944641962e-09,
+      3.2627744618824335e-08
+    ],
+    "pose_odom_mundo": [
+      0.023053409057827014,
+      5.355066043377654e-11,
+      -8.4139897871514e-10
+    ],
+    "distancia_meta_m": 0.7639571582555121,
+    "min_centro_m": 0.11845851469039917,
+    "distancias_m": [
+      1.0219588360671044,
+      1.1039460726496344,
+      0.15208451865521258,
+      1.0748802460923677,
+      1.0195600812298782
+    ],
+    "pasos": 2,
+    "tiempo_simulado_s": 0.4,
+    "longitud_trayectoria_m": 0.02312909360737558,
+    "resultado": "colision",
+    "exito": false,
+    "colision": true,
+    "fuente_observacion": "scan y odometr\u00eda; sin pose real en la entrada de la red",
+    "recompensa_componentes": {
+      "terminal": -150.0,
+      "paso": -0.05,
+      "progreso": 0.3447131551720295,
+      "cercania_frontal": -0.2
+    },
+    "avance_fisica_s": 0.2
+  },
+  "limite_contador_sintetico": {
+    "ejecucion_id": "75c5312195d64ea98159c722c34c019b",
+    "scan_ns": 6800000000,
+    "edad_scan_s": 0.02,
+    "pose_real": [
+      0.015637304369800917,
+      -6.554025838497662e-09,
+      3.252697334855858e-08
+    ],
+    "pose_odom_mundo": [
+      0.016133208764581634,
+      5.139742624560295e-11,
+      -1.125716516359737e-09
+    ],
+    "distancia_meta_m": 0.7690772175784553,
+    "min_centro_m": 0.7107390813827514,
+    "distancias_m": [
+      1.0317185876393604,
+      1.0682162819186884,
+      0.7450334339643083,
+      1.0924648607276433,
+      1.0205862711317977
+    ],
+    "pasos": 300,
+    "tiempo_simulado_s": 60.0,
+    "longitud_trayectoria_m": 0.01627119011476644,
+    "resultado": "tiempo_agotado",
+    "exito": false,
+    "colision": false,
+    "fuente_observacion": "scan y odometr\u00eda; sin pose real en la entrada de la red",
+    "recompensa_componentes": {
+      "terminal": 0.0,
+      "paso": -0.05,
+      "progreso": 0.24869639700881185,
+      "cercania_frontal": 0.0
+    },
+    "avance_fisica_s": 0.2
+  },
+  "transiciones_replay": 5,
+  "actualizaciones_optimizador": 0,
+  "episodio_origen_pesos": 1000,
+  "reinicios_distintos": 4
+}

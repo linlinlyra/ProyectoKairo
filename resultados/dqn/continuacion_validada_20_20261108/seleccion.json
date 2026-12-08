@@ -1,0 +1,9 @@
+{
+  "episodio_seleccionado": 0,
+  "metas_validacion": 2,
+  "episodios_validacion": 3,
+  "sha256_politica_mejor": "c21992cdc5ab3124eb135ade60e1f69f59c3e3b1c787179a3e1fa2d52e0fc128",
+  "regla": "Mayor n\u00famero de metas; los empates conservan el checkpoint m\u00e1s antiguo.",
+  "es_referencia_inicial": true,
+  "alcance": "Selecci\u00f3n sobre validaci\u00f3n de 3 escenarios, no prueba formal de 20 episodios."
+}

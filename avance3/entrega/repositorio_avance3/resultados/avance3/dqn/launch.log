@@ -1,0 +1,185 @@
+[INFO] [launch]: All log files can be found below /home/lyralin/.ros/log/2026-12-05-08-48-40-248571-DESKTOP-7BR5VU3-496
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [gz-1]: process started with pid [519]
+[INFO] [parameter_bridge-2]: process started with pid [520]
+[INFO] [emulador_sensores-3]: process started with pid [521]
+[INFO] [estado-4]: process started with pid [523]
+[INFO] [monitor_episodios-5]: process started with pid [524]
+[INFO] [agente_dqn-6]: process started with pid [528]
+[parameter_bridge-2] [INFO] [1796478521.161296207] [kairo_bridge]: Creating ROS->GZ service bridge [/world/arena_2x2/control (ros_gz_interfaces/srv/ControlWorld -> /)]
+[parameter_bridge-2] [INFO] [1796478521.209360774] [kairo_bridge]: Creating ROS->GZ service bridge [/world/arena_2x2/set_pose/blocking (ros_gz_interfaces/srv/SetEntityPose -> /)]
+[parameter_bridge-2] [INFO] [1796478522.180560681] [kairo_bridge]: Creating GZ->ROS Bridge: [/scan (gz.msgs.LaserScan) -> /scan (sensor_msgs/msg/LaserScan)] (Lazy 0)
+[parameter_bridge-2] [INFO] [1796478522.237358669] [kairo_bridge]: Creating GZ->ROS Bridge: [/odom (gz.msgs.Odometry) -> /odom (nav_msgs/msg/Odometry)] (Lazy 0)
+[parameter_bridge-2] [INFO] [1796478522.251704457] [kairo_bridge]: Creating ROS->GZ Bridge: [/cmd_vel (geometry_msgs/msg/Twist) -> /cmd_vel (gz.msgs.Twist)] (Lazy 0)
+[parameter_bridge-2] [INFO] [1796478522.261409392] [kairo_bridge]: Creating GZ->ROS Bridge: [/world/arena_2x2/clock (gz.msgs.Clock) -> /clock (rosgraph_msgs/msg/Clock)] (Lazy 0)
+[parameter_bridge-2] [INFO] [1796478522.273054750] [kairo_bridge]: Creating GZ->ROS Bridge: [/kairo/poses_mundo (gz.msgs.Pose_V) -> /kairo/poses_mundo (tf2_msgs/msg/TFMessage)] (Lazy 0)
+[parameter_bridge-2] [INFO] [1796478522.291327944] [kairo_bridge]: Creating ROS->GZ Bridge: [/model/Kairo/enable (std_msgs/msg/Bool) -> /model/Kairo/enable (gz.msgs.Boolean)] (Lazy 0)
+[gz-1] [1;33mWarning [Utils.cc:132][0m [/sdf/model[@name="turtlebot3_burger"]/link[@name="base_scan"]/sensor[@name="hls_lfcd_lds"]/gz_frame_id:/mnt/c/ProyectoKairo/modelos/kairo_burger_wsl/model.sdf:L133]: XML Element[gz_frame_id], child of element[sensor], not defined in SDF. Copying[gz_frame_id] as children of [sensor].
+[agente_dqn-6] [INFO] [1796478523.550199739] [agente_dqn]: Política cargada: /mnt/c/ProyectoKairo/modelos/dqn/politica.npz; episodio de entrenamiento 1000
+[estado-4] [INFO] [1796478523.649335243] [estado_kairo]: Esperando escenario válido: [Errno 2] No such file or directory: '/mnt/c/ProyectoKairo/resultados/avance3/dqn/simulacion/escenario_actual.json'
+[estado-4] [INFO] [1796478523.680232980] [estado_kairo]: Estado a 5 Hz; escenario: /mnt/c/ProyectoKairo/resultados/avance3/dqn/simulacion/escenario_actual.json
+[emulador_sensores-3] [INFO] [1796478524.338289544] [emulador_sensores]: Cinco Range a 5 Hz; ángulos: +70, +35, 0, -35, -70 grados
+[gz-1] [1;33mWarning [Utils.cc:132][0m [/sdf/model[@name="turtlebot3_burger"]/link[@name="base_scan"]/sensor[@name="hls_lfcd_lds"]/gz_frame_id:/mnt/c/ProyectoKairo/modelos/kairo_burger_wsl/model.sdf:L133]: XML Element[gz_frame_id], child of element[sensor], not defined in SDF. Copying[gz_frame_id] as children of [sensor].
+[monitor_episodios-5] [INFO] [1796478524.643137063] [monitor_episodios]: Monitor listo; esperando episodios en /mnt/c/ProyectoKairo/resultados/avance3/dqn/simulacion/escenario_actual.json
+[parameter_bridge-2] [INFO] [1796478524.811344015] [kairo_bridge]: Passing message from ROS std_msgs/msg/Bool to Gazebo gz.msgs.Boolean (showing msg only once per type)
+[parameter_bridge-2] [INFO] [1796478524.812744891] [kairo_bridge]: Passing message from ROS geometry_msgs/msg/Twist to Gazebo gz.msgs.Twist (showing msg only once per type)
+[estado-4] [INFO] [1796478532.109425718] [estado_kairo]: Esperando escenario válido: Episodio en transición o con error
+[monitor_episodios-5] [INFO] [1796478536.919188873] [monitor_episodios]: Preparando evaluación: seed=4090, episodio=1, método=dqn
+[estado-4] [INFO] [1796478537.157333486] [estado_kairo]: Meta cargada: {'x': -0.201, 'y': -0.551}; origen odom: {'frame_id': 'odom', 'x': 0.5009059413037295, 'y': 0.25268662962154437, 'yaw_rad': 1.2791999993527865}
+[estado-4] [INFO] [1796478537.269220705] [estado_kairo]: Esperando cinco rangos y odometría
+[estado-4] [INFO] [1796478537.580515898] [estado_kairo]: Publicando /estado_kairo: siete valores a 5 Hz
+[monitor_episodios-5] [INFO] [1796478537.600123560] [monitor_episodios]: Episodio activo: 300 pasos de 0,2 s desde sensores disponibles
+[monitor_episodios-5] [INFO] [1796478568.554766054] [monitor_episodios]: FIN: meta; resultado: /mnt/c/ProyectoKairo/resultados/avance3/dqn/simulacion/evaluaciones/dqn/485bf7f5504c4c5f8bd71dc330920bb6/resultado.json
+[estado-4] [INFO] [1796478570.201925641] [estado_kairo]: Esperando escenario válido: Episodio en transición o con error
+[monitor_episodios-5] [INFO] [1796478573.375621760] [monitor_episodios]: Preparando evaluación: seed=4090, episodio=2, método=dqn
+[estado-4] [INFO] [1796478573.644683649] [estado_kairo]: Meta cargada: {'x': 0.762, 'y': -0.678}; origen odom: {'frame_id': 'odom', 'x': -0.6497819384037246, 'y': -0.6588789467219883, 'yaw_rad': -1.7197200006803206}
+[estado-4] [INFO] [1796478573.728108245] [estado_kairo]: Esperando cinco rangos y odometría
+[monitor_episodios-5] [INFO] [1796478573.820762767] [monitor_episodios]: Episodio activo: 300 pasos de 0,2 s desde sensores disponibles
+[estado-4] [INFO] [1796478573.825089420] [estado_kairo]: Publicando /estado_kairo: siete valores a 5 Hz
+[monitor_episodios-5] [INFO] [1796478665.259033648] [monitor_episodios]: FIN: meta; resultado: /mnt/c/ProyectoKairo/resultados/avance3/dqn/simulacion/evaluaciones/dqn/858d54a1c5a74c19bd8a16e487aa49c8/resultado.json
+[estado-4] [INFO] [1796478668.296676693] [estado_kairo]: Esperando escenario válido: Episodio en transición o con error
+[monitor_episodios-5] [INFO] [1796478671.935109881] [monitor_episodios]: Preparando evaluación: seed=4090, episodio=3, método=dqn
+[estado-4] [INFO] [1796478672.232416630] [estado_kairo]: Meta cargada: {'x': 0.844, 'y': 0.371}; origen odom: {'frame_id': 'odom', 'x': -1.7217493247180076, 'y': 1.1937335361758086, 'yaw_rad': 2.8065953066706193}
+[estado-4] [INFO] [1796478672.358492368] [estado_kairo]: Esperando cinco rangos y odometría
+[estado-4] [INFO] [1796478673.093508071] [estado_kairo]: Publicando /estado_kairo: siete valores a 5 Hz
+[monitor_episodios-5] [INFO] [1796478673.116736008] [monitor_episodios]: Episodio activo: 300 pasos de 0,2 s desde sensores disponibles
+[monitor_episodios-5] [INFO] [1796478719.667013071] [monitor_episodios]: FIN: meta; resultado: /mnt/c/ProyectoKairo/resultados/avance3/dqn/simulacion/evaluaciones/dqn/ca7e56d6f5934d24a28fdc38685655d7/resultado.json
+[estado-4] [INFO] [1796478722.013197471] [estado_kairo]: Esperando escenario válido: Episodio en transición o con error
+[monitor_episodios-5] [INFO] [1796478726.558527690] [monitor_episodios]: Preparando evaluación: seed=4090, episodio=4, método=dqn
+[estado-4] [INFO] [1796478726.844762866] [estado_kairo]: Meta cargada: {'x': -0.593, 'y': 0.722}; origen odom: {'frame_id': 'odom', 'x': -3.3454787995003388, 'y': -0.4819637390296614, 'yaw_rad': -2.9779599598133046}
+[estado-4] [INFO] [1796478726.955256914] [estado_kairo]: Esperando cinco rangos y odometría
+[monitor_episodios-5] [INFO] [1796478726.964294642] [monitor_episodios]: Episodio activo: 300 pasos de 0,2 s desde sensores disponibles
+[estado-4] [INFO] [1796478727.344549462] [estado_kairo]: Publicando /estado_kairo: siete valores a 5 Hz
+[monitor_episodios-5] [INFO] [1796478779.338631718] [monitor_episodios]: FIN: meta; resultado: /mnt/c/ProyectoKairo/resultados/avance3/dqn/simulacion/evaluaciones/dqn/0b1d76d2e42d46569aa9b01c21d70e70/resultado.json
+[estado-4] [INFO] [1796478783.787907738] [estado_kairo]: Esperando escenario válido: Episodio en transición o con error
+[monitor_episodios-5] [INFO] [1796478788.268114843] [monitor_episodios]: Preparando evaluación: seed=4090, episodio=5, método=dqn
+[estado-4] [INFO] [1796478788.559578365] [estado_kairo]: Meta cargada: {'x': 0.233, 'y': -0.463}; origen odom: {'frame_id': 'odom', 'x': -3.051497528092032, 'y': 0.4684317323778736, 'yaw_rad': 2.7970599997698704}
+[estado-4] [INFO] [1796478788.686507085] [estado_kairo]: Esperando cinco rangos y odometría
+[monitor_episodios-5] [INFO] [1796478788.920174588] [monitor_episodios]: Episodio activo: 300 pasos de 0,2 s desde sensores disponibles
+[estado-4] [INFO] [1796478788.923931691] [estado_kairo]: Publicando /estado_kairo: siete valores a 5 Hz
+[monitor_episodios-5] [INFO] [1796478851.593026588] [monitor_episodios]: FIN: meta; resultado: /mnt/c/ProyectoKairo/resultados/avance3/dqn/simulacion/evaluaciones/dqn/dbfb38e9c9ed4a2e97c5a4d95581273d/resultado.json
+[estado-4] [INFO] [1796478854.868468899] [estado_kairo]: Esperando escenario válido: Episodio en transición o con error
+[monitor_episodios-5] [INFO] [1796478859.963412826] [monitor_episodios]: Preparando evaluación: seed=4090, episodio=6, método=dqn
+[estado-4] [INFO] [1796478860.091311654] [estado_kairo]: Meta cargada: {'x': -0.258, 'y': -0.614}; origen odom: {'frame_id': 'odom', 'x': -2.2643766087247457, 'y': 3.767886956841293, 'yaw_rad': 1.97612999980326}
+[estado-4] [INFO] [1796478860.654653358] [estado_kairo]: Esperando cinco rangos y odometría
+[monitor_episodios-5] [INFO] [1796478861.364459731] [monitor_episodios]: Episodio activo: 300 pasos de 0,2 s desde sensores disponibles
+[estado-4] [INFO] [1796478861.389411578] [estado_kairo]: Publicando /estado_kairo: siete valores a 5 Hz
+[monitor_episodios-5] [INFO] [1796478899.282987411] [monitor_episodios]: FIN: colision; resultado: /mnt/c/ProyectoKairo/resultados/avance3/dqn/simulacion/evaluaciones/dqn/08bf48b0088e41d18d5b1f07ee9d5e6e/resultado.json
+[estado-4] [INFO] [1796478903.065902070] [estado_kairo]: Esperando escenario válido: Episodio en transición o con error
+[monitor_episodios-5] [INFO] [1796478909.600700070] [monitor_episodios]: Preparando evaluación: seed=4090, episodio=7, método=dqn
+[estado-4] [INFO] [1796478909.785477920] [estado_kairo]: Meta cargada: {'x': -0.212, 'y': 0.601}; origen odom: {'frame_id': 'odom', 'x': 2.9078522672243743, 'y': -1.4121541594762255, 'yaw_rad': -0.37514532144151524}
+[estado-4] [INFO] [1796478909.956354433] [estado_kairo]: Esperando cinco rangos y odometría
+[monitor_episodios-5] [INFO] [1796478910.586721078] [monitor_episodios]: Episodio activo: 300 pasos de 0,2 s desde sensores disponibles
+[estado-4] [INFO] [1796478910.620532997] [estado_kairo]: Publicando /estado_kairo: siete valores a 5 Hz
+[estado-4] [INFO] [1796478957.924863744] [estado_kairo]: Rangos y odometría demasiado separados en el tiempo
+[estado-4] [INFO] [1796478958.293894848] [estado_kairo]: Publicando /estado_kairo: siete valores a 5 Hz
+[monitor_episodios-5] [INFO] [1796478974.506375150] [monitor_episodios]: FIN: meta; resultado: /mnt/c/ProyectoKairo/resultados/avance3/dqn/simulacion/evaluaciones/dqn/5686b3b9c43a4820939e2dd48fe03b96/resultado.json
+[estado-4] [INFO] [1796478977.000933940] [estado_kairo]: Esperando escenario válido: Episodio en transición o con error
+[monitor_episodios-5] [INFO] [1796478981.736629660] [monitor_episodios]: Preparando evaluación: seed=4090, episodio=8, método=dqn
+[estado-4] [INFO] [1796478982.197625258] [estado_kairo]: Meta cargada: {'x': 0.115, 'y': 0.047}; origen odom: {'frame_id': 'odom', 'x': 2.2256838463651683, 'y': 3.4411519765713963, 'yaw_rad': 0.744989999584289}
+[estado-4] [INFO] [1796478982.334561747] [estado_kairo]: Esperando cinco rangos y odometría
+[monitor_episodios-5] [INFO] [1796478983.536005079] [monitor_episodios]: Episodio activo: 300 pasos de 0,2 s desde sensores disponibles
+[estado-4] [INFO] [1796478983.578294541] [estado_kairo]: Publicando /estado_kairo: siete valores a 5 Hz
+[estado-4] [INFO] [1796479008.314558384] [estado_kairo]: Rangos y odometría demasiado separados en el tiempo
+[estado-4] [INFO] [1796479008.910753144] [estado_kairo]: Publicando /estado_kairo: siete valores a 5 Hz
+[monitor_episodios-5] [INFO] [1796479034.636632014] [monitor_episodios]: FIN: meta; resultado: /mnt/c/ProyectoKairo/resultados/avance3/dqn/simulacion/evaluaciones/dqn/8467d3acf0bc42dba07b5556700f5ec7/resultado.json
+[estado-4] [INFO] [1796479037.424590036] [estado_kairo]: Esperando escenario válido: [Errno 2] No such file or directory: '/mnt/c/ProyectoKairo/resultados/avance3/dqn/simulacion/escenario_actual.json'
+[estado-4] [INFO] [1796479037.912519261] [estado_kairo]: Esperando escenario válido: Episodio en transición o con error
+[monitor_episodios-5] [INFO] [1796479044.426151407] [monitor_episodios]: Preparando evaluación: seed=4090, episodio=9, método=dqn
+[estado-4] [INFO] [1796479044.585771516] [estado_kairo]: Meta cargada: {'x': -0.596, 'y': 0.738}; origen odom: {'frame_id': 'odom', 'x': -2.8974788428255778, 'y': -0.6187386092493603, 'yaw_rad': 3.1321355293916024}
+[estado-4] [INFO] [1796479044.699016571] [estado_kairo]: Esperando cinco rangos y odometría
+[monitor_episodios-5] [INFO] [1796479044.892199381] [monitor_episodios]: Episodio activo: 300 pasos de 0,2 s desde sensores disponibles
+[estado-4] [INFO] [1796479045.082556873] [estado_kairo]: Publicando /estado_kairo: siete valores a 5 Hz
+[monitor_episodios-5] [INFO] [1796479124.394241681] [monitor_episodios]: FIN: meta; resultado: /mnt/c/ProyectoKairo/resultados/avance3/dqn/simulacion/evaluaciones/dqn/6fd3ef8256574045a70eb819fcb6ba9c/resultado.json
+[estado-4] [INFO] [1796479128.904184569] [estado_kairo]: Esperando escenario válido: Episodio en transición o con error
+[monitor_episodios-5] [INFO] [1796479134.122610954] [monitor_episodios]: Esperando escenario válido: [Errno 2] No such file or directory: '/mnt/c/ProyectoKairo/resultados/avance3/dqn/simulacion/escenario_actual.json'
+[estado-4] [INFO] [1796479134.339065326] [estado_kairo]: Meta cargada: {'x': 0.706, 'y': -0.567}; origen odom: {'frame_id': 'odom', 'x': -0.21760377416128085, 'y': 4.570175219898482, 'yaw_rad': 1.2592699996813703}
+[monitor_episodios-5] [INFO] [1796479134.343415116] [monitor_episodios]: Preparando evaluación: seed=4090, episodio=10, método=dqn
+[estado-4] [INFO] [1796479134.468643644] [estado_kairo]: Esperando cinco rangos y odometría
+[estado-4] [INFO] [1796479134.804686997] [estado_kairo]: Publicando /estado_kairo: siete valores a 5 Hz
+[monitor_episodios-5] [INFO] [1796479134.821072117] [monitor_episodios]: Episodio activo: 300 pasos de 0,2 s desde sensores disponibles
+[monitor_episodios-5] [INFO] [1796479175.246792033] [monitor_episodios]: FIN: colision; resultado: /mnt/c/ProyectoKairo/resultados/avance3/dqn/simulacion/evaluaciones/dqn/2383bf59bf8e494b853d0a5ee04051ec/resultado.json
+[estado-4] [INFO] [1796479177.988691281] [estado_kairo]: Esperando escenario válido: [Errno 2] No such file or directory: '/mnt/c/ProyectoKairo/resultados/avance3/dqn/simulacion/escenario_actual.json'
+[monitor_episodios-5] [INFO] [1796479178.007732368] [monitor_episodios]: Esperando escenario válido: [Errno 2] No such file or directory: '/mnt/c/ProyectoKairo/resultados/avance3/dqn/simulacion/escenario_actual.json'
+[estado-4] [INFO] [1796479178.243619545] [estado_kairo]: Esperando escenario válido: Episodio en transición o con error
+[monitor_episodios-5] [INFO] [1796479184.932777304] [monitor_episodios]: Preparando evaluación: seed=4090, episodio=11, método=dqn
+[estado-4] [INFO] [1796479185.017182141] [estado_kairo]: Meta cargada: {'x': -0.185, 'y': 0.83}; origen odom: {'frame_id': 'odom', 'x': -2.459795163160706, 'y': 2.790873305184282, 'yaw_rad': 1.8797099999046214}
+[estado-4] [INFO] [1796479185.168405764] [estado_kairo]: Esperando cinco rangos y odometría
+[estado-4] [INFO] [1796479186.223998778] [estado_kairo]: Publicando /estado_kairo: siete valores a 5 Hz
+[monitor_episodios-5] [INFO] [1796479186.239027288] [monitor_episodios]: Episodio activo: 300 pasos de 0,2 s desde sensores disponibles
+[monitor_episodios-5] [INFO] [1796479298.857451033] [monitor_episodios]: FIN: meta; resultado: /mnt/c/ProyectoKairo/resultados/avance3/dqn/simulacion/evaluaciones/dqn/49650cd6a76a47ba8e14f9a1ccbe397c/resultado.json
+[estado-4] [INFO] [1796479304.658355782] [estado_kairo]: Esperando escenario válido: [Errno 2] No such file or directory: '/mnt/c/ProyectoKairo/resultados/avance3/dqn/simulacion/escenario_actual.json'
+[monitor_episodios-5] [INFO] [1796479304.673062100] [monitor_episodios]: Esperando escenario válido: [Errno 2] No such file or directory: '/mnt/c/ProyectoKairo/resultados/avance3/dqn/simulacion/escenario_actual.json'
+[estado-4] [INFO] [1796479305.859160873] [estado_kairo]: Esperando escenario válido: Episodio en transición o con error
+[monitor_episodios-5] [INFO] [1796479313.356636683] [monitor_episodios]: Preparando evaluación: seed=4090, episodio=12, método=dqn
+[estado-4] [INFO] [1796479313.489995372] [estado_kairo]: Meta cargada: {'x': -0.537, 'y': 0.321}; origen odom: {'frame_id': 'odom', 'x': 4.090953119291141, 'y': 1.6855935653387344, 'yaw_rad': -0.3210153080744875}
+[estado-4] [INFO] [1796479313.600159339] [estado_kairo]: Esperando cinco rangos y odometría
+[estado-4] [INFO] [1796479314.842132645] [estado_kairo]: Publicando /estado_kairo: siete valores a 5 Hz
+[monitor_episodios-5] [INFO] [1796479315.023712068] [monitor_episodios]: Episodio activo: 300 pasos de 0,2 s desde sensores disponibles
+[monitor_episodios-5] [INFO] [1796479430.757636361] [monitor_episodios]: FIN: colision; resultado: /mnt/c/ProyectoKairo/resultados/avance3/dqn/simulacion/evaluaciones/dqn/c301aff5fa6b45aca5140aa40f39bbf3/resultado.json
+[estado-4] [INFO] [1796479435.001592098] [estado_kairo]: Esperando escenario válido: Episodio en transición o con error
+[monitor_episodios-5] [INFO] [1796479441.254428575] [monitor_episodios]: Preparando evaluación: seed=4090, episodio=13, método=dqn
+[estado-4] [INFO] [1796479441.613008443] [estado_kairo]: Meta cargada: {'x': -0.391, 'y': 0.815}; origen odom: {'frame_id': 'odom', 'x': -2.415101301172603, 'y': -3.4323945616917504, 'yaw_rad': -2.6795602343442138}
+[estado-4] [INFO] [1796479441.755843016] [estado_kairo]: Esperando cinco rangos y odometría
+[estado-4] [INFO] [1796479442.133844609] [estado_kairo]: Publicando /estado_kairo: siete valores a 5 Hz
+[monitor_episodios-5] [INFO] [1796479442.152962322] [monitor_episodios]: Episodio activo: 300 pasos de 0,2 s desde sensores disponibles
+[monitor_episodios-5] [INFO] [1796479497.840632992] [monitor_episodios]: FIN: meta; resultado: /mnt/c/ProyectoKairo/resultados/avance3/dqn/simulacion/evaluaciones/dqn/5e4d982f780d4ef9b0ff48cde08a3f45/resultado.json
+[estado-4] [INFO] [1796479500.228301558] [estado_kairo]: Esperando escenario válido: Episodio en transición o con error
+[monitor_episodios-5] [INFO] [1796479505.217239573] [monitor_episodios]: Preparando evaluación: seed=4090, episodio=14, método=dqn
+[estado-4] [INFO] [1796479505.584053085] [estado_kairo]: Meta cargada: {'x': -0.47, 'y': 0.294}; origen odom: {'frame_id': 'odom', 'x': -3.4712026429635747, 'y': -1.7455939678233956, 'yaw_rad': 2.909704692457836}
+[estado-4] [INFO] [1796479505.712407502] [estado_kairo]: Esperando cinco rangos y odometría
+[estado-4] [INFO] [1796479506.268326445] [estado_kairo]: Publicando /estado_kairo: siete valores a 5 Hz
+[monitor_episodios-5] [INFO] [1796479506.319032989] [monitor_episodios]: Episodio activo: 300 pasos de 0,2 s desde sensores disponibles
+[monitor_episodios-5] [INFO] [1796479589.434591415] [monitor_episodios]: FIN: meta; resultado: /mnt/c/ProyectoKairo/resultados/avance3/dqn/simulacion/evaluaciones/dqn/39bd01a78e5b4dcfa4bca6e09eb8e823/resultado.json
+[estado-4] [INFO] [1796479592.084403758] [estado_kairo]: Esperando escenario válido: Episodio en transición o con error
+[monitor_episodios-5] [INFO] [1796479599.536678243] [monitor_episodios]: Preparando evaluación: seed=4090, episodio=15, método=dqn
+[estado-4] [INFO] [1796479599.966240002] [estado_kairo]: Meta cargada: {'x': 0.694, 'y': 0.365}; origen odom: {'frame_id': 'odom', 'x': -3.8735427082430327, 'y': -0.04052759241732029, 'yaw_rad': 2.231269385006133}
+[estado-4] [INFO] [1796479600.223729664] [estado_kairo]: Esperando cinco rangos y odometría
+[estado-4] [INFO] [1796479601.231922808] [estado_kairo]: Publicando /estado_kairo: siete valores a 5 Hz
+[monitor_episodios-5] [INFO] [1796479601.245546435] [monitor_episodios]: Episodio activo: 300 pasos de 0,2 s desde sensores disponibles
+[monitor_episodios-5] [INFO] [1796479683.544088492] [monitor_episodios]: FIN: meta; resultado: /mnt/c/ProyectoKairo/resultados/avance3/dqn/simulacion/evaluaciones/dqn/8520f60087ad4795a876772ebfff00b6/resultado.json
+[monitor_episodios-5] [INFO] [1796479690.254142790] [monitor_episodios]: Esperando escenario válido: [Errno 2] No such file or directory: '/mnt/c/ProyectoKairo/resultados/avance3/dqn/simulacion/escenario_actual.json'
+[estado-4] [INFO] [1796479690.482120200] [estado_kairo]: Esperando escenario válido: Episodio en transición o con error
+[monitor_episodios-5] [INFO] [1796479699.227307423] [monitor_episodios]: Preparando evaluación: seed=4090, episodio=16, método=dqn
+[estado-4] [INFO] [1796479699.281026077] [estado_kairo]: Meta cargada: {'x': -0.567, 'y': 0.808}; origen odom: {'frame_id': 'odom', 'x': -2.4992582621029062, 'y': -2.96194044594073, 'yaw_rad': 3.1205193848125385}
+[estado-4] [INFO] [1796479699.896989797] [estado_kairo]: Esperando cinco rangos y odometría
+[monitor_episodios-5] [INFO] [1796479700.959654909] [monitor_episodios]: Episodio activo: 300 pasos de 0,2 s desde sensores disponibles
+[estado-4] [INFO] [1796479701.963172209] [estado_kairo]: Publicando /estado_kairo: siete valores a 5 Hz
+[monitor_episodios-5] [INFO] [1796479732.712469224] [monitor_episodios]: FIN: colision; resultado: /mnt/c/ProyectoKairo/resultados/avance3/dqn/simulacion/evaluaciones/dqn/3e46903d5b164c2ba23db053fa1c66e7/resultado.json
+[estado-4] [INFO] [1796479739.484038676] [estado_kairo]: Esperando escenario válido: Episodio en transición o con error
+[monitor_episodios-5] [INFO] [1796479744.826508225] [monitor_episodios]: Preparando evaluación: seed=4090, episodio=17, método=dqn
+[estado-4] [INFO] [1796479745.060220649] [estado_kairo]: Meta cargada: {'x': -0.316, 'y': 0.192}; origen odom: {'frame_id': 'odom', 'x': -3.4845402317127756, 'y': 1.3663878425888372, 'yaw_rad': 1.7672186087023911}
+[estado-4] [INFO] [1796479745.165931924] [estado_kairo]: Esperando cinco rangos y odometría
+[estado-4] [INFO] [1796479745.967309850] [estado_kairo]: Publicando /estado_kairo: siete valores a 5 Hz
+[monitor_episodios-5] [INFO] [1796479745.983574966] [monitor_episodios]: Episodio activo: 300 pasos de 0,2 s desde sensores disponibles
+[estado-4] [INFO] [1796479838.170805215] [estado_kairo]: Rangos y odometría demasiado separados en el tiempo
+[monitor_episodios-5] [INFO] [1796479838.305584793] [monitor_episodios]: FIN: meta; resultado: /mnt/c/ProyectoKairo/resultados/avance3/dqn/simulacion/evaluaciones/dqn/694f3d95c10145f8bbdda5107c363ea6/resultado.json
+[estado-4] [INFO] [1796479838.353805210] [estado_kairo]: Publicando /estado_kairo: siete valores a 5 Hz
+[estado-4] [INFO] [1796479843.035126244] [estado_kairo]: Esperando escenario válido: Episodio en transición o con error
+[monitor_episodios-5] [INFO] [1796479848.640161336] [monitor_episodios]: Preparando evaluación: seed=4090, episodio=18, método=dqn
+[estado-4] [INFO] [1796479848.942012057] [estado_kairo]: Meta cargada: {'x': -0.809, 'y': 0.258}; origen odom: {'frame_id': 'odom', 'x': -4.040780413818573, 'y': -3.0358157522282703, 'yaw_rad': 2.9112593839702794}
+[estado-4] [INFO] [1796479849.065682721] [estado_kairo]: Esperando cinco rangos y odometría
+[estado-4] [INFO] [1796479849.612897445] [estado_kairo]: Publicando /estado_kairo: siete valores a 5 Hz
+[monitor_episodios-5] [INFO] [1796479849.618747249] [monitor_episodios]: Episodio activo: 300 pasos de 0,2 s desde sensores disponibles
+[monitor_episodios-5] [INFO] [1796479908.951067679] [monitor_episodios]: FIN: meta; resultado: /mnt/c/ProyectoKairo/resultados/avance3/dqn/simulacion/evaluaciones/dqn/358ef7912e7f49388712c03f04e9fe59/resultado.json
+[estado-4] [INFO] [1796479913.238059278] [estado_kairo]: Esperando escenario válido: Episodio en transición o con error
+[monitor_episodios-5] [INFO] [1796479918.092644703] [monitor_episodios]: Preparando evaluación: seed=4090, episodio=19, método=dqn
+[estado-4] [INFO] [1796479918.344631199] [estado_kairo]: Meta cargada: {'x': -0.484, 'y': -0.204}; origen odom: {'frame_id': 'odom', 'x': 1.540898513781329, 'y': -3.805836206444007, 'yaw_rad': -2.4377359222538084}
+[estado-4] [INFO] [1796479918.496141203] [estado_kairo]: Esperando cinco rangos y odometría
+[monitor_episodios-5] [INFO] [1796479918.527825238] [monitor_episodios]: Episodio activo: 300 pasos de 0,2 s desde sensores disponibles
+[estado-4] [INFO] [1796479918.683933697] [estado_kairo]: Publicando /estado_kairo: siete valores a 5 Hz
+[monitor_episodios-5] [INFO] [1796479954.801705546] [monitor_episodios]: FIN: colision; resultado: /mnt/c/ProyectoKairo/resultados/avance3/dqn/simulacion/evaluaciones/dqn/fe10b5346ffb4d34bebff2e177f41039/resultado.json
+[estado-4] [INFO] [1796479963.967846041] [estado_kairo]: Esperando escenario válido: Episodio en transición o con error
+[monitor_episodios-5] [INFO] [1796479967.724013426] [monitor_episodios]: Preparando evaluación: seed=4090, episodio=20, método=dqn
+[estado-4] [INFO] [1796479967.996097458] [estado_kairo]: Meta cargada: {'x': -0.74, 'y': 0.232}; origen odom: {'frame_id': 'odom', 'x': -1.3295630312098292, 'y': -4.647822323444076, 'yaw_rad': -2.9426912106065943}
+[estado-4] [INFO] [1796479968.131744265] [estado_kairo]: Esperando cinco rangos y odometría
+[monitor_episodios-5] [INFO] [1796479968.869503998] [monitor_episodios]: Episodio activo: 300 pasos de 0,2 s desde sensores disponibles
+[estado-4] [INFO] [1796479968.961057246] [estado_kairo]: Publicando /estado_kairo: siete valores a 5 Hz
+[estado-4] [INFO] [1796480030.573812895] [estado_kairo]: Rangos y odometría demasiado separados en el tiempo
+[estado-4] [INFO] [1796480031.194850506] [estado_kairo]: Publicando /estado_kairo: siete valores a 5 Hz
+[monitor_episodios-5] [INFO] [1796480054.902093431] [monitor_episodios]: FIN: meta; resultado: /mnt/c/ProyectoKairo/resultados/avance3/dqn/simulacion/evaluaciones/dqn/10ff07e0fea84a479bd523f1d5f15e01/resultado.json
+[parameter_bridge-2] [INFO] [1796480060.504564746] [rclcpp]: signal_handler(signum=2)
+[ERROR] [parameter_bridge-2]: process has died [pid 520, exit code -11, cmd '/opt/ros/lyrical/lib/ros_gz_bridge/parameter_bridge /world/arena_2x2/control@ros_gz_interfaces/srv/ControlWorld /world/arena_2x2/set_pose/blocking@ros_gz_interfaces/srv/SetEntityPose --ros-args -r __node:=kairo_bridge --params-file /tmp/launch_params_35y2ffg0'].
+[INFO] [estado-4]: process has finished cleanly [pid 523]
+[INFO] [emulador_sensores-3]: process has finished cleanly [pid 521]
+[INFO] [gz-1]: process has finished cleanly [pid 519]

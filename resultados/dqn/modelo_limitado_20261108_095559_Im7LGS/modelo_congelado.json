@@ -1,0 +1,73 @@
+{
+  "modelo": "Velocidad angular continua con l\u00edmites separados al acelerar y frenar; ganancia fija 1.",
+  "modelo_fisico_sha256": "9cb2950ddf1c65791329d717f40ef16522e029f22cb2f4bb1ff5d3538b86d4ef",
+  "parametros": {
+    "acceleration": 1.1,
+    "braking": 1.4000000000000001,
+    "delay": 0.15000000000000002
+  },
+  "unidades": "acceleration y braking en rad/s\u00b2; delay en s",
+  "seleccion": "MSE de yaw con igual peso para cada una de las nueve maniobras; rejilla 0.3..1.8 rad/s\u00b2 y retardo 0..0.2 s.",
+  "criterio_validacion": {
+    "rmse_max_rad": 0.15,
+    "error_max_rad": 0.3,
+    "debe_mejorar_ideal": true
+  },
+  "ensayos_calibracion": [
+    {
+      "ensayo": "frenado_izquierda_0p8",
+      "uuid": "8a3efe2a6ae947d8a934815056c795dd",
+      "directorio": "/mnt/c/ProyectoKairo/resultados/dqn/frenado_20261108_093730_pZYYO1/frenado_izquierda_0p8",
+      "rmse_ajuste_rad": 0.06013026853009178
+    },
+    {
+      "ensayo": "frenado_derecha_0p8",
+      "uuid": "0caad4c171be43deab2e9a4d955641bd",
+      "directorio": "/mnt/c/ProyectoKairo/resultados/dqn/frenado_20261108_093730_pZYYO1/frenado_derecha_0p8",
+      "rmse_ajuste_rad": 0.0432001335746659
+    },
+    {
+      "ensayo": "inversion_izquierda_0p8",
+      "uuid": "c9ccec5e8d954a4abc6320d890b1d991",
+      "directorio": "/mnt/c/ProyectoKairo/resultados/dqn/frenado_20261108_093730_pZYYO1/inversion_izquierda_0p8",
+      "rmse_ajuste_rad": 0.017877648521127793
+    },
+    {
+      "ensayo": "inversion_derecha_0p8",
+      "uuid": "9714785b49dd4a1b8603cb1959ba3282",
+      "directorio": "/mnt/c/ProyectoKairo/resultados/dqn/frenado_20261108_093730_pZYYO1/inversion_derecha_0p8",
+      "rmse_ajuste_rad": 0.07267739987617877
+    },
+    {
+      "ensayo": "frenado_izquierda_2p0",
+      "uuid": "3f88f000857940d7b593f1944a0d4af5",
+      "directorio": "/mnt/c/ProyectoKairo/resultados/dqn/frenado_20261108_093730_pZYYO1/frenado_izquierda_2p0",
+      "rmse_ajuste_rad": 0.18221015971884794
+    },
+    {
+      "ensayo": "frenado_derecha_2p0",
+      "uuid": "6f7c333a73f7492481abb6eda37fd5e5",
+      "directorio": "/mnt/c/ProyectoKairo/resultados/dqn/frenado_20261108_093730_pZYYO1/frenado_derecha_2p0",
+      "rmse_ajuste_rad": 0.37015807885823915
+    },
+    {
+      "ensayo": "inversion_izquierda_2p0",
+      "uuid": "d311ae18f8ed4a339a201cd55dc49c48",
+      "directorio": "/mnt/c/ProyectoKairo/resultados/dqn/frenado_20261108_093730_pZYYO1/inversion_izquierda_2p0",
+      "rmse_ajuste_rad": 0.18655243676260463
+    },
+    {
+      "ensayo": "inversion_derecha_2p0",
+      "uuid": "e8050f4696c148a3a32caa59fd09e6e8",
+      "directorio": "/mnt/c/ProyectoKairo/resultados/dqn/frenado_20261108_093730_pZYYO1/inversion_derecha_2p0",
+      "rmse_ajuste_rad": 0.10838856990143121
+    },
+    {
+      "ensayo": "frenado_derecha_2p0_extendido",
+      "uuid": "4b61cea7a83a40e8a1f20204429db228",
+      "directorio": "/mnt/c/ProyectoKairo/resultados/dqn/frenado_20261108_094320_B28HL8/frenado_derecha_2p0_extendido",
+      "rmse_ajuste_rad": 0.05636677041037586
+    }
+  ],
+  "estado": "candidato; pendiente de validaci\u00f3n en secuencias nuevas"
+}

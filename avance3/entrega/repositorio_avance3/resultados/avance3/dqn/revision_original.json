@@ -1,0 +1,352 @@
+{
+  "original_sha256": "9ed717864f7cfc870bb91e01ff04d39372745fb752ebaa50651c56d7692672e2",
+  "desplegado_sha256": "4b1b3e2db07906db96eb569c55494ff6543b539dcdeb7514a5ca3ceb7269cbfd",
+  "episodios_entrenamiento_original": 2000,
+  "mejor_validacion_archivo_original": {
+    "episode": "600",
+    "success": "0.45",
+    "collision": "0.55",
+    "reward": "-23.42",
+    "steps": "34.7"
+  },
+  "semilla_comun_gym_actual": 2026,
+  "conversion": "Pesos W por capas transpuestos. Sesgos y orden del estado y acciones conservados.",
+  "original_en_gym_actual": {
+    "semilla": 2026,
+    "episodios": [
+      {
+        "episodio": 1,
+        "resultado": "meta",
+        "recompensa": 110.91748661881131,
+        "pasos": 20,
+        "tiempo_simulado_s": 4.0,
+        "longitud_m": 0.6000000000000003
+      },
+      {
+        "episodio": 2,
+        "resultado": "meta",
+        "recompensa": 109.09797745495614,
+        "pasos": 31,
+        "tiempo_simulado_s": 6.2,
+        "longitud_m": 0.7500000000000004
+      },
+      {
+        "episodio": 3,
+        "resultado": "meta",
+        "recompensa": 118.59927120016117,
+        "pasos": 36,
+        "tiempo_simulado_s": 7.2,
+        "longitud_m": 1.0400000000000007
+      },
+      {
+        "episodio": 4,
+        "resultado": "colision",
+        "recompensa": -144.30854345442327,
+        "pasos": 23,
+        "tiempo_simulado_s": 4.6000000000000005,
+        "longitud_m": 0.4500000000000002
+      },
+      {
+        "episodio": 5,
+        "resultado": "meta",
+        "recompensa": 118.41021946432993,
+        "pasos": 36,
+        "tiempo_simulado_s": 7.2,
+        "longitud_m": 1.0600000000000007
+      },
+      {
+        "episodio": 6,
+        "resultado": "meta",
+        "recompensa": 113.01409598039872,
+        "pasos": 34,
+        "tiempo_simulado_s": 6.800000000000001,
+        "longitud_m": 0.8600000000000005
+      },
+      {
+        "episodio": 7,
+        "resultado": "meta",
+        "recompensa": 120.20112318056303,
+        "pasos": 44,
+        "tiempo_simulado_s": 8.8,
+        "longitud_m": 1.2000000000000008
+      },
+      {
+        "episodio": 8,
+        "resultado": "colision",
+        "recompensa": -135.51843003248968,
+        "pasos": 27,
+        "tiempo_simulado_s": 5.4,
+        "longitud_m": 0.8100000000000005
+      },
+      {
+        "episodio": 9,
+        "resultado": "meta",
+        "recompensa": 111.24362947825234,
+        "pasos": 33,
+        "tiempo_simulado_s": 6.6000000000000005,
+        "longitud_m": 0.8300000000000005
+      },
+      {
+        "episodio": 10,
+        "resultado": "colision",
+        "recompensa": -131.57840386012128,
+        "pasos": 42,
+        "tiempo_simulado_s": 8.4,
+        "longitud_m": 1.1200000000000008
+      },
+      {
+        "episodio": 11,
+        "resultado": "colision",
+        "recompensa": -151.28205441378196,
+        "pasos": 8,
+        "tiempo_simulado_s": 1.6,
+        "longitud_m": 0.08000000000000002
+      },
+      {
+        "episodio": 12,
+        "resultado": "colision",
+        "recompensa": -143.5464587095108,
+        "pasos": 35,
+        "tiempo_simulado_s": 7.0,
+        "longitud_m": 0.6300000000000003
+      },
+      {
+        "episodio": 13,
+        "resultado": "meta",
+        "recompensa": 109.70544846793598,
+        "pasos": 18,
+        "tiempo_simulado_s": 3.6,
+        "longitud_m": 0.5400000000000003
+      },
+      {
+        "episodio": 14,
+        "resultado": "meta",
+        "recompensa": 121.44797710217966,
+        "pasos": 41,
+        "tiempo_simulado_s": 8.200000000000001,
+        "longitud_m": 1.2100000000000009
+      },
+      {
+        "episodio": 15,
+        "resultado": "meta",
+        "recompensa": 115.5434696932007,
+        "pasos": 29,
+        "tiempo_simulado_s": 5.800000000000001,
+        "longitud_m": 0.8700000000000006
+      },
+      {
+        "episodio": 16,
+        "resultado": "colision",
+        "recompensa": -145.87853900405693,
+        "pasos": 27,
+        "tiempo_simulado_s": 5.4,
+        "longitud_m": 0.43000000000000027
+      },
+      {
+        "episodio": 17,
+        "resultado": "meta",
+        "recompensa": 114.62482966912671,
+        "pasos": 31,
+        "tiempo_simulado_s": 6.2,
+        "longitud_m": 0.8500000000000005
+      },
+      {
+        "episodio": 18,
+        "resultado": "meta",
+        "recompensa": 113.48978989962086,
+        "pasos": 33,
+        "tiempo_simulado_s": 6.6000000000000005,
+        "longitud_m": 0.9700000000000006
+      },
+      {
+        "episodio": 19,
+        "resultado": "meta",
+        "recompensa": 114.52028423097468,
+        "pasos": 27,
+        "tiempo_simulado_s": 5.4,
+        "longitud_m": 0.8100000000000005
+      },
+      {
+        "episodio": 20,
+        "resultado": "colision",
+        "recompensa": -140.48561409242922,
+        "pasos": 24,
+        "tiempo_simulado_s": 4.800000000000001,
+        "longitud_m": 0.6800000000000004
+      }
+    ],
+    "tasa_exito": 0.65,
+    "colisiones": 7,
+    "tiempos_agotados": 0,
+    "recompensa_media": 24.910877943684913
+  },
+  "desplegado_en_gym_actual": {
+    "semilla": 2026,
+    "episodios": [
+      {
+        "episodio": 1,
+        "resultado": "meta",
+        "recompensa": 110.83647012374777,
+        "pasos": 20,
+        "tiempo_simulado_s": 4.0,
+        "longitud_m": 0.6000000000000003
+      },
+      {
+        "episodio": 2,
+        "resultado": "meta",
+        "recompensa": 109.11228126523673,
+        "pasos": 31,
+        "tiempo_simulado_s": 6.2,
+        "longitud_m": 0.7500000000000004
+      },
+      {
+        "episodio": 3,
+        "resultado": "meta",
+        "recompensa": 118.52737154704167,
+        "pasos": 36,
+        "tiempo_simulado_s": 7.2,
+        "longitud_m": 1.0600000000000007
+      },
+      {
+        "episodio": 4,
+        "resultado": "meta",
+        "recompensa": 115.9508924591624,
+        "pasos": 55,
+        "tiempo_simulado_s": 11.0,
+        "longitud_m": 1.0900000000000007
+      },
+      {
+        "episodio": 5,
+        "resultado": "meta",
+        "recompensa": 118.45707645083029,
+        "pasos": 35,
+        "tiempo_simulado_s": 7.0,
+        "longitud_m": 1.0300000000000007
+      },
+      {
+        "episodio": 6,
+        "resultado": "meta",
+        "recompensa": 113.2129828431939,
+        "pasos": 34,
+        "tiempo_simulado_s": 6.800000000000001,
+        "longitud_m": 0.8600000000000005
+      },
+      {
+        "episodio": 7,
+        "resultado": "meta",
+        "recompensa": 120.41920901826062,
+        "pasos": 44,
+        "tiempo_simulado_s": 8.8,
+        "longitud_m": 1.2000000000000008
+      },
+      {
+        "episodio": 8,
+        "resultado": "meta",
+        "recompensa": 115.37098731597113,
+        "pasos": 29,
+        "tiempo_simulado_s": 5.800000000000001,
+        "longitud_m": 0.8700000000000006
+      },
+      {
+        "episodio": 9,
+        "resultado": "meta",
+        "recompensa": 111.39487143162516,
+        "pasos": 33,
+        "tiempo_simulado_s": 6.6000000000000005,
+        "longitud_m": 0.8100000000000005
+      },
+      {
+        "episodio": 10,
+        "resultado": "meta",
+        "recompensa": 123.63431560738701,
+        "pasos": 51,
+        "tiempo_simulado_s": 10.200000000000001,
+        "longitud_m": 1.410000000000001
+      },
+      {
+        "episodio": 11,
+        "resultado": "meta",
+        "recompensa": 120.85615720200738,
+        "pasos": 93,
+        "tiempo_simulado_s": 18.6,
+        "longitud_m": 2.0100000000000016
+      },
+      {
+        "episodio": 12,
+        "resultado": "colision",
+        "recompensa": -142.65689230237567,
+        "pasos": 36,
+        "tiempo_simulado_s": 7.2,
+        "longitud_m": 0.6200000000000003
+      },
+      {
+        "episodio": 13,
+        "resultado": "meta",
+        "recompensa": 109.68566362264971,
+        "pasos": 18,
+        "tiempo_simulado_s": 3.6,
+        "longitud_m": 0.5400000000000003
+      },
+      {
+        "episodio": 14,
+        "resultado": "meta",
+        "recompensa": 121.5021962784839,
+        "pasos": 41,
+        "tiempo_simulado_s": 8.200000000000001,
+        "longitud_m": 1.2100000000000009
+      },
+      {
+        "episodio": 15,
+        "resultado": "meta",
+        "recompensa": 115.53566457518623,
+        "pasos": 29,
+        "tiempo_simulado_s": 5.800000000000001,
+        "longitud_m": 0.8700000000000006
+      },
+      {
+        "episodio": 16,
+        "resultado": "colision",
+        "recompensa": -144.9267249498274,
+        "pasos": 18,
+        "tiempo_simulado_s": 3.6,
+        "longitud_m": 0.44000000000000017
+      },
+      {
+        "episodio": 17,
+        "resultado": "meta",
+        "recompensa": 114.16780060348205,
+        "pasos": 30,
+        "tiempo_simulado_s": 6.0,
+        "longitud_m": 0.8200000000000005
+      },
+      {
+        "episodio": 18,
+        "resultado": "meta",
+        "recompensa": 113.77530117997034,
+        "pasos": 30,
+        "tiempo_simulado_s": 6.0,
+        "longitud_m": 0.8200000000000005
+      },
+      {
+        "episodio": 19,
+        "resultado": "meta",
+        "recompensa": 114.11918227392665,
+        "pasos": 26,
+        "tiempo_simulado_s": 5.2,
+        "longitud_m": 0.7800000000000005
+      },
+      {
+        "episodio": 20,
+        "resultado": "meta",
+        "recompensa": 120.48137279473617,
+        "pasos": 47,
+        "tiempo_simulado_s": 9.4,
+        "longitud_m": 1.290000000000001
+      }
+    ],
+    "tasa_exito": 0.9,
+    "colisiones": 2,
+    "tiempos_agotados": 0,
+    "recompensa_media": 89.97280896703481
+  }
+}

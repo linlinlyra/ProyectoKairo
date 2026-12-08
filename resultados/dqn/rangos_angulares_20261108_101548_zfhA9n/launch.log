@@ -1,0 +1,31 @@
+[INFO] [launch]: All log files can be found below /home/lyralin/.ros/log/2026-11-08-10-15-52-020276-DESKTOP-7BR5VU3-476
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [gz-1]: process started with pid [516]
+[INFO] [parameter_bridge-2]: process started with pid [517]
+[INFO] [emulador_sensores-3]: process started with pid [518]
+[INFO] [estado-4]: process started with pid [519]
+[parameter_bridge-2] [INFO] [1794150952.697193277] [kairo_bridge]: Creating ROS->GZ service bridge [/world/arena_2x2/control (ros_gz_interfaces/srv/ControlWorld -> /)]
+[parameter_bridge-2] [INFO] [1794150952.725838110] [kairo_bridge]: Creating ROS->GZ service bridge [/world/arena_2x2/set_pose/blocking (ros_gz_interfaces/srv/SetEntityPose -> /)]
+[estado-4] [INFO] [1794150953.665084396] [estado_kairo]: Esperando escenario válido: [Errno 2] No such file or directory: '/mnt/c/ProyectoKairo/resultados/dqn/rangos_angulares_20261108_101548_zfhA9n/simulacion/escenario_actual.json'
+[estado-4] [INFO] [1794150953.666275126] [estado_kairo]: Estado a 5 Hz; escenario: /mnt/c/ProyectoKairo/resultados/dqn/rangos_angulares_20261108_101548_zfhA9n/simulacion/escenario_actual.json
+[parameter_bridge-2] [INFO] [1794150953.704164739] [kairo_bridge]: Creating GZ->ROS Bridge: [/scan (gz.msgs.LaserScan) -> /scan (sensor_msgs/msg/LaserScan)] (Lazy 0)
+[parameter_bridge-2] [INFO] [1794150953.726492033] [kairo_bridge]: Creating GZ->ROS Bridge: [/odom (gz.msgs.Odometry) -> /odom (nav_msgs/msg/Odometry)] (Lazy 0)
+[parameter_bridge-2] [INFO] [1794150953.737531195] [kairo_bridge]: Creating ROS->GZ Bridge: [/cmd_vel (geometry_msgs/msg/Twist) -> /cmd_vel (gz.msgs.Twist)] (Lazy 0)
+[parameter_bridge-2] [INFO] [1794150953.745921448] [kairo_bridge]: Creating GZ->ROS Bridge: [/world/arena_2x2/clock (gz.msgs.Clock) -> /clock (rosgraph_msgs/msg/Clock)] (Lazy 0)
+[parameter_bridge-2] [INFO] [1794150953.754620109] [kairo_bridge]: Creating GZ->ROS Bridge: [/kairo/poses_mundo (gz.msgs.Pose_V) -> /kairo/poses_mundo (tf2_msgs/msg/TFMessage)] (Lazy 0)
+[parameter_bridge-2] [INFO] [1794150953.769917111] [kairo_bridge]: Creating ROS->GZ Bridge: [/model/Kairo/enable (std_msgs/msg/Bool) -> /model/Kairo/enable (gz.msgs.Boolean)] (Lazy 0)
+[gz-1] [1;33mWarning [Utils.cc:132][0m [/sdf/model[@name="turtlebot3_burger"]/link[@name="base_scan"]/sensor[@name="hls_lfcd_lds"]/gz_frame_id:/mnt/c/ProyectoKairo/modelos/kairo_burger_wsl/model.sdf:L133]: XML Element[gz_frame_id], child of element[sensor], not defined in SDF. Copying[gz_frame_id] as children of [sensor].
+[emulador_sensores-3] [INFO] [1794150954.148879378] [emulador_sensores]: Cinco Range a 5 Hz; ángulos: +70, +35, 0, -35, -70 grados
+[parameter_bridge-2] [INFO] [1794150954.579152603] [kairo_bridge]: Passing message from ROS geometry_msgs/msg/Twist to Gazebo gz.msgs.Twist (showing msg only once per type)
+[parameter_bridge-2] [INFO] [1794150954.582193925] [kairo_bridge]: Passing message from ROS std_msgs/msg/Bool to Gazebo gz.msgs.Boolean (showing msg only once per type)
+[gz-1] [1;33mWarning [Utils.cc:132][0m [/sdf/model[@name="turtlebot3_burger"]/link[@name="base_scan"]/sensor[@name="hls_lfcd_lds"]/gz_frame_id:/mnt/c/ProyectoKairo/modelos/kairo_burger_wsl/model.sdf:L133]: XML Element[gz_frame_id], child of element[sensor], not defined in SDF. Copying[gz_frame_id] as children of [sensor].
+[WARNING] [launch]: user interrupted with ctrl-c (SIGINT)
+[parameter_bridge-2] [INFO] [1794150995.744003275] [rclcpp]: signal_handler(signum=2)
+[INFO] [estado-4]: sending signal 'SIGINT' to process[estado-4]
+[INFO] [emulador_sensores-3]: sending signal 'SIGINT' to process[emulador_sensores-3]
+[INFO] [parameter_bridge-2]: sending signal 'SIGINT' to process[parameter_bridge-2]
+[ERROR] [parameter_bridge-2]: process has died [pid 517, exit code -11, cmd '/opt/ros/lyrical/lib/ros_gz_bridge/parameter_bridge /world/arena_2x2/control@ros_gz_interfaces/srv/ControlWorld /world/arena_2x2/set_pose/blocking@ros_gz_interfaces/srv/SetEntityPose --ros-args -r __node:=kairo_bridge --params-file /tmp/launch_params_3yod_a5h'].
+[INFO] [gz-1]: sending signal 'SIGINT' to process[gz-1]
+[ERROR] [estado-4]: process has died [pid 519, exit code -2, cmd '/home/lyralin/kairo_ws/install/kairo_control/lib/kairo_control/estado --ros-args --params-file /tmp/launch_params_v69jruzb'].
+[ERROR] [emulador_sensores-3]: process has died [pid 518, exit code -2, cmd '/home/lyralin/kairo_ws/install/kairo_control/lib/kairo_control/emulador_sensores --ros-args --params-file /tmp/launch_params_lc_vr_0a'].
+[INFO] [gz-1]: process has finished cleanly [pid 516]

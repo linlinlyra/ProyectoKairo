@@ -1,0 +1,26 @@
+[INFO] [1794166285.200307993] [gestor_episodios]: Deteniendo Kairo y bloqueando el accionamiento
+[INFO] [1794166293.717633850] [gestor_episodios]: Episodio listo: /mnt/c/ProyectoKairo/resultados/dqn/ablacion_localizacion_20261108_143115_k9b5pJ/ruedas/simulacion/escenario_actual.json
+{"episodio": 1, "resultado": "tiempo_agotado", "pasos": 300, "tiempo_s": 60.0, "completados": 1, "exitos": 0}
+[INFO] [1794166493.579450345] [gestor_episodios]: Deteniendo Kairo y bloqueando el accionamiento
+[INFO] [1794166497.232281995] [gestor_episodios]: Episodio listo: /mnt/c/ProyectoKairo/resultados/dqn/ablacion_localizacion_20261108_143115_k9b5pJ/ruedas/simulacion/escenario_actual.json
+{"episodio": 2, "resultado": "meta", "pasos": 40, "tiempo_s": 8.015, "completados": 2, "exitos": 1}
+[INFO] [1794166523.335443003] [gestor_episodios]: Deteniendo Kairo y bloqueando el accionamiento
+[INFO] [1794166526.963611762] [gestor_episodios]: Episodio listo: /mnt/c/ProyectoKairo/resultados/dqn/ablacion_localizacion_20261108_143115_k9b5pJ/ruedas/simulacion/escenario_actual.json
+{"episodio": 3, "resultado": "meta", "pasos": 48, "tiempo_s": 9.601, "completados": 3, "exitos": 2}
+{
+  "episodios_validos": 3,
+  "episodios_solicitados": 3,
+  "muestra_completa": true,
+  "exitos": 2,
+  "colisiones": 0,
+  "tiempos_agotados": 1,
+  "tasa_exito": 0.6666666666666666,
+  "tiempo_medio_s": 25.872,
+  "longitud_media_m": 2.2076349504383206,
+  "tiempo_medio_exitos_s": 8.808,
+  "longitud_media_exitos_m": 1.1598132009601048,
+  "decisiones_con_tiempo": 390,
+  "tiempo_decision_medio_ms": 0.34450248974506026,
+  "tiempo_decision_max_ms": 2.2888899999884416,
+  "cumple_umbral_70_pct": false
+}

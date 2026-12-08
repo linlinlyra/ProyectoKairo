@@ -1,0 +1,6 @@
+{
+  "estado": "interrumpido_por_infraestructura",
+  "causa": "MATLAB error Exit Status: 0xc0000374, Heap corruption",
+  "usar_en_comparacion": false,
+  "sucesor": "idealizado_4070_20261108_v2"
+}

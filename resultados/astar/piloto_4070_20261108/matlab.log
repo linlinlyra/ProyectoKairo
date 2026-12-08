@@ -1,0 +1,11 @@
+[Warning: No feasible Path found between start and goal.] 
+[> In plannerAStarGrid/planOM (line 809)
+In plannerAStarGrid/plan (line 520)
+In servicio_astar (line 24)] 
+{Error using fileread
+Could not open file C:\ProyectoKairo\resultados\astar\piloto_4070_20261108\solicitud.json. Permission denied.
+
+Error in servicio_astar (line 60)
+    request = jsondecode(fileread(requestPath));
+} 
+ERROR: MATLAB error Exit Status: 0x00000001

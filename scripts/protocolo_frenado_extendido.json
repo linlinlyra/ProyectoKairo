@@ -1,0 +1,6 @@
+{
+  "nota":"Ensayo adicional independiente; conserva la prueba censurada original. v=0.05 constante, giro derecho 2 s y frenado angular 4 s.",
+  "ensayos":[
+    {"nombre":"frenado_derecha_2p0_extendido","modo":"frenado","sentido":"derecha","permanencia_s":2.0,"segmentos":[{"duracion_s":2.0,"v":0.05,"w":-1.2},{"duracion_s":4.0,"v":0.05,"w":0.0}]}
+  ]
+}

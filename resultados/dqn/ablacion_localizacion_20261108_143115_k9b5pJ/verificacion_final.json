@@ -1,0 +1,10 @@
+{
+  "PoliticaPublicadaSinCambios": true,
+  "ModeloSinCambios": true,
+  "MundoSinCambios": true,
+  "PruebasROSAprobadas": 20,
+  "EpisodiosValidos": 6,
+  "IncidenciasDuranteLoteValido": 0,
+  "ConfiguracionPredeterminada": "ruedas",
+  "CambioDePesos": false
+}

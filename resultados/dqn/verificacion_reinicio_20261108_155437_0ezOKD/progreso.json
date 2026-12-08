@@ -1,0 +1,34 @@
+{
+  "ensayos": [
+    {
+      "ensayo": 1,
+      "condicion_previa": "reposo",
+      "ejecucion_id": "6b94e57e38d74282b600f995e4223463"
+    },
+    {
+      "ensayo": 2,
+      "condicion_previa": "giro_izquierda",
+      "ejecucion_id": "21719952a130406db85c5f657149a031"
+    },
+    {
+      "ensayo": 3,
+      "condicion_previa": "giro_derecha",
+      "ejecucion_id": "e23a01d340b54e52b51be497f5268444"
+    },
+    {
+      "ensayo": 4,
+      "condicion_previa": "reposo",
+      "ejecucion_id": "41781d1e2dc44233a85ee76f08e46657"
+    },
+    {
+      "ensayo": 5,
+      "condicion_previa": "giro_izquierda",
+      "ejecucion_id": "16480f63d2d5472b84818c292d0fa17f"
+    },
+    {
+      "ensayo": 6,
+      "condicion_previa": "giro_derecha",
+      "ejecucion_id": "489dea73c79b42238995bf1a825504cc"
+    }
+  ]
+}

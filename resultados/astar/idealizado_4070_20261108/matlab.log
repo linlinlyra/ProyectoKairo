@@ -1,0 +1,5 @@
+[Warning: No feasible Path found between start and goal.] 
+[> In plannerAStarGrid/planOM (line 809)
+In plannerAStarGrid/plan (line 520)
+In servicio_astar (line 25)] 
+ERROR: MATLAB error Exit Status: 0xc0000374, Heap corruption

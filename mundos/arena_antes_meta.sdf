@@ -1,0 +1,308 @@
+<?xml version="1.0" ?>
+<sdf version="1.9">
+  <world name="arena_2x2">
+    <gravity>0 0 -9.81</gravity>
+    <physics name="step_1ms" type="ignored">
+      <max_step_size>0.001</max_step_size>
+      <real_time_factor>1.0</real_time_factor>
+    </physics>
+    <plugin filename="gz-sim-physics-system" name="gz::sim::systems::Physics"/>
+    <plugin filename="gz-sim-user-commands-system" name="gz::sim::systems::UserCommands"/>
+    <plugin filename="gz-sim-scene-broadcaster-system" name="gz::sim::systems::SceneBroadcaster"/>
+    <light name="sun" type="directional">
+      <cast_shadows>true</cast_shadows>
+      <pose>0 0 10 0 0 0</pose>
+      <diffuse>0.9 0.9 0.9 1</diffuse>
+      <specular>0.2 0.2 0.2 1</specular>
+      <direction>-0.3 -0.5 -1</direction>
+    </light>
+    <model name="suelo">
+      <static>true</static>
+      <pose>0 0 -0.025 0 0 0</pose>
+      <link name="body">
+        <collision name="collision">
+          <geometry>
+            <box>
+              <size>2.2 2.2 0.05</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>2.2 2.2 0.05</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.77 0.81 0.83 1</ambient>
+            <diffuse>0.77 0.81 0.83 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="pared_norte">
+      <static>true</static>
+      <pose>0 1.05 0.15 0 0 0</pose>
+      <link name="body">
+        <collision name="collision">
+          <geometry>
+            <box>
+              <size>2.2 0.1 0.3</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>2.2 0.1 0.3</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.37 0.49 0.58 1</ambient>
+            <diffuse>0.37 0.49 0.58 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="pared_sur">
+      <static>true</static>
+      <pose>0 -1.05 0.15 0 0 0</pose>
+      <link name="body">
+        <collision name="collision">
+          <geometry>
+            <box>
+              <size>2.2 0.1 0.3</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>2.2 0.1 0.3</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.37 0.49 0.58 1</ambient>
+            <diffuse>0.37 0.49 0.58 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="pared_este">
+      <static>true</static>
+      <pose>1.05 0 0.15 0 0 0</pose>
+      <link name="body">
+        <collision name="collision">
+          <geometry>
+            <box>
+              <size>0.1 2.2 0.3</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.1 2.2 0.3</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.37 0.49 0.58 1</ambient>
+            <diffuse>0.37 0.49 0.58 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="pared_oeste">
+      <static>true</static>
+      <pose>-1.05 0 0.15 0 0 0</pose>
+      <link name="body">
+        <collision name="collision">
+          <geometry>
+            <box>
+              <size>0.1 2.2 0.3</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.1 2.2 0.3</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.37 0.49 0.58 1</ambient>
+            <diffuse>0.37 0.49 0.58 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="cilindro_01">
+      <static>true</static>
+      <pose>-0.65 0.55 0.125 0 0 0</pose>
+      <link name="body">
+        <collision name="collision">
+          <geometry>
+            <cylinder>
+              <radius>0.075</radius>
+              <length>0.25</length>
+            </cylinder>
+          </geometry>
+        </collision>
+        <visual name="visual">
+          <geometry>
+            <cylinder>
+              <radius>0.075</radius>
+              <length>0.25</length>
+            </cylinder>
+          </geometry>
+          <material>
+            <ambient>0.89 0.46 0.19 1</ambient>
+            <diffuse>0.89 0.46 0.19 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="cilindro_02">
+      <static>true</static>
+      <pose>0.15 0.6 0.125 0 0 0</pose>
+      <link name="body">
+        <collision name="collision">
+          <geometry>
+            <cylinder>
+              <radius>0.075</radius>
+              <length>0.25</length>
+            </cylinder>
+          </geometry>
+        </collision>
+        <visual name="visual">
+          <geometry>
+            <cylinder>
+              <radius>0.075</radius>
+              <length>0.25</length>
+            </cylinder>
+          </geometry>
+          <material>
+            <ambient>0.89 0.46 0.19 1</ambient>
+            <diffuse>0.89 0.46 0.19 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="cilindro_03">
+      <static>true</static>
+      <pose>0.64 0.25 0.125 0 0 0</pose>
+      <link name="body">
+        <collision name="collision">
+          <geometry>
+            <cylinder>
+              <radius>0.075</radius>
+              <length>0.25</length>
+            </cylinder>
+          </geometry>
+        </collision>
+        <visual name="visual">
+          <geometry>
+            <cylinder>
+              <radius>0.075</radius>
+              <length>0.25</length>
+            </cylinder>
+          </geometry>
+          <material>
+            <ambient>0.89 0.46 0.19 1</ambient>
+            <diffuse>0.89 0.46 0.19 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="cilindro_04">
+      <static>true</static>
+      <pose>-0.3 -0.05 0.125 0 0 0</pose>
+      <link name="body">
+        <collision name="collision">
+          <geometry>
+            <cylinder>
+              <radius>0.075</radius>
+              <length>0.25</length>
+            </cylinder>
+          </geometry>
+        </collision>
+        <visual name="visual">
+          <geometry>
+            <cylinder>
+              <radius>0.075</radius>
+              <length>0.25</length>
+            </cylinder>
+          </geometry>
+          <material>
+            <ambient>0.89 0.46 0.19 1</ambient>
+            <diffuse>0.89 0.46 0.19 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="cilindro_05">
+      <static>true</static>
+      <pose>0.38 -0.45 0.125 0 0 0</pose>
+      <link name="body">
+        <collision name="collision">
+          <geometry>
+            <cylinder>
+              <radius>0.075</radius>
+              <length>0.25</length>
+            </cylinder>
+          </geometry>
+        </collision>
+        <visual name="visual">
+          <geometry>
+            <cylinder>
+              <radius>0.075</radius>
+              <length>0.25</length>
+            </cylinder>
+          </geometry>
+          <material>
+            <ambient>0.89 0.46 0.19 1</ambient>
+            <diffuse>0.89 0.46 0.19 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="cilindro_06">
+      <static>true</static>
+      <pose>-0.58 -0.58 0.125 0 0 0</pose>
+      <link name="body">
+        <collision name="collision">
+          <geometry>
+            <cylinder>
+              <radius>0.075</radius>
+              <length>0.25</length>
+            </cylinder>
+          </geometry>
+        </collision>
+        <visual name="visual">
+          <geometry>
+            <cylinder>
+              <radius>0.075</radius>
+              <length>0.25</length>
+            </cylinder>
+          </geometry>
+          <material>
+            <ambient>0.89 0.46 0.19 1</ambient>
+            <diffuse>0.89 0.46 0.19 1</diffuse>
+          </material>
+        </visual>
+      </link>
+	</model>
+	  <!-- Robot TurtleBot3 Burger: Kairo -->
+	  <include>
+		  <uri>C:/ProyectoKairo/modelos/turtlebot3_simulations/turtlebot3_gazebo/models/turtlebot3_burger/model.sdf</uri>
+		  <name>Kairo</name>
+		  <pose>-0.75 0 0.10 0 0 0</pose>
+	  </include>
+	  <!-- Sistema de sensores para Kairo -->
+	  <plugin
+		filename="gz-sim-sensors-system"
+		name="gz::sim::systems::Sensors">
+		  <render_engine>ogre2</render_engine>
+	  </plugin>
+  </world>
+</sdf>

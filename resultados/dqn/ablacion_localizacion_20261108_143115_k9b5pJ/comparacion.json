@@ -1,0 +1,136 @@
+{
+  "resultados": {
+    "ruedas": [
+      {
+        "episodio": 1,
+        "semilla": 4070,
+        "ejecucion_id": "c1e4197548ff4687a528d750470b33fc",
+        "resultado": "tiempo_agotado",
+        "episodio_valido": true,
+        "pasos": 300,
+        "tiempo_simulado_s": 60.0,
+        "longitud_trayectoria_m": 4.303278449394752,
+        "distancia_meta_m": 0.35654194754092683,
+        "min_centro_m": 0.5576613014807387,
+        "decisiones_con_tiempo": 300,
+        "tiempo_decision_medio_ms": 0.35371894000173637,
+        "tiempo_decision_max_ms": 2.285362999998597,
+        "pasos_sin_registro": 1,
+        "resultado_path": "/mnt/c/ProyectoKairo/resultados/dqn/ablacion_localizacion_20261108_143115_k9b5pJ/ruedas/simulacion/evaluaciones/dqn/c1e4197548ff4687a528d750470b33fc/resultado.json"
+      },
+      {
+        "episodio": 2,
+        "semilla": 4070,
+        "ejecucion_id": "5255578418474868b8fee4e0be75a53d",
+        "resultado": "meta",
+        "episodio_valido": true,
+        "pasos": 40,
+        "tiempo_simulado_s": 8.015,
+        "longitud_trayectoria_m": 1.1374889553909087,
+        "distancia_meta_m": 0.13537715700525565,
+        "min_centro_m": 0.2561739878575255,
+        "decisiones_con_tiempo": 41,
+        "tiempo_decision_medio_ms": 0.35864492682465915,
+        "tiempo_decision_max_ms": 2.2888899999884416,
+        "pasos_sin_registro": 0,
+        "resultado_path": "/mnt/c/ProyectoKairo/resultados/dqn/ablacion_localizacion_20261108_143115_k9b5pJ/ruedas/simulacion/evaluaciones/dqn/5255578418474868b8fee4e0be75a53d/resultado.json"
+      },
+      {
+        "episodio": 3,
+        "semilla": 4070,
+        "ejecucion_id": "843ef7b4cd00401692456de8872a31c4",
+        "resultado": "meta",
+        "episodio_valido": true,
+        "pasos": 48,
+        "tiempo_simulado_s": 9.601,
+        "longitud_trayectoria_m": 1.182137446529301,
+        "distancia_meta_m": 0.14719021553861944,
+        "min_centro_m": 0.26353090326803813,
+        "decisiones_con_tiempo": 49,
+        "tiempo_decision_medio_ms": 0.2762417755151342,
+        "tiempo_decision_max_ms": 0.5340609999961998,
+        "pasos_sin_registro": 0,
+        "resultado_path": "/mnt/c/ProyectoKairo/resultados/dqn/ablacion_localizacion_20261108_143115_k9b5pJ/ruedas/simulacion/evaluaciones/dqn/843ef7b4cd00401692456de8872a31c4/resultado.json"
+      }
+    ],
+    "mundo_idealizado": [
+      {
+        "episodio": 1,
+        "semilla": 4070,
+        "ejecucion_id": "1af181f5b98b4f9a9267a9c2832c482a",
+        "resultado": "meta",
+        "episodio_valido": true,
+        "pasos": 32,
+        "tiempo_simulado_s": 6.4,
+        "longitud_trayectoria_m": 0.802969493582336,
+        "distancia_meta_m": 0.12068390009268173,
+        "min_centro_m": 0.3347612048848206,
+        "decisiones_con_tiempo": 32,
+        "tiempo_decision_medio_ms": 0.34470256249186093,
+        "tiempo_decision_max_ms": 2.1243939999635586,
+        "pasos_sin_registro": 0,
+        "resultado_path": "/mnt/c/ProyectoKairo/resultados/dqn/ablacion_localizacion_20261108_143115_k9b5pJ/mundo_idealizado/simulacion/evaluaciones/dqn/1af181f5b98b4f9a9267a9c2832c482a/resultado.json"
+      },
+      {
+        "episodio": 2,
+        "semilla": 4070,
+        "ejecucion_id": "802e970a342c4675b9dedf4a7257f80b",
+        "resultado": "meta",
+        "episodio_valido": true,
+        "pasos": 48,
+        "tiempo_simulado_s": 9.609,
+        "longitud_trayectoria_m": 1.2037813806979392,
+        "distancia_meta_m": 0.1349912852355284,
+        "min_centro_m": 0.27205922403433186,
+        "decisiones_con_tiempo": 49,
+        "tiempo_decision_medio_ms": 0.29086983673383954,
+        "tiempo_decision_max_ms": 0.7216629999788893,
+        "pasos_sin_registro": 0,
+        "resultado_path": "/mnt/c/ProyectoKairo/resultados/dqn/ablacion_localizacion_20261108_143115_k9b5pJ/mundo_idealizado/simulacion/evaluaciones/dqn/802e970a342c4675b9dedf4a7257f80b/resultado.json"
+      },
+      {
+        "episodio": 3,
+        "semilla": 4070,
+        "ejecucion_id": "f07d661d1d9b462489f4e1608a6e860c",
+        "resultado": "colision",
+        "episodio_valido": true,
+        "pasos": 27,
+        "tiempo_simulado_s": 5.402,
+        "longitud_trayectoria_m": 0.3950200013076945,
+        "distancia_meta_m": 0.9777935832560681,
+        "min_centro_m": 0.12359888361195756,
+        "decisiones_con_tiempo": 27,
+        "tiempo_decision_medio_ms": 0.3830258888818342,
+        "tiempo_decision_max_ms": 1.0128640000175437,
+        "pasos_sin_registro": 0,
+        "resultado_path": "/mnt/c/ProyectoKairo/resultados/dqn/ablacion_localizacion_20261108_143115_k9b5pJ/mundo_idealizado/simulacion/evaluaciones/dqn/f07d661d1d9b462489f4e1608a6e860c/resultado.json"
+      }
+    ]
+  },
+  "diagnostico": {
+    "ruedas": {
+      "muestras": 373,
+      "error_ruedas_pos_max_m": 0.41341119805960697,
+      "error_ruedas_pos_mediana_m": 0.31590832594431756,
+      "error_ruedas_yaw_max_rad": 1.5427385799601865,
+      "edad_estado_media_s": 0.011557640750670242,
+      "desfase_pose_max_s": 0.037000000000000005
+    },
+    "mundo_idealizado": {
+      "muestras": 113,
+      "error_ruedas_pos_max_m": 0.8559956269213851,
+      "error_ruedas_pos_mediana_m": 0.074962259071879,
+      "error_ruedas_yaw_max_rad": 2.903544847527534,
+      "edad_estado_media_s": 0.012300884955752213,
+      "desfase_pose_max_s": 0.17600000000000002
+    }
+  },
+  "uuid_unicos": 6,
+  "geometria_nominal_igual": true,
+  "incidencias": {
+    "ruedas": [],
+    "mundo_idealizado": []
+  },
+  "politica_y_fisica_sin_cambios": true,
+  "prueba_formal": false
+}

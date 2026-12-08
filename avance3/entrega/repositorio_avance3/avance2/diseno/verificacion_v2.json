@@ -1,0 +1,19 @@
+{
+  "entradas": 10,
+  "error_w_max": 0.0010073648887367614,
+  "error_v_max": 6.19962164469523e-05,
+  "tol_w": 0.06,
+  "tol_v": 0.003,
+  "cumple": true,
+  "rejilla_inferencias_adicionales": 1375,
+  "agente_gym_verificado": true,
+  "sha256_config": "70e6f4c6c0912fe682e68e2d4d4ae0a37b9254fb5afeb5afb1857aa43515f6bc",
+  "sha256_motor_python": "0731f7e8c085fa13b20a9f7209a847fcf6480c51d48593e2d8d783561438c2b1",
+  "supervisor_pasos": 91,
+  "supervisor_modos_identicos": true,
+  "supervisor_error_w_max": 0.0009020176124828749,
+  "supervisor_error_v_max": 8.40991713479157e-05,
+  "reglas_cubiertas_matlab_python": 45,
+  "cobertura_error_w_max": 0.0007784163265347477,
+  "cobertura_error_v_max": 4.071377690228334e-05
+}

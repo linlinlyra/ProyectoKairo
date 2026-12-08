@@ -1,0 +1,12 @@
+{
+  "semilla": 42,
+  "episodio": 2,
+  "resultado": "meta",
+  "pasos": 0,
+  "tiempo_simulado_s": 0.0,
+  "distancia_meta_m": 0.06071,
+  "min_scan_m": 0.28062,
+  "robot_global_x_m": -0.41832,
+  "robot_global_y_m": 0.32,
+  "nota": "Colision provisional inferida de LiDAR en marco del sensor; no contacto fisico medido"
+}

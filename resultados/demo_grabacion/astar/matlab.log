@@ -1,0 +1,5 @@
+{Index in position 1 exceeds array bounds. Index must not exceed 1.
+
+Error in servicio_astar (line 66)
+        error('Kairo:Timeout', 'El servicio superó dos horas.');
+} 

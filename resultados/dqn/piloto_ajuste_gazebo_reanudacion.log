@@ -1,0 +1,26 @@
+Entrenamiento: /mnt/c/ProyectoKairo/resultados/dqn/ajuste_gazebo_20261108_111624_n1cw1B; total objetivo 5
+test_recupera_actualizacion_adam_y_replay (test_train_gazebo.TestCheckpointGazebo.test_recupera_actualizacion_adam_y_replay) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 3.452s
+
+OK
+[INFO] [1794156335.395055160] [gestor_episodios]: Deteniendo Kairo y bloqueando el accionamiento
+[INFO] [1794156338.414252896] [gestor_episodios]: Episodio listo: /mnt/c/ProyectoKairo/resultados/dqn/ajuste_gazebo_20261108_111624_n1cw1B/episodios/escenario_actual.json
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/mnt/c/ProyectoKairo/entorno_gym/kairo_gym/train_gazebo.py", line 182, in <module>
+    main()
+    ~~~~^^
+  File "/mnt/c/ProyectoKairo/entorno_gym/kairo_gym/train_gazebo.py", line 120, in main
+    state, info = env.reset(seed=args.seed+episode,
+                  ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+        options={'semilla_escenario': args.seed, 'episodio': episode})
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/c/ProyectoKairo/entorno_gym/kairo_gym/gazebo_env.py", line 143, in reset
+    self.node.esperar(lambda: self._sample() is not None, timeout=20, detalle='scan, odometría y pose real tras reset')
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/c/ProyectoKairo/ros2_ws/src/kairo_control/kairo_control/gestor_episodios.py", line 118, in esperar
+    raise RuntimeError(f'Tiempo agotado esperando {detalle}')
+RuntimeError: Tiempo agotado esperando scan, odometría y pose real tras reset

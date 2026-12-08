@@ -1,0 +1,12 @@
+{
+  "episodio": 2,
+  "semilla": 4070,
+  "sha256_politica": "c21992cdc5ab3124eb135ade60e1f69f59c3e3b1c787179a3e1fa2d52e0fc128",
+  "ejecucion_id": "139dfd28e0b04ae0b690d71a0ebb48ed",
+  "resultado": "tiempo_agotado",
+  "pasos": 300,
+  "recompensa": 1.5314612200706204,
+  "tiempo_simulado_s": 60.0,
+  "distancia_meta_m": 0.2694643839363345,
+  "min_centro_m": 0.3796042379508887
+}

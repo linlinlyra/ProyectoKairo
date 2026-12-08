@@ -1,0 +1,19 @@
+{
+  "entrenamiento_uuid_unicos": 20,
+  "validacion_uuid_unicos": 15,
+  "uuid_compartidos": 0,
+  "seleccion_y_pesos_coherentes": true,
+  "episodio_seleccionado": 0,
+  "metas_mejor": 2,
+  "cambio_maximo_por_tensor_mejor_vs_original": {
+    "w1": 0.0,
+    "b1": 0.0,
+    "w2": 0.0,
+    "b2": 0.0,
+    "w3": 0.0,
+    "b3": 0.0
+  },
+  "pesos_mejores_iguales_a_original": true,
+  "inicial_conservada": true,
+  "semilla_prueba_no_utilizada": 4090
+}

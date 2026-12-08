@@ -1,0 +1,26 @@
+{
+  "transiciones_coherentes": true,
+  "scans_unicos_por_episodio": true,
+  "flags_terminales_correctos": true,
+  "checkpoint": {
+    "red_online": true,
+    "red_objetivo": true,
+    "optimizador": true,
+    "replay_y_muestreo": true,
+    "rng_acciones": true,
+    "episodios_checkpoint": 5,
+    "pasos": 756,
+    "actualizaciones": 693
+  },
+  "max_edad_scan_s": 0.17900000000000002,
+  "cambio_maximo_por_tensor": {
+    "w1": 0.03882753849029541,
+    "b1": 0.0385153591632843,
+    "w2": 0.055784523487091064,
+    "b2": 0.03667861223220825,
+    "w3": 0.045896679162979126,
+    "b3": 0.006823480129241943
+  },
+  "politica_inicial_conservada": true,
+  "checkpoint_sha256": "af533ff83ff9287e1a91e253bc105adee28a83b2a7b5b02720867159b5f9768f"
+}

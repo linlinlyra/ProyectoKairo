@@ -1,0 +1,35 @@
+{
+  "semilla": 4070,
+  "episodios_por_fuente": 3,
+  "metas_ruedas": 0,
+  "metas_idealizado": 2,
+  "rutas_identicas": true,
+  "escenarios_nominales_identicos": true,
+  "misma_fisica_codigo_control_y_ruido": true,
+  "uuid_distintos": 6,
+  "episodios": [
+    {
+      "episodio": 1,
+      "ruedas": "tiempo_agotado",
+      "idealizado": "meta",
+      "tiempo_ruedas_s": 60.0,
+      "tiempo_idealizado_s": 10.611
+    },
+    {
+      "episodio": 2,
+      "ruedas": "tiempo_agotado",
+      "idealizado": "meta",
+      "tiempo_ruedas_s": 60.0,
+      "tiempo_idealizado_s": 21.401
+    },
+    {
+      "episodio": 3,
+      "ruedas": "colision",
+      "idealizado": "colision",
+      "tiempo_ruedas_s": 9.603,
+      "tiempo_idealizado_s": 5.007000000000001
+    }
+  ],
+  "pose_predeterminada_cambiada": false,
+  "prueba_formal": false
+}

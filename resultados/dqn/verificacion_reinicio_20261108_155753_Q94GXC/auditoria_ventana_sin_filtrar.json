@@ -1,0 +1,359 @@
+{
+  "ensayos": [
+    {
+      "ensayo": 1,
+      "condicion_previa": "reposo",
+      "ejecucion_id": "bbf7a0dfca1d4ce58e7254c577228fde",
+      "movimiento_previo": {
+        "duracion_s": 0.30000000000000004,
+        "v_media_neta_m_s": 0.0,
+        "w_media_neta_rad_s": 0.0,
+        "excursion_pos_max_m": 0.0,
+        "excursion_yaw_max_rad": 0.0,
+        "ultimo_ns": 3417000000
+      },
+      "reposo_antes_liberar": {
+        "duracion_s": 0.30000000000000004,
+        "v_media_neta_m_s": 1.919594937970283,
+        "w_media_neta_rad_s": 5.3051665859012855,
+        "excursion_pos_max_m": 0.575878481391085,
+        "excursion_yaw_max_rad": 1.591549975770386,
+        "ultimo_ns": 4217000000
+      },
+      "odom_al_liberar": {
+        "tipo": "odom",
+        "ns": 4218000000,
+        "v": 1.5701735794419884e-13,
+        "w": -2.077254106122862e-13
+      },
+      "edad_odom_s": 0.006,
+      "edad_mundo_s": 0.007,
+      "error_colocacion_m": 9.571302361995331e-05,
+      "error_colocacion_yaw_rad": 5.691349613812235e-10,
+      "primer_scan_tras_inicio_s": 0.17600000000000002,
+      "edad_primer_estado_s": 0.01,
+      "desplazamiento_posterior_max_m": 0.0005148975888253092,
+      "primera_observacion": [
+        0.22246138751506805,
+        0.8009276390075684,
+        0.7129718065261841,
+        0.4268011152744293,
+        0.1933130919933319,
+        0.43521853463338767,
+        0.6115990333137391
+      ],
+      "primera_accion_calculada_no_ejecutada": 2,
+      "comprobaciones": {
+        "posicion_colocada": true,
+        "orientacion_colocada": true,
+        "reposo_mundo": false,
+        "reposo_odom": true,
+        "datos_reposo_recientes": true,
+        "estados_posteriores_al_reinicio": true,
+        "primer_scan_en_un_periodo_mas_margen": true,
+        "primer_estado_reciente": true,
+        "sin_desplazamiento_residual_mayor_5mm": true
+      },
+      "cumple": false
+    },
+    {
+      "ensayo": 2,
+      "condicion_previa": "giro_izquierda",
+      "ejecucion_id": "64e781bb07774225adc1070a743b3dd9",
+      "movimiento_previo": {
+        "duracion_s": 0.30000000000000004,
+        "v_media_neta_m_s": 0.02980958872208762,
+        "w_media_neta_rad_s": 1.003055508130665,
+        "excursion_pos_max_m": 0.008942876616626287,
+        "excursion_yaw_max_rad": 0.3009166524391995,
+        "ultimo_ns": 7567000000
+      },
+      "reposo_antes_liberar": {
+        "duracion_s": 0.30000000000000004,
+        "v_media_neta_m_s": 1.8274493316563976,
+        "w_media_neta_rad_s": 8.545014337276843,
+        "excursion_pos_max_m": 0.5482347994969193,
+        "excursion_yaw_max_rad": 2.563504301183053,
+        "ultimo_ns": 9817000000
+      },
+      "odom_al_liberar": {
+        "tipo": "odom",
+        "ns": 9818000000,
+        "v": -2.983724378680108e-14,
+        "w": -8.673617379884035e-15
+      },
+      "edad_odom_s": 0.003,
+      "edad_mundo_s": 0.004,
+      "error_colocacion_m": 0.00015620578556245588,
+      "error_colocacion_yaw_rad": 3.876356546861359e-06,
+      "primer_scan_tras_inicio_s": 0.17900000000000002,
+      "edad_primer_estado_s": 0.01,
+      "desplazamiento_posterior_max_m": 0.0005394200705272838,
+      "primera_observacion": [
+        0.2224801480770111,
+        0.8005891442298889,
+        0.7126603126525879,
+        0.4265981614589691,
+        0.19304095208644867,
+        0.4352631595316969,
+        0.6114792758857895
+      ],
+      "primera_accion_calculada_no_ejecutada": 2,
+      "comprobaciones": {
+        "posicion_colocada": true,
+        "orientacion_colocada": true,
+        "reposo_mundo": false,
+        "reposo_odom": true,
+        "datos_reposo_recientes": true,
+        "estados_posteriores_al_reinicio": true,
+        "primer_scan_en_un_periodo_mas_margen": true,
+        "primer_estado_reciente": true,
+        "sin_desplazamiento_residual_mayor_5mm": true
+      },
+      "cumple": false
+    },
+    {
+      "ensayo": 3,
+      "condicion_previa": "giro_derecha",
+      "ejecucion_id": "c54d75a4b26d482e847a9873f47434ff",
+      "movimiento_previo": {
+        "duracion_s": 0.30000000000000004,
+        "v_media_neta_m_s": 0.067286017463177,
+        "w_media_neta_rad_s": 1.0687815193503072,
+        "excursion_pos_max_m": 0.020185805238953105,
+        "excursion_yaw_max_rad": 0.3206344558050922,
+        "ultimo_ns": 13117000000
+      },
+      "reposo_antes_liberar": {
+        "duracion_s": 0.30000000000000004,
+        "v_media_neta_m_s": 0.0017593435239243922,
+        "w_media_neta_rad_s": 6.496199874324777e-09,
+        "excursion_pos_max_m": 0.0005278030571773178,
+        "excursion_yaw_max_rad": 1.9488599622974334e-09,
+        "ultimo_ns": 17217000000
+      },
+      "odom_al_liberar": {
+        "tipo": "odom",
+        "ns": 17218000000,
+        "v": -2.914335439641036e-14,
+        "w": -1.734723475976807e-14
+      },
+      "edad_odom_s": 0.005,
+      "edad_mundo_s": 0.006,
+      "error_colocacion_m": 0.0005560333611419418,
+      "error_colocacion_yaw_rad": 2.438762303214048e-09,
+      "primer_scan_tras_inicio_s": 0.17700000000000002,
+      "edad_primer_estado_s": 0.02,
+      "desplazamiento_posterior_max_m": 0.0004860562352046717,
+      "primera_observacion": [
+        0.22213523089885712,
+        0.7997044324874878,
+        0.7118831276893616,
+        0.42676815390586853,
+        0.19285152852535248,
+        0.4351800188154421,
+        0.6115217141725443
+      ],
+      "primera_accion_calculada_no_ejecutada": 2,
+      "comprobaciones": {
+        "posicion_colocada": true,
+        "orientacion_colocada": true,
+        "reposo_mundo": true,
+        "reposo_odom": true,
+        "datos_reposo_recientes": true,
+        "estados_posteriores_al_reinicio": true,
+        "primer_scan_en_un_periodo_mas_margen": true,
+        "primer_estado_reciente": true,
+        "sin_desplazamiento_residual_mayor_5mm": true
+      },
+      "cumple": true
+    },
+    {
+      "ensayo": 4,
+      "condicion_previa": "reposo",
+      "ejecucion_id": "eb062e724af14076b7234496ba106aad",
+      "movimiento_previo": {
+        "duracion_s": 0.30000000000000004,
+        "v_media_neta_m_s": 0.00030215382371111157,
+        "w_media_neta_rad_s": 1.9613637735869343e-09,
+        "excursion_pos_max_m": 9.240488084113871e-05,
+        "excursion_yaw_max_rad": 5.884091320760803e-10,
+        "ultimo_ns": 20717000000
+      },
+      "reposo_antes_liberar": {
+        "duracion_s": 0.30000000000000004,
+        "v_media_neta_m_s": 0.0016286303191754303,
+        "w_media_neta_rad_s": 5.062186965905841e-09,
+        "excursion_pos_max_m": 0.0004885890957526291,
+        "excursion_yaw_max_rad": 1.5186560897717527e-09,
+        "ultimo_ns": 21617000000
+      },
+      "odom_al_liberar": {
+        "tipo": "odom",
+        "ns": 21618000000,
+        "v": -2.914335439641036e-14,
+        "w": -1.734723475976807e-14
+      },
+      "edad_odom_s": 0.004,
+      "edad_mundo_s": 0.005,
+      "error_colocacion_m": 0.0005072849849266683,
+      "error_colocacion_yaw_rad": 1.6181820328142749e-09,
+      "primer_scan_tras_inicio_s": 0.17800000000000002,
+      "edad_primer_estado_s": 0.01,
+      "desplazamiento_posterior_max_m": 0.0004114656920241723,
+      "primera_observacion": [
+        0.22219818830490112,
+        0.7999619245529175,
+        0.7121122479438782,
+        0.4267750382423401,
+        0.19292381405830383,
+        0.4351535677637867,
+        0.611468567788739
+      ],
+      "primera_accion_calculada_no_ejecutada": 2,
+      "comprobaciones": {
+        "posicion_colocada": true,
+        "orientacion_colocada": true,
+        "reposo_mundo": true,
+        "reposo_odom": true,
+        "datos_reposo_recientes": true,
+        "estados_posteriores_al_reinicio": true,
+        "primer_scan_en_un_periodo_mas_margen": true,
+        "primer_estado_reciente": true,
+        "sin_desplazamiento_residual_mayor_5mm": true
+      },
+      "cumple": true
+    },
+    {
+      "ensayo": 5,
+      "condicion_previa": "giro_izquierda",
+      "ejecucion_id": "172f4d8f9af64c33b7ecd31bb4705c3c",
+      "movimiento_previo": {
+        "duracion_s": 0.30000000000000004,
+        "v_media_neta_m_s": 0.03281681131960639,
+        "w_media_neta_rad_s": 0.8798503322133749,
+        "excursion_pos_max_m": 0.009845043395881919,
+        "excursion_yaw_max_rad": 0.26395509966401254,
+        "ultimo_ns": 24967000000
+      },
+      "reposo_antes_liberar": {
+        "duracion_s": 0.30000000000000004,
+        "v_media_neta_m_s": 0.0009587084373775214,
+        "w_media_neta_rad_s": 9.458893123944395e-05,
+        "excursion_pos_max_m": 0.00028761253121325646,
+        "excursion_yaw_max_rad": 2.837667937183319e-05,
+        "ultimo_ns": 27567000000
+      },
+      "odom_al_liberar": {
+        "tipo": "odom",
+        "ns": 27558000000,
+        "v": 0.0,
+        "w": 0.0
+      },
+      "edad_odom_s": 0.018000000000000002,
+      "edad_mundo_s": 0.009000000000000001,
+      "error_colocacion_m": 0.000420590847403625,
+      "error_colocacion_yaw_rad": 4.1476056700462394e-05,
+      "primer_scan_tras_inicio_s": 0.024,
+      "edad_primer_estado_s": 0.060000000000000005,
+      "desplazamiento_posterior_max_m": 6.0521756252403425e-05,
+      "primera_observacion": [
+        0.2223665714263916,
+        0.799845278263092,
+        0.711993396282196,
+        0.4264843463897705,
+        0.19268783926963806,
+        0.4353833286530735,
+        0.6115994461656438
+      ],
+      "primera_accion_calculada_no_ejecutada": 2,
+      "comprobaciones": {
+        "posicion_colocada": true,
+        "orientacion_colocada": true,
+        "reposo_mundo": true,
+        "reposo_odom": true,
+        "datos_reposo_recientes": true,
+        "estados_posteriores_al_reinicio": true,
+        "primer_scan_en_un_periodo_mas_margen": true,
+        "primer_estado_reciente": true,
+        "sin_desplazamiento_residual_mayor_5mm": true
+      },
+      "cumple": true
+    },
+    {
+      "ensayo": 6,
+      "condicion_previa": "giro_derecha",
+      "ejecucion_id": "80181f6df40742a982ea3cc82e2a9896",
+      "movimiento_previo": {
+        "duracion_s": 0.30000000000000004,
+        "v_media_neta_m_s": 0.0688941036996756,
+        "w_media_neta_rad_s": 0.9937932162202044,
+        "excursion_pos_max_m": 0.020668231109902683,
+        "excursion_yaw_max_rad": 0.29813796486606137,
+        "ultimo_ns": 31017000000
+      },
+      "reposo_antes_liberar": {
+        "duracion_s": 0.30000000000000004,
+        "v_media_neta_m_s": 2.295776885986809,
+        "w_media_neta_rad_s": 6.045658278620761,
+        "excursion_pos_max_m": 0.6887330657960428,
+        "excursion_yaw_max_rad": 1.8136974835862285,
+        "ultimo_ns": 36167000000
+      },
+      "odom_al_liberar": {
+        "tipo": "odom",
+        "ns": 36158000000,
+        "v": 1.4988010832439613e-13,
+        "w": -3.469446951953614e-13
+      },
+      "edad_odom_s": 0.018000000000000002,
+      "edad_mundo_s": 0.009000000000000001,
+      "error_colocacion_m": 6.770141838638539e-05,
+      "error_colocacion_yaw_rad": 3.755176392061799e-09,
+      "primer_scan_tras_inicio_s": 0.024,
+      "edad_primer_estado_s": 0.05,
+      "desplazamiento_posterior_max_m": 0.000566093297578556,
+      "primera_observacion": [
+        0.22224323451519012,
+        0.8001501560211182,
+        0.7122795581817627,
+        0.4267803430557251,
+        0.19298046827316284,
+        0.435233347428105,
+        0.611628754098741
+      ],
+      "primera_accion_calculada_no_ejecutada": 2,
+      "comprobaciones": {
+        "posicion_colocada": true,
+        "orientacion_colocada": true,
+        "reposo_mundo": false,
+        "reposo_odom": true,
+        "datos_reposo_recientes": true,
+        "estados_posteriores_al_reinicio": true,
+        "primer_scan_en_un_periodo_mas_margen": true,
+        "primer_estado_reciente": true,
+        "sin_desplazamiento_residual_mayor_5mm": true
+      },
+      "cumple": false
+    }
+  ],
+  "cumplen": 3,
+  "amplitud_primera_observacion_normalizada": [
+    0.0003449171781539917,
+    0.0012232065200805664,
+    0.0010886788368225098,
+    0.0003167688846588135,
+    0.0006252527236938477,
+    0.00022976088928677862,
+    0.00016018631000191963
+  ],
+  "acciones_iniciales_calculadas": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2
+  ],
+  "alcance": "Seis reinicios en una sesi\u00f3n; no prueba de navegaci\u00f3n ni determinismo exacto."
+}

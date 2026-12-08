@@ -1,0 +1,53 @@
+{
+  "modo": "desactualizado",
+  "episodios": [
+    {
+      "episodio": 1,
+      "ejecucion_id": "6543e582aa6b452ab4081dc70151879c",
+      "resultado": "colision",
+      "tiempo_simulado_s": 6.214,
+      "longitud_trayectoria_m": 0.682188698298266,
+      "distancia_meta_m": 0.8088934267007785,
+      "decisiones_con_tiempo": 31,
+      "tiempo_decision_medio_ms": 1.5074870967741936,
+      "tiempo_decision_max_ms": 21.5547,
+      "resultado_path": "/mnt/c/ProyectoKairo/resultados/astar/piloto_4070_20261108_v2/desactualizado/simulacion/evaluaciones/astar_desactualizado/6543e582aa6b452ab4081dc70151879c/resultado.json",
+      "estado_plan": "ruta",
+      "tiempo_planificacion_ms": 19.9511,
+      "longitud_planificada_m": 1.3516847475063296,
+      "episodio_mapa": 0
+    },
+    {
+      "episodio": 2,
+      "ejecucion_id": "120fdd7295eb4fe5bffa7b416a7a686e",
+      "resultado": "tiempo_agotado",
+      "tiempo_simulado_s": 60.0,
+      "longitud_trayectoria_m": 8.947531259862052e-05,
+      "distancia_meta_m": 1.0959092390265326,
+      "decisiones_con_tiempo": 300,
+      "tiempo_decision_medio_ms": 0.010134,
+      "tiempo_decision_max_ms": 0.3581,
+      "resultado_path": "/mnt/c/ProyectoKairo/resultados/astar/piloto_4070_20261108_v2/desactualizado/simulacion/evaluaciones/astar_desactualizado/120fdd7295eb4fe5bffa7b416a7a686e/resultado.json",
+      "estado_plan": "sin_ruta",
+      "tiempo_planificacion_ms": 43.7056,
+      "longitud_planificada_m": 0,
+      "episodio_mapa": 1
+    },
+    {
+      "episodio": 3,
+      "ejecucion_id": "e3bbd81644524638824d23905c96b222",
+      "resultado": "tiempo_agotado",
+      "tiempo_simulado_s": 60.0,
+      "longitud_trayectoria_m": 0.022205414235393232,
+      "distancia_meta_m": 1.2249163478460496,
+      "decisiones_con_tiempo": 299,
+      "tiempo_decision_medio_ms": 0.0083,
+      "tiempo_decision_max_ms": 0.0461,
+      "resultado_path": "/mnt/c/ProyectoKairo/resultados/astar/piloto_4070_20261108_v2/desactualizado/simulacion/evaluaciones/astar_desactualizado/e3bbd81644524638824d23905c96b222/resultado.json",
+      "estado_plan": "sin_ruta",
+      "tiempo_planificacion_ms": 82.27199999999999,
+      "longitud_planificada_m": 0,
+      "episodio_mapa": 2
+    }
+  ]
+}

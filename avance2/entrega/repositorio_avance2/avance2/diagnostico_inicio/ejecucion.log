@@ -1,0 +1,9 @@
+[INFO] [1794189959.111846616] [gestor_episodios]: Deteniendo Kairo y bloqueando el accionamiento
+[INFO] [1794189968.293827705] [gestor_episodios]: Episodio listo: /mnt/c/ProyectoKairo/avance2/diagnostico_inicio/simulacion/escenario_actual.json
+{"yaw": -0.62919, "pose_mundo": [0.7002497166939052, 0.8335461124696814, -0.6291900014172266], "angle_min": 0.0, "angle_increment": 0.01745329238474369, "min_raw": 0.14764122664928436, "angulo_min_raw": 2.199114840477705, "min_centro": [0.12874577468431148, 0.14764122664928436]}
+[INFO] [1794189970.095408129] [gestor_episodios]: Deteniendo Kairo y bloqueando el accionamiento
+[INFO] [1794189973.686506092] [gestor_episodios]: Episodio listo: /mnt/c/ProyectoKairo/avance2/diagnostico_inicio/simulacion/escenario_actual.json
+{"yaw": 0.0, "pose_mundo": [0.7008736100645759, 0.8330000000824032, 9.562188157120669e-10], "angle_min": 0.0, "angle_increment": 0.01745329238474369, "min_raw": 0.1670101284980774, "angulo_min_raw": 1.5707963146269321, "min_centro": [0.1669759060962635, 0.1670101284980774]}
+[INFO] [1794189975.262566538] [gestor_episodios]: Deteniendo Kairo y bloqueando el accionamiento
+[INFO] [1794189978.661907497] [gestor_episodios]: Episodio listo: /mnt/c/ProyectoKairo/avance2/diagnostico_inicio/simulacion/escenario_actual.json
+{"yaw": 0.62919, "pose_mundo": [0.700584009370815, 0.8326972108494837, 0.6291899990184222], "angle_min": 0.0, "angle_increment": 0.01745329238474369, "min_raw": 0.1863967925310135, "angulo_min_raw": 0.9424777887761593, "min_centro": [0.1675010129815078, 0.1863967925310135]}

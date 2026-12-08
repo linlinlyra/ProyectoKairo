@@ -1,0 +1,1 @@
+9cb2950ddf1c65791329d717f40ef16522e029f22cb2f4bb1ff5d3538b86d4ef  /mnt/c/ProyectoKairo/resultados/dqn/repeticiones_giros_20261108_085208_X0T54V/repeticion_1/modelo_evaluado.sdf

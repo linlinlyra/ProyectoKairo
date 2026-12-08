@@ -1,0 +1,21 @@
+﻿**********************
+Inicio de la transcripción de Windows PowerShell
+Hora de inicio: 20261205184245
+Nombre de usuario: DESKTOP-7BR5VU3\Usuario
+Usuario RunAs: DESKTOP-7BR5VU3\Usuario
+Nombre de la configuración: 
+Máquina: DESKTOP-7BR5VU3 (Microsoft Windows NT 10.0.26300.0)
+Aplicación host: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe -NoExit -ExecutionPolicy Bypass -Command Set-Location C:\ProyectoKairo; Start-Transcript -Path C:\ProyectoKairo\tmp\toma_astar_9.log; .\avance3\grabar.ps1 -Metodo astar_perfecto -Episodio 9
+Id. de proceso: 32172
+PSVersion: 5.1.26100.10068
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.10068
+BuildVersion: 10.0.26100.10068
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+La transcripción ha comenzado. El archivo de salida es C:\ProyectoKairo\tmp\toma_astar_9.log
+/mnt/c/ProyectoKairo/resultados/demo_grabacion/astar_62ddaa9d
+Esperando las rutas de MATLAB...

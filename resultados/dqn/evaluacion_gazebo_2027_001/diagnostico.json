@@ -1,0 +1,7 @@
+{
+  "muestras_monitor": 701,
+  "edad_scan_media_s": 0.033616262482168334,
+  "edad_scan_p95_s": 0.20800000000000002,
+  "edad_scan_max_s": 0.221,
+  "pasos_sin_registro": 0
+}

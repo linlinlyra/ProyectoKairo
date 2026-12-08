@@ -1,0 +1,15 @@
+{
+  "entradas": 10,
+  "error_w_max": 0.0010073648887367614,
+  "error_v_max": 6.19962164469523e-05,
+  "tol_w": 0.06,
+  "tol_v": 0.003,
+  "cumple": true,
+  "rejilla_inferencias_adicionales": 1375,
+  "agente_gym_verificado": true,
+  "sha256_config": "cf4c0fdf31f76c0a2ef692cdf7be807a317e903ba743d29807a0195560d56a6c",
+  "sha256_motor_python": "0731f7e8c085fa13b20a9f7209a847fcf6480c51d48593e2d8d783561438c2b1",
+  "reglas_cubiertas_matlab_python": 45,
+  "cobertura_error_w_max": 0.0007784163265347477,
+  "cobertura_error_v_max": 4.071377690228334e-05
+}

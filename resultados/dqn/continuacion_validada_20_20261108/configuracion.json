@@ -1,0 +1,29 @@
+{
+  "fase": "gazebo_validacion_periodica",
+  "dqn": {
+    "seed": 4100,
+    "gamma": 0.99,
+    "learning_rate": 5e-05,
+    "batch_size": 64,
+    "replay_capacity": 20000,
+    "target_interval": 500,
+    "epsilon_decay": 0.995,
+    "epsilon_min": 0.05,
+    "gradient_clip": 10.0
+  },
+  "epsilon_inicial": 0.2,
+  "semilla_entrenamiento": 4100,
+  "semilla_validacion": 4070,
+  "semilla_prueba_reservada": 4090,
+  "validar_cada": 5,
+  "episodios_validacion": 3,
+  "ruido": {
+    "sigma_dist": 0.01,
+    "sigma_pos": 0.005,
+    "sigma_yaw": 0.01
+  },
+  "sha256_inicial": "4b1b3e2db07906db96eb569c55494ff6543b539dcdeb7514a5ca3ceb7269cbfd",
+  "sha256_modelo": "9cb2950ddf1c65791329d717f40ef16522e029f22cb2f4bb1ff5d3538b86d4ef",
+  "sha256_mundo": "7db3d95520ebbecb8fab12bdecfc61c07b3690b695bb68ea7b7aad87334969de",
+  "regla_seleccion": "Solo aumenta el n\u00famero de metas; empates conservan el anterior."
+}

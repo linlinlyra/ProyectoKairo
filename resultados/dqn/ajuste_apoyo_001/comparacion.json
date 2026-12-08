@@ -1,0 +1,18 @@
+[
+  {
+    "Ensayo": "cerrado_izquierda",
+    "ErrorYawAntesRad": 1.0600552288425666,
+    "ErrorYawCandidatoRad": 0.9676658539739178,
+    "MejoraPorcentaje": 8.715524658986418,
+    "ErrorPosAntesM": 0.016869917684147286,
+    "ErrorPosCandidatoM": 0.02290197222655734
+  },
+  {
+    "Ensayo": "cerrado_derecha",
+    "ErrorYawAntesRad": 0.8369774232799554,
+    "ErrorYawCandidatoRad": 0.8736114454512445,
+    "MejoraPorcentaje": -4.37694269311677,
+    "ErrorPosAntesM": 0.11435309401208155,
+    "ErrorPosCandidatoM": 0.11852324469511212
+  }
+]

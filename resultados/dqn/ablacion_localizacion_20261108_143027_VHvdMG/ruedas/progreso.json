@@ -1,0 +1,26 @@
+{
+  "estado": "interrumpido",
+  "semilla": 4070,
+  "episodios_solicitados": 3,
+  "sha256_politica": "4b1b3e2db07906db96eb569c55494ff6543b539dcdeb7514a5ca3ceb7269cbfd",
+  "episodio_actual": null,
+  "detalle": "Detén teleoperación/controladores antes de cambiar el episodio",
+  "episodios_completados": 0,
+  "episodios": [],
+  "intentos_infraestructura": [
+    {
+      "episodio": 1,
+      "intento": 1,
+      "ejecucion_id": null,
+      "error": "Detén teleoperación/controladores antes de cambiar el episodio"
+    },
+    {
+      "episodio": 1,
+      "intento": 2,
+      "ejecucion_id": null,
+      "error": "Detén teleoperación/controladores antes de cambiar el episodio"
+    }
+  ],
+  "segundos_sesion": 4.100522476000002,
+  "actualizado_utc": "2026-11-08T19:30:37.411529+00:00"
+}

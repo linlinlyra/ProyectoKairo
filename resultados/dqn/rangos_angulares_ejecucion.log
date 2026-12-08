@@ -1,0 +1,65 @@
+Lote: /mnt/c/ProyectoKairo/resultados/dqn/rangos_angulares_20261108_101548_zfhA9n
+test_solo_muestrea_tripletes_observados_y_es_reproducible (test_rangos_angulares.TestMuestreo.test_solo_muestrea_tripletes_observados_y_es_reproducible) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 0.054s
+
+OK
+[INFO] [1794150954.576261468] [gestor_episodios]: Deteniendo Kairo y bloqueando el accionamiento
+[INFO] [1794150964.241587473] [gestor_episodios]: Episodio listo: /mnt/c/ProyectoKairo/resultados/dqn/rangos_angulares_20261108_101548_zfhA9n/rangos_izquierda/escenario_actual.json
+{"secuencia": 1, "nombre": "rangos_izquierda", "acciones": [0, 1, 2, 4, 3, 0], "muestras": 61, "ejecucion_id": "9362221b546d4d81a383b6d827653c9d", "ultimo_tiempo_s": 4.343}
+[INFO] [1794150977.402515141] [gestor_episodios]: Deteniendo Kairo y bloqueando el accionamiento
+[INFO] [1794150981.075302818] [gestor_episodios]: Episodio listo: /mnt/c/ProyectoKairo/resultados/dqn/rangos_angulares_20261108_101548_zfhA9n/rangos_derecha/escenario_actual.json
+{"secuencia": 2, "nombre": "rangos_derecha", "acciones": [0, 3, 4, 2, 1, 0], "muestras": 66, "ejecucion_id": "38e86d3b8e8a46df8efe43646c24cde9", "ultimo_tiempo_s": 4.388}
+{
+  "rangos_congelados": {
+    "acceleration": {
+      "min": 0.7,
+      "max": 1.2
+    },
+    "braking": {
+      "min": 0.4,
+      "max": 1.5000000000000002
+    },
+    "delay": {
+      "min": 0.0,
+      "max": 0.1
+    }
+  },
+  "criterio": {
+    "cobertura_min": 0.9,
+    "max_fuera_banda_rad": 0.15,
+    "rmse_mejor_miembro_fijo_max_rad": 0.15
+  },
+  "tolerancia_numerica_cobertura_rad": 1e-06,
+  "parametros_reajustados": false,
+  "cubre_estas_secuencias_segun_criterio": false,
+  "ensayos": [
+    {
+      "ensayo": "rangos_izquierda",
+      "uuid": "9362221b546d4d81a383b6d827653c9d",
+      "muestras": 61,
+      "cobertura_empirica": 0.6229508196721312,
+      "max_fuera_banda_rad": 0.04829921600036571,
+      "rmse_mejor_miembro_fijo_oraculo_rad": 0.19460189844343273,
+      "rmse_medio_miembros_rad": 0.28339612074151116,
+      "anchura_media_banda_rad": 0.4564876980874332,
+      "anchura_maxima_banda_rad": 1.5527122222222312,
+      "cumple": false
+    },
+    {
+      "ensayo": "rangos_derecha",
+      "uuid": "38e86d3b8e8a46df8efe43646c24cde9",
+      "muestras": 66,
+      "cobertura_empirica": 0.8333333333333334,
+      "max_fuera_banda_rad": 0.0006194123772474292,
+      "rmse_mejor_miembro_fijo_oraculo_rad": 0.15927849330697755,
+      "rmse_medio_miembros_rad": 0.2904220982777124,
+      "anchura_media_banda_rad": 0.4463558585858609,
+      "anchura_maxima_banda_rad": 1.568597222222231,
+      "cumple": false
+    }
+  ],
+  "limite": "Envolvente descriptiva; no probabilidad calibrada ni \u00e9xito de navegaci\u00f3n.",
+  "nota_oraculo": "El mejor miembro se elige usando la trayectoria real solo para diagn\u00f3stico; no mide precisi\u00f3n de un modelo elegido antes del episodio."
+}

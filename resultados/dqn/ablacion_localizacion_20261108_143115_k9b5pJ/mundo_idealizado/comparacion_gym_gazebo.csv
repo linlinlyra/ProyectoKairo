@@ -1,0 +1,4 @@
+episodio,gazebo_resultado,gym_resultado,gazebo_tiempo_s,gym_tiempo_s,gazebo_longitud_m,gym_longitud_m
+1,meta,meta,6.4,5.6000000000000005,0.802969493582336,0.7800000000000005
+2,meta,meta,9.609,7.0,1.2037813806979392,0.9900000000000007
+3,colision,meta,5.402,8.6,0.3950200013076945,1.1500000000000008

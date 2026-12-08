@@ -1,0 +1,15 @@
+  <!-- Meta visible, sin colisión: su base está sobre el suelo z=0 -->
+  <model name="meta_visual">
+    <static>true</static>
+    <pose>0 0 0.012 0 0 0</pose>
+    <link name="marcador">
+      <visual name="disco_verde">
+        <geometry><cylinder><radius>0.06</radius><length>0.024</length></cylinder></geometry>
+        <material>
+          <ambient>0.05 0.8 0.12 1</ambient>
+          <diffuse>0.05 0.8 0.12 1</diffuse>
+          <emissive>0.01 0.25 0.02 1</emissive>
+        </material>
+      </visual>
+    </link>
+  </model>

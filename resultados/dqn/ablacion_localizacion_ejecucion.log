@@ -1,0 +1,31 @@
+Ablación: /mnt/c/ProyectoKairo/resultados/dqn/ablacion_localizacion_20261108_143115_k9b5pJ
+Completado: ruedas
+Completado: mundo_idealizado
+{
+  "diagnostico": {
+    "ruedas": {
+      "muestras": 373,
+      "error_ruedas_pos_max_m": 0.41341119805960697,
+      "error_ruedas_pos_mediana_m": 0.31590832594431756,
+      "error_ruedas_yaw_max_rad": 1.5427385799601865,
+      "edad_estado_media_s": 0.011557640750670242,
+      "desfase_pose_max_s": 0.037000000000000005
+    },
+    "mundo_idealizado": {
+      "muestras": 113,
+      "error_ruedas_pos_max_m": 0.8559956269213851,
+      "error_ruedas_pos_mediana_m": 0.074962259071879,
+      "error_ruedas_yaw_max_rad": 2.903544847527534,
+      "edad_estado_media_s": 0.012300884955752213,
+      "desfase_pose_max_s": 0.17600000000000002
+    }
+  },
+  "uuid_unicos": 6,
+  "geometria_nominal_igual": true,
+  "incidencias": {
+    "ruedas": [],
+    "mundo_idealizado": []
+  },
+  "politica_y_fisica_sin_cambios": true,
+  "prueba_formal": false
+}

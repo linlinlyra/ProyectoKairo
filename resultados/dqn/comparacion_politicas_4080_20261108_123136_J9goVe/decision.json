@@ -1,0 +1,10 @@
+{
+  "Resultado": "La candidata no se adopta como reemplazo",
+  "OriginalMetas": 6,
+  "CandidataMetas": 1,
+  "EpisodiosPorPolitica": 20,
+  "DiferenciaPuntos": -25,
+  "NingunaCumple70": true,
+  "PoliticaOriginalConservada": true,
+  "Siguiente": "Entrenamiento con validación periódica en escenarios separados y selección de checkpoint; prueba futura independiente de 4080."
+}

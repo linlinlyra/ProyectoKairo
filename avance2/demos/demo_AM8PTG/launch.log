@@ -1,0 +1,42 @@
+[INFO] [launch]: All log files can be found below /home/lyralin/.ros/log/2026-11-09-15-54-49-845931-DESKTOP-7BR5VU3-1722
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [gz-1]: process started with pid [1744]
+[INFO] [parameter_bridge-2]: process started with pid [1745]
+[INFO] [emulador_sensores-3]: process started with pid [1746]
+[INFO] [estado-4]: process started with pid [1747]
+[INFO] [monitor_episodios-5]: process started with pid [1748]
+[INFO] [python-6]: process started with pid [1749]
+[parameter_bridge-2] [INFO] [1794257690.414072626] [kairo_bridge]: Creating ROS->GZ service bridge [/world/arena_2x2/control (ros_gz_interfaces/srv/ControlWorld -> /)]
+[parameter_bridge-2] [INFO] [1794257690.445012280] [kairo_bridge]: Creating ROS->GZ service bridge [/world/arena_2x2/set_pose/blocking (ros_gz_interfaces/srv/SetEntityPose -> /)]
+[parameter_bridge-2] [INFO] [1794257691.431313357] [kairo_bridge]: Creating GZ->ROS Bridge: [/scan (gz.msgs.LaserScan) -> /scan (sensor_msgs/msg/LaserScan)] (Lazy 0)
+[parameter_bridge-2] [INFO] [1794257691.443621933] [kairo_bridge]: Creating GZ->ROS Bridge: [/odom (gz.msgs.Odometry) -> /odom (nav_msgs/msg/Odometry)] (Lazy 0)
+[parameter_bridge-2] [INFO] [1794257691.460093191] [kairo_bridge]: Creating ROS->GZ Bridge: [/cmd_vel (geometry_msgs/msg/Twist) -> /cmd_vel (gz.msgs.Twist)] (Lazy 0)
+[parameter_bridge-2] [INFO] [1794257691.472136470] [kairo_bridge]: Creating GZ->ROS Bridge: [/world/arena_2x2/clock (gz.msgs.Clock) -> /clock (rosgraph_msgs/msg/Clock)] (Lazy 0)
+[parameter_bridge-2] [INFO] [1794257691.485375881] [kairo_bridge]: Creating GZ->ROS Bridge: [/kairo/poses_mundo (gz.msgs.Pose_V) -> /kairo/poses_mundo (tf2_msgs/msg/TFMessage)] (Lazy 0)
+[parameter_bridge-2] [INFO] [1794257691.501797592] [kairo_bridge]: Creating ROS->GZ Bridge: [/model/Kairo/enable (std_msgs/msg/Bool) -> /model/Kairo/enable (gz.msgs.Boolean)] (Lazy 0)
+[parameter_bridge-2] [INFO] [1794257691.816047651] [kairo_bridge]: Passing message from ROS std_msgs/msg/Bool to Gazebo gz.msgs.Boolean (showing msg only once per type)
+[parameter_bridge-2] [INFO] [1794257691.816260065] [kairo_bridge]: Passing message from ROS geometry_msgs/msg/Twist to Gazebo gz.msgs.Twist (showing msg only once per type)
+[gz-1] [1;33mWarning [Utils.cc:132][0m [/sdf/model[@name="turtlebot3_burger"]/link[@name="base_scan"]/sensor[@name="hls_lfcd_lds"]/gz_frame_id:/mnt/c/ProyectoKairo/modelos/kairo_burger_wsl/model.sdf:L133]: XML Element[gz_frame_id], child of element[sensor], not defined in SDF. Copying[gz_frame_id] as children of [sensor].
+[estado-4] [INFO] [1794257693.453717432] [estado_kairo]: Esperando escenario válido: Episodio en transición o con error
+[estado-4] [INFO] [1794257693.479935974] [estado_kairo]: Estado a 5 Hz; escenario: /mnt/c/ProyectoKairo/avance2/demos/demo_AM8PTG/simulacion/escenario_actual.json
+[gz-1] [1;33mWarning [Utils.cc:132][0m [/sdf/model[@name="turtlebot3_burger"]/link[@name="base_scan"]/sensor[@name="hls_lfcd_lds"]/gz_frame_id:/mnt/c/ProyectoKairo/modelos/kairo_burger_wsl/model.sdf:L133]: XML Element[gz_frame_id], child of element[sensor], not defined in SDF. Copying[gz_frame_id] as children of [sensor].
+[emulador_sensores-3] [INFO] [1794257694.237262553] [emulador_sensores]: Cinco Range a 5 Hz; ángulos: +70, +35, 0, -35, -70 grados
+[monitor_episodios-5] [INFO] [1794257694.417422767] [monitor_episodios]: Monitor listo; esperando episodios en /mnt/c/ProyectoKairo/avance2/demos/demo_AM8PTG/simulacion/escenario_actual.json
+[gz-1] [1;33mWarning [Utils.cc:132][0m [/sdf/model[@name="Kairo"]/link[@name="base_scan"]/sensor[@name="hls_lfcd_lds"]/gz_frame_id:<data-string>:L166]: XML Element[gz_frame_id], child of element[sensor], not defined in SDF. Copying[gz_frame_id] as children of [sensor].
+[gz-1] [1;33mWarning [Utils.cc:132][0m [/sdf/model[@name="Kairo"]/link[@name="base_scan"]/sensor[@name="hls_lfcd_lds"]/gz_frame_id:<data-string>:L166]: XML Element[gz_frame_id], child of element[sensor], not defined in SDF. Copying[gz_frame_id] as children of [sensor].
+[monitor_episodios-5] [INFO] [1794257701.497702489] [monitor_episodios]: Preparando evaluación: seed=4200, episodio=1002, método=difuso_demo
+[estado-4] [INFO] [1794257701.902090924] [estado_kairo]: Meta cargada: {'x': 0.7, 'y': 0.0}; origen odom: {'frame_id': 'odom', 'x': -0.7003301775996136, 'y': -1.9258391839293072e-11, 'yaw_rad': -6.522045635737698e-10}
+[estado-4] [INFO] [1794257701.983379324] [estado_kairo]: Esperando cinco rangos y odometría
+[monitor_episodios-5] [INFO] [1794257702.059823833] [monitor_episodios]: Episodio activo: 300 pasos de 0,2 s desde sensores disponibles
+[estado-4] [INFO] [1794257702.155339168] [estado_kairo]: Publicando /estado_kairo: siete valores a 5 Hz
+[gz-1] [1;33mWarning [Utils.cc:132][0m [/sdf/model[@name="Kairo"]/link[@name="base_scan"]/sensor[@name="hls_lfcd_lds"]/gz_frame_id:<data-string>:L166]: XML Element[gz_frame_id], child of element[sensor], not defined in SDF. Copying[gz_frame_id] as children of [sensor].
+[gz-1] [1;33mWarning [Utils.cc:132][0m [/sdf/model[@name="Kairo"]/link[@name="base_scan"]/sensor[@name="hls_lfcd_lds"]/gz_frame_id:<data-string>:L166]: XML Element[gz_frame_id], child of element[sensor], not defined in SDF. Copying[gz_frame_id] as children of [sensor].
+[gz-1] [1;33mWarning [Utils.cc:132][0m [/sdf/model[@name="Kairo"]/link[@name="base_scan"]/sensor[@name="hls_lfcd_lds"]/gz_frame_id:<data-string>:L166]: XML Element[gz_frame_id], child of element[sensor], not defined in SDF. Copying[gz_frame_id] as children of [sensor].
+[WARNING] [launch]: user interrupted with ctrl-c (SIGINT)
+[parameter_bridge-2] [INFO] [1794258003.792013859] [rclcpp]: signal_handler(signum=2)
+[ERROR] [parameter_bridge-2]: process has died [pid 1745, exit code -11, cmd '/opt/ros/lyrical/lib/ros_gz_bridge/parameter_bridge /world/arena_2x2/control@ros_gz_interfaces/srv/ControlWorld /world/arena_2x2/set_pose/blocking@ros_gz_interfaces/srv/SetEntityPose --ros-args -r __node:=kairo_bridge --params-file /tmp/launch_params_cg0v5lm9'].
+[monitor_episodios-5] [INFO] [1794258004.143388130] [monitor_episodios]: FIN: monitor_interrumpido; resultado: /mnt/c/ProyectoKairo/avance2/demos/demo_AM8PTG/simulacion/evaluaciones/difuso_demo/8e71de6095ef4ffd9baf37b360562ff5/resultado.json
+[INFO] [estado-4]: process has finished cleanly [pid 1747]
+[INFO] [emulador_sensores-3]: process has finished cleanly [pid 1746]
+[INFO] [python-6]: process has finished cleanly [pid 1749]
+[INFO] [monitor_episodios-5]: process has finished cleanly [pid 1748]

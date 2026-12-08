@@ -1,0 +1,7 @@
+# Versiones verificadas con Python 3.14.4 en Ubuntu WSL2.
+# pyproject.toml permite resolver versiones compatibles en otras versiones de Python.
+gymnasium==1.4.0
+numpy==2.3.5
+cloudpickle==3.1.2
+farama-notifications==0.0.6
+typing-extensions==4.15.0

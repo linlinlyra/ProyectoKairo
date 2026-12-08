@@ -1,0 +1,57 @@
+{
+  "entradas": 10,
+  "error_w_max": 0.0010073648887367614,
+  "error_v_max": 6.19962164469523e-05,
+  "tol_w": 0.06,
+  "tol_v": 0.003,
+  "cumple": true,
+  "rejilla_inferencias_adicionales": 1375,
+  "agente_gym_verificado": true,
+  "sha256_config": "cf4c0fdf31f76c0a2ef692cdf7be807a317e903ba743d29807a0195560d56a6c",
+  "sha256_motor_python": "0731f7e8c085fa13b20a9f7209a847fcf6480c51d48593e2d8d783561438c2b1",
+  "reglas_cubiertas_matlab_python": 45,
+  "cobertura_error_w_max": 0.0007784163265347477,
+  "cobertura_error_v_max": 4.071377690228334e-05
+}
+{
+  "entradas": 10,
+  "error_w_max": 0.0010073648887367614,
+  "error_v_max": 6.19962164469523e-05,
+  "tol_w": 0.06,
+  "tol_v": 0.003,
+  "cumple": true,
+  "rejilla_inferencias_adicionales": 1375,
+  "agente_gym_verificado": true,
+  "sha256_config": "70e6f4c6c0912fe682e68e2d4d4ae0a37b9254fb5afeb5afb1857aa43515f6bc",
+  "sha256_motor_python": "0731f7e8c085fa13b20a9f7209a847fcf6480c51d48593e2d8d783561438c2b1",
+  "supervisor_pasos": 91,
+  "supervisor_modos_identicos": true,
+  "supervisor_error_w_max": 0.0009020176124828749,
+  "supervisor_error_v_max": 8.40991713479157e-05,
+  "reglas_cubiertas_matlab_python": 45,
+  "cobertura_error_w_max": 0.0007784163265347477,
+  "cobertura_error_v_max": 4.071377690228334e-05
+}
+[
+  {
+    "yaw": -0.62919,
+    "min_centro_crudo_m": 0.12874577468431148,
+    "min_centro_validado_m": 0.16638073971926445,
+    "distancia_geometrica_pared_m": 0.16645388753031864,
+    "error_validado_m": 7.314781105419166e-05
+  },
+  {
+    "yaw": 0.0,
+    "min_centro_crudo_m": 0.1669759060962635,
+    "min_centro_validado_m": 0.1669759060962635,
+    "distancia_geometrica_pared_m": 0.16699999991759684,
+    "error_validado_m": 2.4093821333337484e-05
+  },
+  {
+    "yaw": 0.62919,
+    "min_centro_crudo_m": 0.1675010129815078,
+    "min_centro_validado_m": 0.1675010129815078,
+    "distancia_geometrica_pared_m": 0.16730278915051633,
+    "error_validado_m": 0.00019822383099146745
+  }
+]

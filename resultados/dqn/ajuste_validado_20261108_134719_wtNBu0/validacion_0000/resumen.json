@@ -1,0 +1,11 @@
+{
+  "episodio_entrenamiento": 0,
+  "semilla_validacion": 4070,
+  "episodios": 3,
+  "metas": 2,
+  "colisiones": 0,
+  "tiempos_agotados": 1,
+  "recompensa_media": 77.97072986721635,
+  "sha256_politica": "c21992cdc5ab3124eb135ade60e1f69f59c3e3b1c787179a3e1fa2d52e0fc128",
+  "sin_cambios_replay_pesos_rng": true
+}

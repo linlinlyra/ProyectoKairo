@@ -1,0 +1,29 @@
+test_rechaza_orden_no_finita_o_fuera_de_limites (test_astar.TestAStar.test_rechaza_orden_no_finita_o_fuera_de_limites) ... ok
+test_rechaza_respuesta_de_otro_episodio (test_astar.TestAStar.test_rechaza_respuesta_de_otro_episodio) ... ok
+test_respuesta_valida (test_astar.TestAStar.test_respuesta_valida) ... ok
+test_escenarios_con_separacion_y_camino (test_episodios.TestEpisodios.test_escenarios_con_separacion_y_camino) ... ok
+test_misma_semilla_independiente_del_orden (test_episodios.TestEpisodios.test_misma_semilla_independiente_del_orden) ... ok
+test_no_publicar_durante_reset (test_episodios.TestEpisodios.test_no_publicar_durante_reset) ... ok
+test_referencia_odom_no_cero_y_rotada (test_episodios.TestEpisodios.test_referencia_odom_no_cero_y_rotada) ... ok
+test_ablacion_mundo_no_aplica_transformacion_de_ruedas (test_estado.TestEstado.test_ablacion_mundo_no_aplica_transformacion_de_ruedas) ... ok
+test_angulos_izquierda_derecha_y_cruce_pi (test_estado.TestEstado.test_angulos_izquierda_derecha_y_cruce_pi) ... ok
+test_configuracion_exige_marco_explicito (test_estado.TestEstado.test_configuracion_exige_marco_explicito) ... ok
+test_distancia_acotada (test_estado.TestEstado.test_distancia_acotada) ... ok
+test_entradas_invalidas (test_estado.TestEstado.test_entradas_invalidas) ... ok
+test_meta_alcanzada (test_estado.TestEstado.test_meta_alcanzada) ... ok
+test_mundo_filtra_entidades_y_marco (test_estado.TestEstado.test_mundo_filtra_entidades_y_marco) ... ok
+test_normalizacion_y_meta_frontal (test_estado.TestEstado.test_normalizacion_y_meta_frontal) ... ok
+test_transformacion_rotada_no_solo_trasladada (test_estado.TestEstado.test_transformacion_rotada_no_solo_trasladada) ... ok
+test_colision_desde_centro_no_desde_lidar (test_monitor.TestMonitor.test_colision_desde_centro_no_desde_lidar) ... ok
+test_criterios_y_prioridad (test_monitor.TestMonitor.test_criterios_y_prioridad) ... ok
+test_descarta_invalidos_y_cobertura_incompleta (test_monitor.TestMonitor.test_descarta_invalidos_y_cobertura_incompleta) ... ok
+test_escaneo_completo_incluye_atras (test_monitor.TestMonitor.test_escaneo_completo_incluye_atras) ... ok
+test_meta_usa_pose_real_aunque_odom_indique_llegada (test_monitor.TestMonitor.test_meta_usa_pose_real_aunque_odom_indique_llegada) ... ok
+test_no_falsa_colision_por_medicion_trasera (test_monitor.TestMonitor.test_no_falsa_colision_por_medicion_trasera) ... ok
+test_pose_asincrona_no_interrumpe_episodio_con_datos_recientes (test_monitor.TestMonitor.test_pose_asincrona_no_interrumpe_episodio_con_datos_recientes) ... ok
+
+----------------------------------------------------------------------
+Ran 23 tests in 0.069s
+
+OK
+/mnt/c/ProyectoKairo/resultados/astar/piloto_4070_20261108_v2

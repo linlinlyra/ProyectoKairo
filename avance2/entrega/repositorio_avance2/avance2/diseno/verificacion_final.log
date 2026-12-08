@@ -1,0 +1,51 @@
+{
+  "entradas": 10,
+  "error_w_max": 0.0010073648887367614,
+  "error_v_max": 6.19962164469523e-05,
+  "tol_w": 0.06,
+  "tol_v": 0.003,
+  "cumple": true,
+  "rejilla_inferencias_adicionales": 1375,
+  "agente_gym_verificado": true,
+  "sha256_config": "70e6f4c6c0912fe682e68e2d4d4ae0a37b9254fb5afeb5afb1857aa43515f6bc",
+  "sha256_motor_python": "0731f7e8c085fa13b20a9f7209a847fcf6480c51d48593e2d8d783561438c2b1",
+  "supervisor_pasos": 91,
+  "supervisor_modos_identicos": true,
+  "supervisor_error_w_max": 0.0009020176124828749,
+  "supervisor_error_v_max": 8.40991713479157e-05,
+  "reglas_cubiertas_matlab_python": 45,
+  "cobertura_error_w_max": 0.0007784163265347477,
+  "cobertura_error_v_max": 4.071377690228334e-05
+}
+test_rechaza_orden_no_finita_o_fuera_de_limites (test_astar.TestAStar.test_rechaza_orden_no_finita_o_fuera_de_limites) ... ok
+test_rechaza_respuesta_de_otro_episodio (test_astar.TestAStar.test_rechaza_respuesta_de_otro_episodio) ... ok
+test_respuesta_valida (test_astar.TestAStar.test_respuesta_valida) ... ok
+test_escenarios_con_separacion_y_camino (test_episodios.TestEpisodios.test_escenarios_con_separacion_y_camino) ... ok
+test_misma_semilla_independiente_del_orden (test_episodios.TestEpisodios.test_misma_semilla_independiente_del_orden) ... ok
+test_no_publicar_durante_reset (test_episodios.TestEpisodios.test_no_publicar_durante_reset) ... ok
+test_referencia_odom_no_cero_y_rotada (test_episodios.TestEpisodios.test_referencia_odom_no_cero_y_rotada) ... ok
+test_ablacion_mundo_no_aplica_transformacion_de_ruedas (test_estado.TestEstado.test_ablacion_mundo_no_aplica_transformacion_de_ruedas) ... ok
+test_angulos_izquierda_derecha_y_cruce_pi (test_estado.TestEstado.test_angulos_izquierda_derecha_y_cruce_pi) ... ok
+test_configuracion_exige_marco_explicito (test_estado.TestEstado.test_configuracion_exige_marco_explicito) ... ok
+test_distancia_acotada (test_estado.TestEstado.test_distancia_acotada) ... ok
+test_entradas_invalidas (test_estado.TestEstado.test_entradas_invalidas) ... ok
+test_meta_alcanzada (test_estado.TestEstado.test_meta_alcanzada) ... ok
+test_mundo_filtra_entidades_y_marco (test_estado.TestEstado.test_mundo_filtra_entidades_y_marco) ... ok
+test_normalizacion_y_meta_frontal (test_estado.TestEstado.test_normalizacion_y_meta_frontal) ... ok
+test_transformacion_rotada_no_solo_trasladada (test_estado.TestEstado.test_transformacion_rotada_no_solo_trasladada) ... ok
+test_colision_desde_centro_no_desde_lidar (test_monitor.TestMonitor.test_colision_desde_centro_no_desde_lidar) ... ok
+test_criterios_y_prioridad (test_monitor.TestMonitor.test_criterios_y_prioridad) ... ok
+test_descarta_invalidos_y_cobertura_incompleta (test_monitor.TestMonitor.test_descarta_invalidos_y_cobertura_incompleta) ... ok
+test_escaneo_completo_incluye_atras (test_monitor.TestMonitor.test_escaneo_completo_incluye_atras) ... ok
+test_meta_usa_pose_real_aunque_odom_indique_llegada (test_monitor.TestMonitor.test_meta_usa_pose_real_aunque_odom_indique_llegada) ... ok
+test_no_falsa_colision_por_medicion_trasera (test_monitor.TestMonitor.test_no_falsa_colision_por_medicion_trasera) ... ok
+test_pose_asincrona_no_interrumpe_episodio_con_datos_recientes (test_monitor.TestMonitor.test_pose_asincrona_no_interrumpe_episodio_con_datos_recientes) ... ok
+test_anomalia_observada_no_produce_falsa_colision (test_scan_aislado.TestScanAislado.test_anomalia_observada_no_produce_falsa_colision) ... ok
+test_dos_rayos_adyacentes_y_cierre_circular_se_conservan (test_scan_aislado.TestScanAislado.test_dos_rayos_adyacentes_y_cierre_circular_se_conservan) ... ok
+test_obstaculo_cercano_con_varios_rayos_se_conserva (test_scan_aislado.TestScanAislado.test_obstaculo_cercano_con_varios_rayos_se_conserva) ... ok
+test_vecino_invalido_no_descarta_retornos_cercanos (test_scan_aislado.TestScanAislado.test_vecino_invalido_no_descarta_retornos_cercanos) ... ok
+
+----------------------------------------------------------------------
+Ran 27 tests in 0.082s
+
+OK

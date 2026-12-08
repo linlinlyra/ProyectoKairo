@@ -1,0 +1,87 @@
+/mnt/c/ProyectoKairo/avance2/evaluacion/casos.json
+/mnt/c/ProyectoKairo/avance2/evaluacion/casos.json
+{
+  "todas_correctas": true,
+  "resultados": {
+    "v1": {
+      "canonicos": {
+        "n": 4,
+        "metas": 2,
+        "colisiones": 1,
+        "tiempos_agotados": 1,
+        "atrapamientos": 3,
+        "tasa_exito": 0.5,
+        "longitud_media_m": 1.6839976261807246,
+        "tiempo_medio_s": 31.011499999999998,
+        "calculo_medio_ms": 6.424180050591864,
+        "longitud_media_exitos_m": 1.34100536421728
+      },
+      "aleatorios": {
+        "n": 20,
+        "metas": 13,
+        "colisiones": 5,
+        "tiempos_agotados": 2,
+        "atrapamientos": 8,
+        "tasa_exito": 0.65,
+        "longitud_media_m": 1.6758295247693415,
+        "tiempo_medio_s": 24.711450000000003,
+        "calculo_medio_ms": 6.951277039133896,
+        "longitud_media_exitos_m": 1.5385823169014061
+      },
+      "todos": {
+        "n": 24,
+        "metas": 15,
+        "colisiones": 6,
+        "tiempos_agotados": 3,
+        "atrapamientos": 11,
+        "tasa_exito": 0.625,
+        "longitud_media_m": 1.677190875004572,
+        "tiempo_medio_s": 25.761458333333337,
+        "calculo_medio_ms": 6.863427541043557,
+        "longitud_media_exitos_m": 1.512238723210189
+      },
+      "incidencias_infraestructura": [],
+      "episodios_con_borde": 0
+    },
+    "v2": {
+      "canonicos": {
+        "n": 4,
+        "metas": 1,
+        "colisiones": 2,
+        "tiempos_agotados": 1,
+        "atrapamientos": 2,
+        "tasa_exito": 0.25,
+        "longitud_media_m": 1.5980711976265523,
+        "tiempo_medio_s": 21.954250000000002,
+        "calculo_medio_ms": 6.905847381252562,
+        "longitud_media_exitos_m": 1.256267064388998
+      },
+      "aleatorios": {
+        "n": 20,
+        "metas": 13,
+        "colisiones": 4,
+        "tiempos_agotados": 3,
+        "atrapamientos": 14,
+        "tasa_exito": 0.65,
+        "longitud_media_m": 2.092326349535303,
+        "tiempo_medio_s": 32.623850000000004,
+        "calculo_medio_ms": 6.797728548339568,
+        "longitud_media_exitos_m": 1.747078349466956
+      },
+      "todos": {
+        "n": 24,
+        "metas": 14,
+        "colisiones": 6,
+        "tiempos_agotados": 4,
+        "atrapamientos": 16,
+        "tasa_exito": 0.5833333333333334,
+        "longitud_media_m": 2.009950490883844,
+        "tiempo_medio_s": 30.845583333333337,
+        "calculo_medio_ms": 6.815748353825067,
+        "longitud_media_exitos_m": 1.7120204005328163
+      },
+      "incidencias_infraestructura": [],
+      "episodios_con_borde": 19
+    }
+  }
+}

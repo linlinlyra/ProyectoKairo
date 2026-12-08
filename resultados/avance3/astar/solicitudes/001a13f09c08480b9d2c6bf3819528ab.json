@@ -1,0 +1,13 @@
+{
+  "id": "001a13f09c08480b9d2c6bf3819528ab",
+  "ejecucion_id": "7b03146960264e3da069cde15e6390a5",
+  "modo": "desactualizado",
+  "episodio": 6,
+  "pose": [
+    -0.8546490846093022,
+    0.6770002157063361,
+    -0.7976973891341368
+  ],
+  "fuente_pose": "mundo_idealizado",
+  "scan_ns": 162200000000
+}

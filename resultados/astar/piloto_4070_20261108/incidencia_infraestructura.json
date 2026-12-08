@@ -1,0 +1,7 @@
+{
+  "estado": "piloto_interrumpido_por_infraestructura",
+  "causa": "MATLAB fileread: Permission denied al reemplazar solicitud.json entre Windows y WSL",
+  "usar_en_comparacion": false,
+  "accion": "Solicitudes y respuestas inmutables por UUID; reintento de lectura transitoria; calentamiento MATLAB antes de activar episodios",
+  "sucesor": "piloto_4070_20261108_v2"
+}

@@ -1,0 +1,30 @@
+{
+  "registros_por_tipo": {
+    "mundo": 1481,
+    "odom": 634,
+    "scan": 64,
+    "estado": 54,
+    "decision": 54
+  },
+  "decisiones": 54,
+  "decisiones_emparejadas": 54,
+  "edad_observacion_s": {
+    "n": 54,
+    "media": 0.6000740740740743,
+    "p95": 0.6010000000000001,
+    "max": 0.8
+  },
+  "error_odom_pos_m": {
+    "n": 38,
+    "media": 0.053415882551310724,
+    "p95": 0.10764793431624373,
+    "max": 0.11970215334788324
+  },
+  "error_absoluto_scan_pose_real_m": {
+    "n": 39,
+    "media": 0.0023680724662858556,
+    "p95": 0.0043639551896337715,
+    "max": 0.04186941534620181
+  },
+  "alcance": "Un episodio diagn\u00f3stico; no mide tasa de \u00e9xito. Pose real solo para an\u00e1lisis."
+}

@@ -1,0 +1,116 @@
+{
+  "fuente_pose_evaluacion": "Gazebo PosePublisher: Kairo en arena_2x2",
+  "filtro_retornos_aislados": true,
+  "semilla": 4200,
+  "episodio": 1003,
+  "ejecucion_id": "ba39b39bbf7149e0bcefbf4d2f7f5b53",
+  "metodo": "difuso_v1",
+  "resultado": "meta",
+  "episodio_valido": true,
+  "exito": true,
+  "colision": false,
+  "pasos": 201,
+  "tiempo_simulado_s": 40.209,
+  "tiempo_deteccion_s": 40.209,
+  "longitud_trayectoria_m": 1.424005654282546,
+  "distancia_meta_m": 0.14858088314018636,
+  "min_centro_m": 0.26711897197637224,
+  "min_scan_m": 0.2510652244091034,
+  "edad_scan_s": 0.064,
+  "muestras_evaluadas": 202,
+  "pasos_sin_registro": 0,
+  "inicio_preparacion_sim_ns": 75395000000,
+  "inicio_evaluacion_sim_ns": 75455000000,
+  "fecha_utc": "2026-11-09T02:24:19.308931+00:00",
+  "parada_solicitada": true,
+  "criterio_colision": "minimo de extremos de /scan completo respecto al centro < 0.13 m; no sensor de contacto",
+  "fuente_trayectoria": "/kairo/poses_mundo: Kairo en arena_2x2",
+  "decisiones_con_tiempo": 202,
+  "tiempo_decision_medio_ms": 6.5250443910880485,
+  "tiempo_decision_max_ms": 15.950844000030884,
+  "configuracion": {
+    "semilla": 4200,
+    "episodio": 1003,
+    "mundo": "arena_2x2",
+    "resolucion_m": 0.05,
+    "robot": {
+      "nombre": "Kairo",
+      "x": -0.7,
+      "y": 0.0,
+      "z": 0.1,
+      "yaw_rad": 0.0
+    },
+    "meta": {
+      "x": 0.7,
+      "y": 0.0
+    },
+    "obstaculos": [
+      {
+        "nombre": "cilindro_01",
+        "x": -0.35,
+        "y": -0.28,
+        "z": 0.125
+      },
+      {
+        "nombre": "cilindro_02",
+        "x": -0.35,
+        "y": 0.28,
+        "z": 0.125
+      },
+      {
+        "nombre": "cilindro_03",
+        "x": 0,
+        "y": -0.28,
+        "z": 0.125
+      },
+      {
+        "nombre": "cilindro_04",
+        "x": 0,
+        "y": 0.28,
+        "z": 0.125
+      },
+      {
+        "nombre": "cilindro_05",
+        "x": 0.35,
+        "y": -0.28,
+        "z": 0.125
+      },
+      {
+        "nombre": "cilindro_06",
+        "x": 0.35,
+        "y": 0.28,
+        "z": 0.125
+      }
+    ],
+    "verificacion": "Caso canónico Avance 2; cilindros no usados retirados fuera de la arena",
+    "intentos": 2,
+    "caso": "pasillo",
+    "estado": "listo",
+    "aplicado_en_gazebo": true,
+    "ejecucion_id": "ba39b39bbf7149e0bcefbf4d2f7f5b53",
+    "fecha_utc": "2026-11-09T02:22:09.926316+00:00",
+    "odom_en_mundo": {
+      "frame_id": "odom",
+      "x": 0.5321666471020223,
+      "y": -0.8746253709679486,
+      "yaw_rad": 2.8956284780348995
+    },
+    "robot_medido": {
+      "x": -0.7000925193973415,
+      "y": 7.312754150539491e-11,
+      "yaw_rad": -5.715060466956807e-10
+    },
+    "odom_al_inicio": {
+      "x": 1.4081357974954514,
+      "y": -0.5482570281376213,
+      "yaw_rad": -2.8956284786064055
+    },
+    "velocidad_inicial": {
+      "v_m_s": 0.0,
+      "w_rad_s": 0.0
+    },
+    "inicio_sim_ns": 75395000000,
+    "publicar_desde_ns": 75395000000,
+    "sensores": "Sensores reiniciados; seed=42"
+  }
+}

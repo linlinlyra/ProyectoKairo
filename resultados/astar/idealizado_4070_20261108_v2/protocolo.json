@@ -1,0 +1,579 @@
+{
+  "semilla": 4070,
+  "episodios_por_modo": 3,
+  "casos": [
+    {
+      "modo": "perfecto",
+      "episodio": 1,
+      "episodio_mapa": 1,
+      "robot": {
+        "nombre": "Kairo",
+        "x": -0.757,
+        "y": -0.653,
+        "z": 0.1,
+        "yaw_rad": -0.51398
+      },
+      "meta": {
+        "x": -0.115,
+        "y": -0.046
+      },
+      "obstaculos_reales": [
+        {
+          "nombre": "cilindro_01",
+          "x": 0.734,
+          "y": -0.899,
+          "z": 0.125
+        },
+        {
+          "nombre": "cilindro_02",
+          "x": -0.797,
+          "y": 0.735,
+          "z": 0.125
+        },
+        {
+          "nombre": "cilindro_03",
+          "x": 0.408,
+          "y": -0.01,
+          "z": 0.125
+        },
+        {
+          "nombre": "cilindro_04",
+          "x": 0.276,
+          "y": -0.51,
+          "z": 0.125
+        },
+        {
+          "nombre": "cilindro_05",
+          "x": 0.741,
+          "y": -0.23,
+          "z": 0.125
+        },
+        {
+          "nombre": "cilindro_06",
+          "x": 0.189,
+          "y": -0.207,
+          "z": 0.125
+        }
+      ],
+      "obstaculos_mapa": [
+        {
+          "nombre": "cilindro_01",
+          "x": 0.734,
+          "y": -0.899,
+          "z": 0.125
+        },
+        {
+          "nombre": "cilindro_02",
+          "x": -0.797,
+          "y": 0.735,
+          "z": 0.125
+        },
+        {
+          "nombre": "cilindro_03",
+          "x": 0.408,
+          "y": -0.01,
+          "z": 0.125
+        },
+        {
+          "nombre": "cilindro_04",
+          "x": 0.276,
+          "y": -0.51,
+          "z": 0.125
+        },
+        {
+          "nombre": "cilindro_05",
+          "x": 0.741,
+          "y": -0.23,
+          "z": 0.125
+        },
+        {
+          "nombre": "cilindro_06",
+          "x": 0.189,
+          "y": -0.207,
+          "z": 0.125
+        }
+      ]
+    },
+    {
+      "modo": "perfecto",
+      "episodio": 2,
+      "episodio_mapa": 2,
+      "robot": {
+        "nombre": "Kairo",
+        "x": 0.19,
+        "y": -0.637,
+        "z": 0.1,
+        "yaw_rad": 3.01337
+      },
+      "meta": {
+        "x": -0.064,
+        "y": 0.429
+      },
+      "obstaculos_reales": [
+        {
+          "nombre": "cilindro_01",
+          "x": 0.36,
+          "y": 0.613,
+          "z": 0.125
+        },
+        {
+          "nombre": "cilindro_02",
+          "x": -0.886,
+          "y": -0.019,
+          "z": 0.125
+        },
+        {
+          "nombre": "cilindro_03",
+          "x": -0.676,
+          "y": 0.286,
+          "z": 0.125
+        },
+        {
+          "nombre": "cilindro_04",
+          "x": -0.478,
+          "y": -0.849,
+          "z": 0.125
+        },
+        {
+          "nombre": "cilindro_05",
+          "x": 0.717,
+          "y": 0.468,
+          "z": 0.125
+        },
+        {
+          "nombre": "cilindro_06",
+          "x": 0.149,
+          "y": 0.233,
+          "z": 0.125
+        }
+      ],
+      "obstaculos_mapa": [
+        {
+          "nombre": "cilindro_01",
+          "x": 0.36,
+          "y": 0.613,
+          "z": 0.125
+        },
+        {
+          "nombre": "cilindro_02",
+          "x": -0.886,
+          "y": -0.019,
+          "z": 0.125
+        },
+        {
+          "nombre": "cilindro_03",
+          "x": -0.676,
+          "y": 0.286,
+          "z": 0.125
+        },
+        {
+          "nombre": "cilindro_04",
+          "x": -0.478,
+          "y": -0.849,
+          "z": 0.125
+        },
+        {
+          "nombre": "cilindro_05",
+          "x": 0.717,
+          "y": 0.468,
+          "z": 0.125
+        },
+        {
+          "nombre": "cilindro_06",
+          "x": 0.149,
+          "y": 0.233,
+          "z": 0.125
+        }
+      ]
+    },
+    {
+      "modo": "perfecto",
+      "episodio": 3,
+      "episodio_mapa": 3,
+      "robot": {
+        "nombre": "Kairo",
+        "x": -0.422,
+        "y": 0.392,
+        "z": 0.1,
+        "yaw_rad": -1.59155
+      },
+      "meta": {
+        "x": 0.743,
+        "y": 0.789
+      },
+      "obstaculos_reales": [
+        {
+          "nombre": "cilindro_01",
+          "x": 0.07,
+          "y": 0.253,
+          "z": 0.125
+        },
+        {
+          "nombre": "cilindro_02",
+          "x": 0.423,
+          "y": 0.319,
+          "z": 0.125
+        },
+        {
+          "nombre": "cilindro_03",
+          "x": -0.316,
+          "y": 0.77,
+          "z": 0.125
+        },
+        {
+          "nombre": "cilindro_04",
+          "x": -0.855,
+          "y": 0.266,
+          "z": 0.125
+        },
+        {
+          "nombre": "cilindro_05",
+          "x": 0.453,
+          "y": -0.409,
+          "z": 0.125
+        },
+        {
+          "nombre": "cilindro_06",
+          "x": 0.701,
+          "y": 0.14,
+          "z": 0.125
+        }
+      ],
+      "obstaculos_mapa": [
+        {
+          "nombre": "cilindro_01",
+          "x": 0.07,
+          "y": 0.253,
+          "z": 0.125
+        },
+        {
+          "nombre": "cilindro_02",
+          "x": 0.423,
+          "y": 0.319,
+          "z": 0.125
+        },
+        {
+          "nombre": "cilindro_03",
+          "x": -0.316,
+          "y": 0.77,
+          "z": 0.125
+        },
+        {
+          "nombre": "cilindro_04",
+          "x": -0.855,
+          "y": 0.266,
+          "z": 0.125
+        },
+        {
+          "nombre": "cilindro_05",
+          "x": 0.453,
+          "y": -0.409,
+          "z": 0.125
+        },
+        {
+          "nombre": "cilindro_06",
+          "x": 0.701,
+          "y": 0.14,
+          "z": 0.125
+        }
+      ]
+    },
+    {
+      "modo": "desactualizado",
+      "episodio": 1,
+      "episodio_mapa": 0,
+      "robot": {
+        "nombre": "Kairo",
+        "x": -0.757,
+        "y": -0.653,
+        "z": 0.1,
+        "yaw_rad": -0.51398
+      },
+      "meta": {
+        "x": -0.115,
+        "y": -0.046
+      },
+      "obstaculos_reales": [
+        {
+          "nombre": "cilindro_01",
+          "x": 0.734,
+          "y": -0.899,
+          "z": 0.125
+        },
+        {
+          "nombre": "cilindro_02",
+          "x": -0.797,
+          "y": 0.735,
+          "z": 0.125
+        },
+        {
+          "nombre": "cilindro_03",
+          "x": 0.408,
+          "y": -0.01,
+          "z": 0.125
+        },
+        {
+          "nombre": "cilindro_04",
+          "x": 0.276,
+          "y": -0.51,
+          "z": 0.125
+        },
+        {
+          "nombre": "cilindro_05",
+          "x": 0.741,
+          "y": -0.23,
+          "z": 0.125
+        },
+        {
+          "nombre": "cilindro_06",
+          "x": 0.189,
+          "y": -0.207,
+          "z": 0.125
+        }
+      ],
+      "obstaculos_mapa": [
+        {
+          "nombre": "cilindro_01",
+          "x": -0.677,
+          "y": 0.711,
+          "z": 0.125
+        },
+        {
+          "nombre": "cilindro_02",
+          "x": 0.122,
+          "y": -0.72,
+          "z": 0.125
+        },
+        {
+          "nombre": "cilindro_03",
+          "x": -0.318,
+          "y": -0.826,
+          "z": 0.125
+        },
+        {
+          "nombre": "cilindro_04",
+          "x": -0.644,
+          "y": 0.375,
+          "z": 0.125
+        },
+        {
+          "nombre": "cilindro_05",
+          "x": 0.725,
+          "y": 0.064,
+          "z": 0.125
+        },
+        {
+          "nombre": "cilindro_06",
+          "x": -0.519,
+          "y": 0.132,
+          "z": 0.125
+        }
+      ]
+    },
+    {
+      "modo": "desactualizado",
+      "episodio": 2,
+      "episodio_mapa": 1,
+      "robot": {
+        "nombre": "Kairo",
+        "x": 0.19,
+        "y": -0.637,
+        "z": 0.1,
+        "yaw_rad": 3.01337
+      },
+      "meta": {
+        "x": -0.064,
+        "y": 0.429
+      },
+      "obstaculos_reales": [
+        {
+          "nombre": "cilindro_01",
+          "x": 0.36,
+          "y": 0.613,
+          "z": 0.125
+        },
+        {
+          "nombre": "cilindro_02",
+          "x": -0.886,
+          "y": -0.019,
+          "z": 0.125
+        },
+        {
+          "nombre": "cilindro_03",
+          "x": -0.676,
+          "y": 0.286,
+          "z": 0.125
+        },
+        {
+          "nombre": "cilindro_04",
+          "x": -0.478,
+          "y": -0.849,
+          "z": 0.125
+        },
+        {
+          "nombre": "cilindro_05",
+          "x": 0.717,
+          "y": 0.468,
+          "z": 0.125
+        },
+        {
+          "nombre": "cilindro_06",
+          "x": 0.149,
+          "y": 0.233,
+          "z": 0.125
+        }
+      ],
+      "obstaculos_mapa": [
+        {
+          "nombre": "cilindro_01",
+          "x": 0.734,
+          "y": -0.899,
+          "z": 0.125
+        },
+        {
+          "nombre": "cilindro_02",
+          "x": -0.797,
+          "y": 0.735,
+          "z": 0.125
+        },
+        {
+          "nombre": "cilindro_03",
+          "x": 0.408,
+          "y": -0.01,
+          "z": 0.125
+        },
+        {
+          "nombre": "cilindro_04",
+          "x": 0.276,
+          "y": -0.51,
+          "z": 0.125
+        },
+        {
+          "nombre": "cilindro_05",
+          "x": 0.741,
+          "y": -0.23,
+          "z": 0.125
+        },
+        {
+          "nombre": "cilindro_06",
+          "x": 0.189,
+          "y": -0.207,
+          "z": 0.125
+        }
+      ]
+    },
+    {
+      "modo": "desactualizado",
+      "episodio": 3,
+      "episodio_mapa": 2,
+      "robot": {
+        "nombre": "Kairo",
+        "x": -0.422,
+        "y": 0.392,
+        "z": 0.1,
+        "yaw_rad": -1.59155
+      },
+      "meta": {
+        "x": 0.743,
+        "y": 0.789
+      },
+      "obstaculos_reales": [
+        {
+          "nombre": "cilindro_01",
+          "x": 0.07,
+          "y": 0.253,
+          "z": 0.125
+        },
+        {
+          "nombre": "cilindro_02",
+          "x": 0.423,
+          "y": 0.319,
+          "z": 0.125
+        },
+        {
+          "nombre": "cilindro_03",
+          "x": -0.316,
+          "y": 0.77,
+          "z": 0.125
+        },
+        {
+          "nombre": "cilindro_04",
+          "x": -0.855,
+          "y": 0.266,
+          "z": 0.125
+        },
+        {
+          "nombre": "cilindro_05",
+          "x": 0.453,
+          "y": -0.409,
+          "z": 0.125
+        },
+        {
+          "nombre": "cilindro_06",
+          "x": 0.701,
+          "y": 0.14,
+          "z": 0.125
+        }
+      ],
+      "obstaculos_mapa": [
+        {
+          "nombre": "cilindro_01",
+          "x": 0.36,
+          "y": 0.613,
+          "z": 0.125
+        },
+        {
+          "nombre": "cilindro_02",
+          "x": -0.886,
+          "y": -0.019,
+          "z": 0.125
+        },
+        {
+          "nombre": "cilindro_03",
+          "x": -0.676,
+          "y": 0.286,
+          "z": 0.125
+        },
+        {
+          "nombre": "cilindro_04",
+          "x": -0.478,
+          "y": -0.849,
+          "z": 0.125
+        },
+        {
+          "nombre": "cilindro_05",
+          "x": 0.717,
+          "y": 0.468,
+          "z": 0.125
+        },
+        {
+          "nombre": "cilindro_06",
+          "x": 0.149,
+          "y": 0.233,
+          "z": 0.125
+        }
+      ]
+    }
+  ],
+  "modos_evaluados": [
+    "perfecto"
+  ],
+  "resolucion_m": 0.05,
+  "radio_cilindro_m": 0.075,
+  "radio_robot_m": 0.13,
+  "margen_m": 0.025,
+  "velocidad_pure_pursuit_m_s": 0.12,
+  "max_giro_rad_s": 1.2,
+  "lookahead_m": 0.18,
+  "fuente_pose": "mundo_idealizado",
+  "sigma_pos_m": 0.005,
+  "sigma_yaw_rad": 0.01,
+  "alcance": "Piloto de implementaci\u00f3n: 3 escenarios observados por modo, no evaluaci\u00f3n final.",
+  "hashes": {
+    "modelos/kairo_burger_wsl/model.sdf": "9cb2950ddf1c65791329d717f40ef16522e029f22cb2f4bb1ff5d3538b86d4ef",
+    "mundos/arena_2x2_wsl.sdf": "7db3d95520ebbecb8fab12bdecfc61c07b3690b695bb68ea7b7aad87334969de",
+    "modelos/dqn/politica.npz": "4b1b3e2db07906db96eb569c55494ff6543b539dcdeb7514a5ca3ceb7269cbfd",
+    "matlab/servicio_astar.m": "53f7d25f6c548a3f68be2a6c18e5e964483d5dc495c32521cbaf5b8bea252639",
+    "ros2_ws/src/kairo_control/kairo_control/agente_astar.py": "4f677fc3918255361d2c4acde7229c4868bafe696e28684d80bcc3bf84bdc8d6"
+  }
+}

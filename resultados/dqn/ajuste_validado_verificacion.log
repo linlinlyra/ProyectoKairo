@@ -1,0 +1,64 @@
+{
+  "estado": "completo",
+  "episodios": 10,
+  "pasos": 1125,
+  "actualizaciones": 1062,
+  "validaciones": [
+    {
+      "episodio_entrenamiento": 0,
+      "semilla_validacion": 4070,
+      "episodios": 3,
+      "metas": 2,
+      "colisiones": 0,
+      "tiempos_agotados": 1,
+      "recompensa_media": 77.97072986721635,
+      "sha256_politica": "c21992cdc5ab3124eb135ade60e1f69f59c3e3b1c787179a3e1fa2d52e0fc128",
+      "sin_cambios_replay_pesos_rng": true
+    },
+    {
+      "episodio_entrenamiento": 5,
+      "semilla_validacion": 4070,
+      "episodios": 3,
+      "metas": 1,
+      "colisiones": 1,
+      "tiempos_agotados": 1,
+      "recompensa_media": -9.272207368986832,
+      "sha256_politica": "0b8b2732434265617d8a5c63f91d65d8fc9197318361649dc266987f010bfb60",
+      "sin_cambios_replay_pesos_rng": true
+    },
+    {
+      "episodio_entrenamiento": 10,
+      "semilla_validacion": 4070,
+      "episodios": 3,
+      "metas": 2,
+      "colisiones": 0,
+      "tiempos_agotados": 1,
+      "recompensa_media": 77.84288254640865,
+      "sha256_politica": "f41bc4f652fb93cfbd565292b9e2427fe3f922efd19ee1473c24c644926dbc35",
+      "sin_cambios_replay_pesos_rng": true
+    }
+  ],
+  "checkpoint_seleccionado": 0,
+  "metas_validacion_mejor": 2,
+  "wall_s_esta_invocacion": 0.23048555500000134,
+  "alcance": "Selecci\u00f3n por 3 escenarios de validaci\u00f3n; no es prueba formal ni publicaci\u00f3n de pesos."
+}
+{
+  "entrenamiento_uuid_unicos": 10,
+  "validacion_uuid_unicos": 9,
+  "uuid_compartidos": 0,
+  "seleccion_y_pesos_coherentes": true,
+  "episodio_seleccionado": 0,
+  "metas_mejor": 2,
+  "cambio_maximo_por_tensor_mejor_vs_original": {
+    "w1": 0.0,
+    "b1": 0.0,
+    "w2": 0.0,
+    "b2": 0.0,
+    "w3": 0.0,
+    "b3": 0.0
+  },
+  "pesos_mejores_iguales_a_original": true,
+  "inicial_conservada": true,
+  "semilla_prueba_no_utilizada": 4090
+}

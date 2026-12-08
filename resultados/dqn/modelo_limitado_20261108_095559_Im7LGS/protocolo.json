@@ -1,0 +1,7 @@
+{
+  "nota":"Validación nueva, no usada para ajuste: segmentos de 0.4,1.2,0.4,0.4,0.8,0.8 s, con las cinco acciones originales.",
+  "ensayos":[
+    {"nombre":"nueva_izquierda","segmentos":[{"duracion_s":0.4,"v":0.15,"w":0.0,"accion":0},{"duracion_s":1.2,"v":0.05,"w":1.2,"accion":2},{"duracion_s":0.4,"v":0.05,"w":-1.2,"accion":4},{"duracion_s":0.4,"v":0.15,"w":0.0,"accion":0},{"duracion_s":0.8,"v":0.15,"w":0.5,"accion":1},{"duracion_s":0.8,"v":0.15,"w":-0.5,"accion":3}]},
+    {"nombre":"nueva_derecha","segmentos":[{"duracion_s":0.4,"v":0.15,"w":0.0,"accion":0},{"duracion_s":1.2,"v":0.05,"w":-1.2,"accion":4},{"duracion_s":0.4,"v":0.05,"w":1.2,"accion":2},{"duracion_s":0.4,"v":0.15,"w":0.0,"accion":0},{"duracion_s":0.8,"v":0.15,"w":-0.5,"accion":3},{"duracion_s":0.8,"v":0.15,"w":0.5,"accion":1}]}
+  ]
+}

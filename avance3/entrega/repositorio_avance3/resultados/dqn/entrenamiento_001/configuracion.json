@@ -1,0 +1,35 @@
+{
+  "dqn": {
+    "seed": 42,
+    "gamma": 0.99,
+    "learning_rate": 0.001,
+    "batch_size": 64,
+    "replay_capacity": 20000,
+    "target_interval": 500,
+    "epsilon_decay": 0.995,
+    "epsilon_min": 0.05,
+    "gradient_clip": 10.0
+  },
+  "episodios_objetivo": 1500,
+  "noise": {
+    "sigma_dist": 0.01,
+    "sigma_pos": 0.005,
+    "sigma_yaw": 0.01
+  },
+  "arquitectura": [
+    7,
+    64,
+    64,
+    5
+  ],
+  "parametros": 4997,
+  "validacion_semilla": 2026,
+  "prueba_semilla": 2027,
+  "validacion_episodios": 20,
+  "dispositivo": "cpu",
+  "python": "3.14.4",
+  "torch": "2.15.0+cpu",
+  "numpy": "2.3.5",
+  "fecha_utc": "2026-11-08T04:18:25.477059+00:00",
+  "reanudar_desde": null
+}

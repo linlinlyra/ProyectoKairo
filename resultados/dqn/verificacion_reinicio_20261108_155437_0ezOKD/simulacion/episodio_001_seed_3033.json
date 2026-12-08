@@ -1,0 +1,84 @@
+{
+  "semilla": 3033,
+  "episodio": 1,
+  "mundo": "arena_2x2",
+  "resolucion_m": 0.05,
+  "robot": {
+    "nombre": "Kairo",
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.1,
+    "yaw_rad": 0.0
+  },
+  "meta": {
+    "x": 0.7,
+    "y": 0.7
+  },
+  "obstaculos": [
+    {
+      "nombre": "cilindro_01",
+      "x": -0.8,
+      "y": -0.8,
+      "z": 0.125
+    },
+    {
+      "nombre": "cilindro_02",
+      "x": -0.8,
+      "y": 0.0,
+      "z": 0.125
+    },
+    {
+      "nombre": "cilindro_03",
+      "x": -0.8,
+      "y": 0.8,
+      "z": 0.125
+    },
+    {
+      "nombre": "cilindro_04",
+      "x": 0.8,
+      "y": -0.8,
+      "z": 0.125
+    },
+    {
+      "nombre": "cilindro_05",
+      "x": 0.8,
+      "y": 0.0,
+      "z": 0.125
+    },
+    {
+      "nombre": "cilindro_06",
+      "x": 0.8,
+      "y": 0.8,
+      "z": 0.125
+    }
+  ],
+  "verificacion": "Diagnóstico manual: centro libre para giro previo",
+  "intentos": 2,
+  "estado": "listo",
+  "aplicado_en_gazebo": true,
+  "ejecucion_id": "95caa74ea5b9413fbf2cf698d847fb7d",
+  "fecha_utc": "2026-11-08T20:56:07.349208+00:00",
+  "odom_en_mundo": {
+    "frame_id": "odom",
+    "x": -0.11401066407850918,
+    "y": 0.17304064167119856,
+    "yaw_rad": -1.9955999671858369
+  },
+  "robot_medido": {
+    "x": -0.0001710802103781576,
+    "y": -3.397409280099317e-07,
+    "yaw_rad": 3.272208190860515e-08
+  },
+  "odom_al_inicio": {
+    "x": 0.11074298294979405,
+    "y": 0.17503892090253184,
+    "yaw_rad": 1.9955999999079188
+  },
+  "velocidad_inicial": {
+    "v_m_s": -4.232725281383409e-14,
+    "w_rad_s": -1.6479873021779667e-13
+  },
+  "inicio_sim_ns": 28127000000,
+  "publicar_desde_ns": 28127000000,
+  "sensores": "Sensores reiniciados; seed=42"
+}

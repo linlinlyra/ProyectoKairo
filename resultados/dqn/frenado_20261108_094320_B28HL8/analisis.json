@@ -1,0 +1,30 @@
+{
+  "modelo_sha256": "9cb2950ddf1c65791329d717f40ef16522e029f22cb2f4bb1ff5d3538b86d4ef",
+  "metodo": "Pendiente local de yaw continuo: ventana +/-0.15 s, ampliable a +/-0.25 s si hay menos de 3 muestras.",
+  "criterio_frenado": "|w real| <=0.1 rad/s durante al menos 0.2 s",
+  "criterio_inversion": "w real en nuevo sentido con magnitud >=0.1 rad/s durante al menos 0.2 s",
+  "ensayos": [
+    {
+      "ensayo": "frenado_derecha_2p0_extendido",
+      "modo": "frenado",
+      "sentido_inicial": "derecha",
+      "permanencia_s": 2.0,
+      "cambio_real_orden_s": 2.0,
+      "w_previa_real_rad_s": -1.2000003404851565,
+      "intervalo_estimacion_previa_s": [
+        -0.347,
+        -0.1469999999999998
+      ],
+      "latencia_umbral_s": 1.0030000000000001,
+      "umbral_no_observado": false,
+      "observacion_post_cambio_s": 3.8530000000000006,
+      "giro_post_cambio_rad": -0.656037873340783,
+      "w_final_estimada_rad_s": -1.8875659551616877e-15,
+      "tiempo_estimacion_final_s": 5.853000000000001,
+      "muestras_velocidad_validas": 79,
+      "muestras": 79,
+      "max_intervalo_muestras_s": 0.5
+    }
+  ],
+  "limite": "Una ejecuci\u00f3n por condici\u00f3n; estimaci\u00f3n suavizada, no latencia exacta del actuador."
+}

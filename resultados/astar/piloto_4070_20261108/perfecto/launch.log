@@ -1,0 +1,307 @@
+[INFO] [launch]: All log files can be found below /home/lyralin/.ros/log/2026-11-08-16-50-00-360157-DESKTOP-7BR5VU3-451
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [gz-1]: process started with pid [487]
+[INFO] [parameter_bridge-2]: process started with pid [488]
+[INFO] [emulador_sensores-3]: process started with pid [489]
+[INFO] [estado-4]: process started with pid [490]
+[INFO] [monitor_episodios-5]: process started with pid [491]
+[INFO] [python3-6]: process started with pid [492]
+[parameter_bridge-2] [INFO] [1794174601.170673586] [kairo_bridge]: Creating ROS->GZ service bridge [/world/arena_2x2/control (ros_gz_interfaces/srv/ControlWorld -> /)]
+[parameter_bridge-2] [INFO] [1794174601.203184876] [kairo_bridge]: Creating ROS->GZ service bridge [/world/arena_2x2/set_pose/blocking (ros_gz_interfaces/srv/SetEntityPose -> /)]
+[parameter_bridge-2] [INFO] [1794174602.195786659] [kairo_bridge]: Creating GZ->ROS Bridge: [/scan (gz.msgs.LaserScan) -> /scan (sensor_msgs/msg/LaserScan)] (Lazy 0)
+[parameter_bridge-2] [INFO] [1794174602.233255146] [kairo_bridge]: Creating GZ->ROS Bridge: [/odom (gz.msgs.Odometry) -> /odom (nav_msgs/msg/Odometry)] (Lazy 0)
+[parameter_bridge-2] [INFO] [1794174602.248197486] [kairo_bridge]: Creating ROS->GZ Bridge: [/cmd_vel (geometry_msgs/msg/Twist) -> /cmd_vel (gz.msgs.Twist)] (Lazy 0)
+[parameter_bridge-2] [INFO] [1794174602.258081871] [kairo_bridge]: Creating GZ->ROS Bridge: [/world/arena_2x2/clock (gz.msgs.Clock) -> /clock (rosgraph_msgs/msg/Clock)] (Lazy 0)
+[parameter_bridge-2] [INFO] [1794174602.270314950] [kairo_bridge]: Creating GZ->ROS Bridge: [/kairo/poses_mundo (gz.msgs.Pose_V) -> /kairo/poses_mundo (tf2_msgs/msg/TFMessage)] (Lazy 0)
+[parameter_bridge-2] [INFO] [1794174602.289536921] [kairo_bridge]: Creating ROS->GZ Bridge: [/model/Kairo/enable (std_msgs/msg/Bool) -> /model/Kairo/enable (gz.msgs.Boolean)] (Lazy 0)
+[gz-1] [1;33mWarning [Utils.cc:132][0m [/sdf/model[@name="turtlebot3_burger"]/link[@name="base_scan"]/sensor[@name="hls_lfcd_lds"]/gz_frame_id:/mnt/c/ProyectoKairo/modelos/kairo_burger_wsl/model.sdf:L133]: XML Element[gz_frame_id], child of element[sensor], not defined in SDF. Copying[gz_frame_id] as children of [sensor].
+[estado-4] [INFO] [1794174603.181362170] [estado_kairo]: Esperando escenario válido: [Errno 2] No such file or directory: '/mnt/c/ProyectoKairo/resultados/astar/piloto_4070_20261108/perfecto/simulacion/escenario_actual.json'
+[estado-4] [INFO] [1794174603.197592943] [estado_kairo]: Estado a 5 Hz; escenario: /mnt/c/ProyectoKairo/resultados/astar/piloto_4070_20261108/perfecto/simulacion/escenario_actual.json
+[emulador_sensores-3] [INFO] [1794174603.389445757] [emulador_sensores]: Cinco Range a 5 Hz; ángulos: +70, +35, 0, -35, -70 grados
+[monitor_episodios-5] [INFO] [1794174603.577064550] [monitor_episodios]: Monitor listo; esperando episodios en /mnt/c/ProyectoKairo/resultados/astar/piloto_4070_20261108/perfecto/simulacion/escenario_actual.json
+[monitor_episodios-5] [INFO] [1794174603.607578197] [monitor_episodios]: Esperando escenario válido: [Errno 2] No such file or directory: '/mnt/c/ProyectoKairo/resultados/astar/piloto_4070_20261108/perfecto/simulacion/escenario_actual.json'
+[parameter_bridge-2] [INFO] [1794174603.943305967] [kairo_bridge]: Passing message from ROS std_msgs/msg/Bool to Gazebo gz.msgs.Boolean (showing msg only once per type)
+[parameter_bridge-2] [INFO] [1794174603.944736034] [kairo_bridge]: Passing message from ROS geometry_msgs/msg/Twist to Gazebo gz.msgs.Twist (showing msg only once per type)
+[estado-4] [INFO] [1794174604.297387739] [estado_kairo]: Esperando escenario válido: Episodio en transición o con error
+[gz-1] [1;33mWarning [Utils.cc:132][0m [/sdf/model[@name="turtlebot3_burger"]/link[@name="base_scan"]/sensor[@name="hls_lfcd_lds"]/gz_frame_id:/mnt/c/ProyectoKairo/modelos/kairo_burger_wsl/model.sdf:L133]: XML Element[gz_frame_id], child of element[sensor], not defined in SDF. Copying[gz_frame_id] as children of [sensor].
+[monitor_episodios-5] [INFO] [1794174611.706460038] [monitor_episodios]: Preparando evaluación: seed=4070, episodio=1, método=astar_perfecto
+[estado-4] [INFO] [1794174611.960710087] [estado_kairo]: Meta cargada: {'x': -0.115, 'y': -0.046}; origen odom: {'frame_id': 'odom', 'x': -0.7574820282326032, 'y': -0.6527278487872012, 'yaw_rad': -0.5139800009095878}
+[estado-4] [INFO] [1794174612.022325257] [estado_kairo]: Esperando cinco rangos y odometría
+[monitor_episodios-5] [INFO] [1794174612.040478194] [monitor_episodios]: Episodio activo: 300 pasos de 0,2 s desde sensores disponibles
+[estado-4] [INFO] [1794174612.109405669] [estado_kairo]: Publicando /estado_kairo: siete valores a 5 Hz
+[python3-6] [ERROR] [1794174615.038432828] [agente_astar]: MATLAB no respondió dentro de 2 s; orden cero
+[python3-6] [ERROR] [1794174617.215613873] [agente_astar]: MATLAB no respondió dentro de 2 s; orden cero
+[python3-6] [ERROR] [1794174635.565250928] [agente_astar]: MATLAB no respondió dentro de 2 s; orden cero
+[python3-6] [ERROR] [1794174637.678280296] [agente_astar]: MATLAB no respondió dentro de 2 s; orden cero
+[python3-6] [ERROR] [1794174639.786431441] [agente_astar]: MATLAB no respondió dentro de 2 s; orden cero
+[python3-6] [ERROR] [1794174641.915273970] [agente_astar]: MATLAB no respondió dentro de 2 s; orden cero
+[python3-6] [ERROR] [1794174644.038286272] [agente_astar]: MATLAB no respondió dentro de 2 s; orden cero
+[python3-6] [ERROR] [1794174646.141657349] [agente_astar]: MATLAB no respondió dentro de 2 s; orden cero
+[python3-6] [ERROR] [1794174648.249700927] [agente_astar]: MATLAB no respondió dentro de 2 s; orden cero
+[python3-6] [ERROR] [1794174650.365128210] [agente_astar]: MATLAB no respondió dentro de 2 s; orden cero
+[python3-6] [ERROR] [1794174652.493292309] [agente_astar]: MATLAB no respondió dentro de 2 s; orden cero
+[python3-6] [ERROR] [1794174654.649663615] [agente_astar]: MATLAB no respondió dentro de 2 s; orden cero
+[python3-6] [ERROR] [1794174656.755162833] [agente_astar]: MATLAB no respondió dentro de 2 s; orden cero
+[python3-6] [ERROR] [1794174658.870994680] [agente_astar]: MATLAB no respondió dentro de 2 s; orden cero
+[python3-6] [ERROR] [1794174660.979720766] [agente_astar]: MATLAB no respondió dentro de 2 s; orden cero
+[python3-6] [ERROR] [1794174663.126956416] [agente_astar]: MATLAB no respondió dentro de 2 s; orden cero
+[python3-6] [ERROR] [1794174665.241612556] [agente_astar]: MATLAB no respondió dentro de 2 s; orden cero
+[python3-6] [ERROR] [1794174667.345829314] [agente_astar]: MATLAB no respondió dentro de 2 s; orden cero
+[python3-6] [ERROR] [1794174669.458350850] [agente_astar]: MATLAB no respondió dentro de 2 s; orden cero
+[python3-6] [ERROR] [1794174671.572808409] [agente_astar]: MATLAB no respondió dentro de 2 s; orden cero
+[python3-6] [ERROR] [1794174673.673059980] [agente_astar]: MATLAB no respondió dentro de 2 s; orden cero
+[python3-6] [ERROR] [1794174675.792849108] [agente_astar]: MATLAB no respondió dentro de 2 s; orden cero
+[python3-6] [ERROR] [1794174677.926594316] [agente_astar]: MATLAB no respondió dentro de 2 s; orden cero
+[python3-6] [ERROR] [1794174680.072621945] [agente_astar]: MATLAB no respondió dentro de 2 s; orden cero
+[python3-6] [ERROR] [1794174682.204418371] [agente_astar]: MATLAB no respondió dentro de 2 s; orden cero
+[python3-6] [ERROR] [1794174684.341588699] [agente_astar]: MATLAB no respondió dentro de 2 s; orden cero
+[python3-6] [ERROR] [1794174686.468375066] [agente_astar]: MATLAB no respondió dentro de 2 s; orden cero
+[python3-6] [ERROR] [1794174688.600801121] [agente_astar]: MATLAB no respondió dentro de 2 s; orden cero
+[python3-6] [ERROR] [1794174690.716743398] [agente_astar]: MATLAB no respondió dentro de 2 s; orden cero
+[python3-6] [ERROR] [1794174692.853054314] [agente_astar]: MATLAB no respondió dentro de 2 s; orden cero
+[python3-6] [ERROR] [1794174695.002179336] [agente_astar]: MATLAB no respondió dentro de 2 s; orden cero
+[python3-6] [ERROR] [1794174697.155166746] [agente_astar]: MATLAB no respondió dentro de 2 s; orden cero
+[python3-6] [ERROR] [1794174699.288653839] [agente_astar]: MATLAB no respondió dentro de 2 s; orden cero
+[python3-6] [ERROR] [1794174701.419094306] [agente_astar]: MATLAB no respondió dentro de 2 s; orden cero
+[python3-6] [ERROR] [1794174703.547037583] [agente_astar]: MATLAB no respondió dentro de 2 s; orden cero
+[python3-6] [ERROR] [1794174705.688226416] [agente_astar]: MATLAB no respondió dentro de 2 s; orden cero
+[python3-6] [ERROR] [1794174707.841499870] [agente_astar]: MATLAB no respondió dentro de 2 s; orden cero
+[python3-6] [ERROR] [1794174710.005118696] [agente_astar]: MATLAB no respondió dentro de 2 s; orden cero
+[python3-6] [ERROR] [1794174712.145206124] [agente_astar]: MATLAB no respondió dentro de 2 s; orden cero
+[python3-6] [ERROR] [1794174714.277612020] [agente_astar]: MATLAB no respondió dentro de 2 s; orden cero
+[python3-6] [ERROR] [1794174716.400880639] [agente_astar]: MATLAB no respondió dentro de 2 s; orden cero
+[python3-6] [ERROR] [1794174718.532235603] [agente_astar]: MATLAB no respondió dentro de 2 s; orden cero
+[python3-6] [ERROR] [1794174720.651987536] [agente_astar]: MATLAB no respondió dentro de 2 s; orden cero
+[python3-6] [ERROR] [1794174722.769855340] [agente_astar]: MATLAB no respondió dentro de 2 s; orden cero
+[python3-6] [ERROR] [1794174724.898318535] [agente_astar]: MATLAB no respondió dentro de 2 s; orden cero
+[python3-6] [ERROR] [1794174727.004573959] [agente_astar]: MATLAB no respondió dentro de 2 s; orden cero
+[python3-6] [ERROR] [1794174729.121012252] [agente_astar]: MATLAB no respondió dentro de 2 s; orden cero
+[python3-6] [ERROR] [1794174731.255125973] [agente_astar]: MATLAB no respondió dentro de 2 s; orden cero
+[python3-6] [ERROR] [1794174733.372122056] [agente_astar]: MATLAB no respondió dentro de 2 s; orden cero
+[python3-6] [ERROR] [1794174735.493122606] [agente_astar]: MATLAB no respondió dentro de 2 s; orden cero
+[python3-6] [ERROR] [1794174737.604020039] [agente_astar]: MATLAB no respondió dentro de 2 s; orden cero
+[python3-6] [ERROR] [1794174739.755820622] [agente_astar]: MATLAB no respondió dentro de 2 s; orden cero
+[python3-6] [ERROR] [1794174741.864007737] [agente_astar]: MATLAB no respondió dentro de 2 s; orden cero
+[python3-6] [ERROR] [1794174743.973775026] [agente_astar]: MATLAB no respondió dentro de 2 s; orden cero
+[python3-6] [ERROR] [1794174746.106602045] [agente_astar]: MATLAB no respondió dentro de 2 s; orden cero
+[python3-6] [ERROR] [1794174748.240258932] [agente_astar]: MATLAB no respondió dentro de 2 s; orden cero
+[python3-6] [ERROR] [1794174750.348910089] [agente_astar]: MATLAB no respondió dentro de 2 s; orden cero
+[python3-6] [ERROR] [1794174752.468013865] [agente_astar]: MATLAB no respondió dentro de 2 s; orden cero
+[python3-6] [ERROR] [1794174754.582631671] [agente_astar]: MATLAB no respondió dentro de 2 s; orden cero
+[python3-6] [ERROR] [1794174756.717598225] [agente_astar]: MATLAB no respondió dentro de 2 s; orden cero
+[python3-6] [ERROR] [1794174758.830878249] [agente_astar]: MATLAB no respondió dentro de 2 s; orden cero
+[python3-6] [ERROR] [1794174760.950808693] [agente_astar]: MATLAB no respondió dentro de 2 s; orden cero
+[python3-6] [ERROR] [1794174763.073506100] [agente_astar]: MATLAB no respondió dentro de 2 s; orden cero
+[python3-6] [ERROR] [1794174765.209540576] [agente_astar]: MATLAB no respondió dentro de 2 s; orden cero
+[python3-6] [ERROR] [1794174767.320581471] [agente_astar]: MATLAB no respondió dentro de 2 s; orden cero
+[python3-6] [ERROR] [1794174769.437710834] [agente_astar]: MATLAB no respondió dentro de 2 s; orden cero
+[python3-6] [ERROR] [1794174771.570217262] [agente_astar]: MATLAB no respondió dentro de 2 s; orden cero
+[python3-6] [ERROR] [1794174773.685512269] [agente_astar]: MATLAB no respondió dentro de 2 s; orden cero
+[python3-6] [ERROR] [1794174775.796865643] [agente_astar]: MATLAB no respondió dentro de 2 s; orden cero
+[python3-6] [ERROR] [1794174777.916602716] [agente_astar]: MATLAB no respondió dentro de 2 s; orden cero
+[python3-6] [ERROR] [1794174780.033403961] [agente_astar]: MATLAB no respondió dentro de 2 s; orden cero
+[python3-6] [ERROR] [1794174782.135218114] [agente_astar]: MATLAB no respondió dentro de 2 s; orden cero
+[monitor_episodios-5] [INFO] [1794174783.688627069] [monitor_episodios]: FIN: tiempo_agotado; resultado: /mnt/c/ProyectoKairo/resultados/astar/piloto_4070_20261108/perfecto/simulacion/evaluaciones/astar_perfecto/f5e51f4644224a61aa32779547248def/resultado.json
+[estado-4] [INFO] [1794174784.050232381] [estado_kairo]: Esperando escenario válido: Episodio en transición o con error
+[monitor_episodios-5] [INFO] [1794174786.969561552] [monitor_episodios]: Preparando evaluación: seed=4070, episodio=2, método=astar_perfecto
+[estado-4] [INFO] [1794174787.239094215] [estado_kairo]: Meta cargada: {'x': -0.064, 'y': 0.429}; origen odom: {'frame_id': 'odom', 'x': 0.7932980399247265, 'y': -0.7099033566826787, 'yaw_rad': 1.6935612247371354}
+[estado-4] [INFO] [1794174787.308282435] [estado_kairo]: Esperando cinco rangos y odometría
+[monitor_episodios-5] [INFO] [1794174787.345294368] [monitor_episodios]: Episodio activo: 300 pasos de 0,2 s desde sensores disponibles
+[estado-4] [INFO] [1794174787.368786424] [estado_kairo]: Publicando /estado_kairo: siete valores a 5 Hz
+[python3-6] [ERROR] [1794174789.474803858] [agente_astar]: MATLAB no respondió dentro de 2 s; orden cero
+[python3-6] [ERROR] [1794174791.599580702] [agente_astar]: MATLAB no respondió dentro de 2 s; orden cero
+[python3-6] [ERROR] [1794174793.726025625] [agente_astar]: MATLAB no respondió dentro de 2 s; orden cero
+[python3-6] [ERROR] [1794174795.838342191] [agente_astar]: MATLAB no respondió dentro de 2 s; orden cero
+[python3-6] [ERROR] [1794174797.961785542] [agente_astar]: MATLAB no respondió dentro de 2 s; orden cero
+[python3-6] [ERROR] [1794174800.088258328] [agente_astar]: MATLAB no respondió dentro de 2 s; orden cero
+[python3-6] [ERROR] [1794174802.212313512] [agente_astar]: MATLAB no respondió dentro de 2 s; orden cero
+[python3-6] [ERROR] [1794174804.344232442] [agente_astar]: MATLAB no respondió dentro de 2 s; orden cero
+[python3-6] [ERROR] [1794174806.458038369] [agente_astar]: MATLAB no respondió dentro de 2 s; orden cero
+[python3-6] [ERROR] [1794174808.580737122] [agente_astar]: MATLAB no respondió dentro de 2 s; orden cero
+[python3-6] [ERROR] [1794174810.725282645] [agente_astar]: MATLAB no respondió dentro de 2 s; orden cero
+[python3-6] [ERROR] [1794174812.859444118] [agente_astar]: MATLAB no respondió dentro de 2 s; orden cero
+[python3-6] [ERROR] [1794174814.977070161] [agente_astar]: MATLAB no respondió dentro de 2 s; orden cero
+[python3-6] [ERROR] [1794174817.107421762] [agente_astar]: MATLAB no respondió dentro de 2 s; orden cero
+[python3-6] [ERROR] [1794174819.214456885] [agente_astar]: MATLAB no respondió dentro de 2 s; orden cero
+[python3-6] [ERROR] [1794174821.342909803] [agente_astar]: MATLAB no respondió dentro de 2 s; orden cero
+[python3-6] [ERROR] [1794174823.465160319] [agente_astar]: MATLAB no respondió dentro de 2 s; orden cero
+[python3-6] [ERROR] [1794174825.588334470] [agente_astar]: MATLAB no respondió dentro de 2 s; orden cero
+[python3-6] [ERROR] [1794174827.719679695] [agente_astar]: MATLAB no respondió dentro de 2 s; orden cero
+[python3-6] [ERROR] [1794174829.843667617] [agente_astar]: MATLAB no respondió dentro de 2 s; orden cero
+[python3-6] [ERROR] [1794174831.976453760] [agente_astar]: MATLAB no respondió dentro de 2 s; orden cero
+[python3-6] [ERROR] [1794174834.085713287] [agente_astar]: MATLAB no respondió dentro de 2 s; orden cero
+[python3-6] [ERROR] [1794174836.192950704] [agente_astar]: MATLAB no respondió dentro de 2 s; orden cero
+[python3-6] [ERROR] [1794174838.307223669] [agente_astar]: MATLAB no respondió dentro de 2 s; orden cero
+[python3-6] [ERROR] [1794174840.419712708] [agente_astar]: MATLAB no respondió dentro de 2 s; orden cero
+[python3-6] [ERROR] [1794174842.549543960] [agente_astar]: MATLAB no respondió dentro de 2 s; orden cero
+[python3-6] [ERROR] [1794174844.706089996] [agente_astar]: MATLAB no respondió dentro de 2 s; orden cero
+[python3-6] [ERROR] [1794174846.842002020] [agente_astar]: MATLAB no respondió dentro de 2 s; orden cero
+[python3-6] [ERROR] [1794174849.039231019] [agente_astar]: MATLAB no respondió dentro de 2 s; orden cero
+[python3-6] [ERROR] [1794174851.176264468] [agente_astar]: MATLAB no respondió dentro de 2 s; orden cero
+[python3-6] [ERROR] [1794174853.296645796] [agente_astar]: MATLAB no respondió dentro de 2 s; orden cero
+[python3-6] [ERROR] [1794174855.425151682] [agente_astar]: MATLAB no respondió dentro de 2 s; orden cero
+[python3-6] [ERROR] [1794174857.551357728] [agente_astar]: MATLAB no respondió dentro de 2 s; orden cero
+[python3-6] [ERROR] [1794174859.673564522] [agente_astar]: MATLAB no respondió dentro de 2 s; orden cero
+[python3-6] [ERROR] [1794174861.807256514] [agente_astar]: MATLAB no respondió dentro de 2 s; orden cero
+[python3-6] [ERROR] [1794174863.942466480] [agente_astar]: MATLAB no respondió dentro de 2 s; orden cero
+[python3-6] [ERROR] [1794174866.076331916] [agente_astar]: MATLAB no respondió dentro de 2 s; orden cero
+[python3-6] [ERROR] [1794174868.205649885] [agente_astar]: MATLAB no respondió dentro de 2 s; orden cero
+[python3-6] [ERROR] [1794174870.328446046] [agente_astar]: MATLAB no respondió dentro de 2 s; orden cero
+[python3-6] [ERROR] [1794174872.452826336] [agente_astar]: MATLAB no respondió dentro de 2 s; orden cero
+[python3-6] [ERROR] [1794174874.566980783] [agente_astar]: MATLAB no respondió dentro de 2 s; orden cero
+[python3-6] [ERROR] [1794174876.693335036] [agente_astar]: MATLAB no respondió dentro de 2 s; orden cero
+[python3-6] [ERROR] [1794174878.785473456] [agente_astar]: MATLAB no respondió dentro de 2 s; orden cero
+[python3-6] [ERROR] [1794174880.897720594] [agente_astar]: MATLAB no respondió dentro de 2 s; orden cero
+[python3-6] [ERROR] [1794174883.008359763] [agente_astar]: MATLAB no respondió dentro de 2 s; orden cero
+[python3-6] [ERROR] [1794174885.139380953] [agente_astar]: MATLAB no respondió dentro de 2 s; orden cero
+[python3-6] [ERROR] [1794174887.246260688] [agente_astar]: MATLAB no respondió dentro de 2 s; orden cero
+[python3-6] [ERROR] [1794174889.355724311] [agente_astar]: MATLAB no respondió dentro de 2 s; orden cero
+[python3-6] [ERROR] [1794174891.465844202] [agente_astar]: MATLAB no respondió dentro de 2 s; orden cero
+[python3-6] [ERROR] [1794174893.594533501] [agente_astar]: MATLAB no respondió dentro de 2 s; orden cero
+[python3-6] [ERROR] [1794174895.725113218] [agente_astar]: MATLAB no respondió dentro de 2 s; orden cero
+[python3-6] [ERROR] [1794174897.839081246] [agente_astar]: MATLAB no respondió dentro de 2 s; orden cero
+[python3-6] [ERROR] [1794174899.933852535] [agente_astar]: MATLAB no respondió dentro de 2 s; orden cero
+[python3-6] [ERROR] [1794174902.060324800] [agente_astar]: MATLAB no respondió dentro de 2 s; orden cero
+[python3-6] [ERROR] [1794174904.185013620] [agente_astar]: MATLAB no respondió dentro de 2 s; orden cero
+[python3-6] [ERROR] [1794174906.285606529] [agente_astar]: MATLAB no respondió dentro de 2 s; orden cero
+[python3-6] [ERROR] [1794174908.409989120] [agente_astar]: MATLAB no respondió dentro de 2 s; orden cero
+[python3-6] [ERROR] [1794174910.532179034] [agente_astar]: MATLAB no respondió dentro de 2 s; orden cero
+[python3-6] [ERROR] [1794174912.627045240] [agente_astar]: MATLAB no respondió dentro de 2 s; orden cero
+[python3-6] [ERROR] [1794174914.736016123] [agente_astar]: MATLAB no respondió dentro de 2 s; orden cero
+[python3-6] [ERROR] [1794174916.856997957] [agente_astar]: MATLAB no respondió dentro de 2 s; orden cero
+[python3-6] [ERROR] [1794174918.978927858] [agente_astar]: MATLAB no respondió dentro de 2 s; orden cero
+[python3-6] [ERROR] [1794174921.084270452] [agente_astar]: MATLAB no respondió dentro de 2 s; orden cero
+[python3-6] [ERROR] [1794174923.206051847] [agente_astar]: MATLAB no respondió dentro de 2 s; orden cero
+[python3-6] [ERROR] [1794174925.318209251] [agente_astar]: MATLAB no respondió dentro de 2 s; orden cero
+[python3-6] [ERROR] [1794174927.427846992] [agente_astar]: MATLAB no respondió dentro de 2 s; orden cero
+[python3-6] [ERROR] [1794174929.541209543] [agente_astar]: MATLAB no respondió dentro de 2 s; orden cero
+[python3-6] [ERROR] [1794174931.640749075] [agente_astar]: MATLAB no respondió dentro de 2 s; orden cero
+[python3-6] [ERROR] [1794174933.743706593] [agente_astar]: MATLAB no respondió dentro de 2 s; orden cero
+[python3-6] [ERROR] [1794174935.848502858] [agente_astar]: MATLAB no respondió dentro de 2 s; orden cero
+[python3-6] [ERROR] [1794174937.957843353] [agente_astar]: MATLAB no respondió dentro de 2 s; orden cero
+[python3-6] [ERROR] [1794174940.116260271] [agente_astar]: MATLAB no respondió dentro de 2 s; orden cero
+[python3-6] [ERROR] [1794174942.226382348] [agente_astar]: MATLAB no respondió dentro de 2 s; orden cero
+[python3-6] [ERROR] [1794174944.335623636] [agente_astar]: MATLAB no respondió dentro de 2 s; orden cero
+[python3-6] [ERROR] [1794174946.441377258] [agente_astar]: MATLAB no respondió dentro de 2 s; orden cero
+[monitor_episodios-5] [INFO] [1794174947.561459759] [monitor_episodios]: FIN: tiempo_agotado; resultado: /mnt/c/ProyectoKairo/resultados/astar/piloto_4070_20261108/perfecto/simulacion/evaluaciones/astar_perfecto/c273c53f656e434fa87c56cb3b905ae9/resultado.json
+[WARNING] [launch]: user interrupted with ctrl-c (SIGINT)
+[INFO] [python3-6]: sending signal 'SIGINT' to process[python3-6]
+[INFO] [monitor_episodios-5]: sending signal 'SIGINT' to process[monitor_episodios-5]
+[INFO] [estado-4]: sending signal 'SIGINT' to process[estado-4]
+[INFO] [emulador_sensores-3]: sending signal 'SIGINT' to process[emulador_sensores-3]
+[INFO] [parameter_bridge-2]: sending signal 'SIGINT' to process[parameter_bridge-2]
+[INFO] [gz-1]: sending signal 'SIGINT' to process[gz-1]
+[parameter_bridge-2] [INFO] [1794174948.759814519] [rclcpp]: signal_handler(signum=2)
+[python3-6] Traceback (most recent call last):
+[python3-6]   File "<frozen runpy>", line 198, in _run_module_as_main
+[python3-6]   File "<frozen runpy>", line 88, in _run_code
+[python3-6]   File "/mnt/c/ProyectoKairo/ros2_ws/src/kairo_control/kairo_control/agente_astar.py", line 153, in <module>
+[python3-6]     main()
+[python3-6]     ~~~~^^
+[python3-6]   File "/mnt/c/ProyectoKairo/ros2_ws/src/kairo_control/kairo_control/agente_astar.py", line 147, in main
+[python3-6]     node.destroy_node()
+[python3-6]     ~~~~~~~~~~~~~~~~~^^
+[python3-6]   File "/opt/ros/lyrical/lib/python3.14/site-packages/rclpy/node.py", line 2708, in destroy_node
+[python3-6]     self.destroy_service(self._services[0])
+[python3-6]     ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+[python3-6]   File "/opt/ros/lyrical/lib/python3.14/site-packages/rclpy/node.py", line 2642, in destroy_service
+[python3-6]     service.destroy()
+[python3-6]     ~~~~~~~~~~~~~~~^^
+[python3-6]   File "/opt/ros/lyrical/lib/python3.14/site-packages/rclpy/service.py", line 129, in destroy
+[python3-6]     self._destroy()
+[python3-6]     ~~~~~~~~~~~~~^^
+[python3-6]   File "/opt/ros/lyrical/lib/python3.14/site-packages/rclpy/service.py", line 132, in _destroy
+[python3-6]     self.handle.destroy_when_not_in_use()
+[python3-6]     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+[python3-6] KeyboardInterrupt
+[emulador_sensores-3] Traceback (most recent call last):
+[ERROR] [parameter_bridge-2]: process has died [pid 488, exit code -11, cmd '/opt/ros/lyrical/lib/ros_gz_bridge/parameter_bridge /world/arena_2x2/control@ros_gz_interfaces/srv/ControlWorld /world/arena_2x2/set_pose/blocking@ros_gz_interfaces/srv/SetEntityPose --ros-args -r __node:=kairo_bridge --params-file /tmp/launch_params_kjxm2g_x'].
+[emulador_sensores-3]   File "/home/lyralin/kairo_ws/install/kairo_control/lib/kairo_control/emulador_sensores", line 33, in <module>
+[emulador_sensores-3]     sys.exit(load_entry_point('kairo-control==0.1.0', 'console_scripts', 'emulador_sensores')())
+[emulador_sensores-3]              ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+[emulador_sensores-3]   File "/mnt/c/ProyectoKairo/ros2_ws/src/kairo_control/kairo_control/emulador_sensores.py", line 129, in main
+[emulador_sensores-3]     node.destroy_node()
+[emulador_sensores-3]     ~~~~~~~~~~~~~~~~~^^
+[emulador_sensores-3]   File "/opt/ros/lyrical/lib/python3.14/site-packages/rclpy/node.py", line 2708, in destroy_node
+[emulador_sensores-3]     self.destroy_service(self._services[0])
+[emulador_sensores-3]     ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+[emulador_sensores-3]   File "/opt/ros/lyrical/lib/python3.14/site-packages/rclpy/node.py", line 2642, in destroy_service
+[emulador_sensores-3]     service.destroy()
+[emulador_sensores-3]     ~~~~~~~~~~~~~~~^^
+[emulador_sensores-3]   File "/opt/ros/lyrical/lib/python3.14/site-packages/rclpy/service.py", line 129, in destroy
+[emulador_sensores-3]     self._destroy()
+[emulador_sensores-3]     ~~~~~~~~~~~~~^^
+[emulador_sensores-3]   File "/opt/ros/lyrical/lib/python3.14/site-packages/rclpy/service.py", line 132, in _destroy
+[emulador_sensores-3]     self.handle.destroy_when_not_in_use()
+[emulador_sensores-3]     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+[emulador_sensores-3] KeyboardInterrupt
+[monitor_episodios-5] Traceback (most recent call last):
+[monitor_episodios-5]   File "/mnt/c/ProyectoKairo/ros2_ws/src/kairo_control/kairo_control/monitor_episodios.py", line 391, in main
+[monitor_episodios-5]     rclpy.spin(node)
+[monitor_episodios-5]     ~~~~~~~~~~^^^^^^
+[monitor_episodios-5]   File "/opt/ros/lyrical/lib/python3.14/site-packages/rclpy/__init__.py", line 324, in spin
+[monitor_episodios-5]     executor.spin_once()
+[monitor_episodios-5]     ~~~~~~~~~~~~~~~~~~^^
+[monitor_episodios-5]   File "/opt/ros/lyrical/lib/python3.14/site-packages/rclpy/executors.py", line 1033, in spin_once
+[monitor_episodios-5]     self._spin_once_impl(timeout_sec)
+[monitor_episodios-5]     ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+[monitor_episodios-5]   File "/opt/ros/lyrical/lib/python3.14/site-packages/rclpy/executors.py", line 1025, in _spin_once_impl
+[monitor_episodios-5]     raise exception
+[monitor_episodios-5]   File "/opt/ros/lyrical/lib/python3.14/site-packages/rclpy/task.py", line 351, in _execute_coroutine_step
+[monitor_episodios-5]     result = coro.send(None)
+[monitor_episodios-5]   File "/opt/ros/lyrical/lib/python3.14/site-packages/rclpy/executors.py", line 675, in handler
+[monitor_episodios-5]     call_coroutine = take_from_wait_list(entity)
+[monitor_episodios-5]   File "/opt/ros/lyrical/lib/python3.14/site-packages/rclpy/executors.py", line 553, in _take_subscription
+[monitor_episodios-5]     msg_info = sub.handle.take_message(sub.msg_type, sub.raw)
+[monitor_episodios-5] RuntimeError: Unable to convert call argument '0' to Python object (#define PYBIND11_DETAILED_ERROR_MESSAGES or compile in debug mode for details)
+[monitor_episodios-5] 
+[monitor_episodios-5] During handling of the above exception, another exception occurred:
+[monitor_episodios-5] 
+[monitor_episodios-5] Traceback (most recent call last):
+[monitor_episodios-5]   File "/home/lyralin/kairo_ws/install/kairo_control/lib/kairo_control/monitor_episodios", line 33, in <module>
+[monitor_episodios-5]     sys.exit(load_entry_point('kairo-control==0.1.0', 'console_scripts', 'monitor_episodios')())
+[monitor_episodios-5]              ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+[monitor_episodios-5]   File "/mnt/c/ProyectoKairo/ros2_ws/src/kairo_control/kairo_control/monitor_episodios.py", line 403, in main
+[monitor_episodios-5]     node.destroy_node()
+[monitor_episodios-5]     ~~~~~~~~~~~~~~~~~^^
+[monitor_episodios-5]   File "/opt/ros/lyrical/lib/python3.14/site-packages/rclpy/node.py", line 2704, in destroy_node
+[monitor_episodios-5]     self.destroy_subscription(self._subscriptions[0])
+[monitor_episodios-5]     ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+[monitor_episodios-5]   File "/opt/ros/lyrical/lib/python3.14/site-packages/rclpy/node.py", line 2620, in destroy_subscription
+[monitor_episodios-5]     subscription.destroy()
+[monitor_episodios-5]     ~~~~~~~~~~~~~~~~~~~~^^
+[monitor_episodios-5]   File "/opt/ros/lyrical/lib/python3.14/site-packages/rclpy/subscription.py", line 160, in destroy
+[monitor_episodios-5]     self._destroy()
+[monitor_episodios-5]     ~~~~~~~~~~~~~^^
+[monitor_episodios-5]   File "/opt/ros/lyrical/lib/python3.14/site-packages/rclpy/subscription.py", line 345, in _destroy
+[monitor_episodios-5]     super()._destroy()
+[monitor_episodios-5]     ~~~~~~~~~~~~~~~~^^
+[monitor_episodios-5]   File "/opt/ros/lyrical/lib/python3.14/site-packages/rclpy/subscription.py", line 163, in _destroy
+[monitor_episodios-5]     self.handle.destroy_when_not_in_use()
+[monitor_episodios-5]     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+[monitor_episodios-5] KeyboardInterrupt
+[estado-4] Traceback (most recent call last):
+[estado-4]   File "/home/lyralin/kairo_ws/install/kairo_control/lib/kairo_control/estado", line 33, in <module>
+[estado-4]     sys.exit(load_entry_point('kairo-control==0.1.0', 'console_scripts', 'estado')())
+[estado-4]              ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+[estado-4]   File "/mnt/c/ProyectoKairo/ros2_ws/src/kairo_control/kairo_control/estado.py", line 253, in main
+[estado-4]     node.destroy_node()
+[estado-4]     ~~~~~~~~~~~~~~~~~^^
+[estado-4]   File "/opt/ros/lyrical/lib/python3.14/site-packages/rclpy/node.py", line 2708, in destroy_node
+[estado-4]     self.destroy_service(self._services[0])
+[estado-4]     ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+[estado-4]   File "/opt/ros/lyrical/lib/python3.14/site-packages/rclpy/node.py", line 2642, in destroy_service
+[estado-4]     service.destroy()
+[estado-4]     ~~~~~~~~~~~~~~~^^
+[estado-4]   File "/opt/ros/lyrical/lib/python3.14/site-packages/rclpy/service.py", line 129, in destroy
+[estado-4]     self._destroy()
+[estado-4]     ~~~~~~~~~~~~~^^
+[estado-4]   File "/opt/ros/lyrical/lib/python3.14/site-packages/rclpy/service.py", line 132, in _destroy
+[estado-4]     self.handle.destroy_when_not_in_use()
+[estado-4]     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+[estado-4] KeyboardInterrupt
+[ERROR] [python3-6]: process has died [pid 492, exit code -2, cmd 'python3 -m kairo_control.agente_astar --ros-args -p use_sim_time:=true -p escenario:=/mnt/c/ProyectoKairo/resultados/astar/piloto_4070_20261108/perfecto/simulacion/escenario_actual.json -p intercambio:=/mnt/c/ProyectoKairo/resultados/astar/piloto_4070_20261108 -p modo:=perfecto'].
+[ERROR] [estado-4]: process has died [pid 490, exit code -2, cmd '/home/lyralin/kairo_ws/install/kairo_control/lib/kairo_control/estado --ros-args --params-file /tmp/launch_params_s4xpm9wi'].
+[ERROR] [emulador_sensores-3]: process has died [pid 489, exit code -2, cmd '/home/lyralin/kairo_ws/install/kairo_control/lib/kairo_control/emulador_sensores --ros-args --params-file /tmp/launch_params_gxf6xe2u'].
+[ERROR] [monitor_episodios-5]: process has died [pid 491, exit code -2, cmd '/home/lyralin/kairo_ws/install/kairo_control/lib/kairo_control/monitor_episodios --ros-args --params-file /tmp/launch_params_np73n3ws'].
+[INFO] [gz-1]: process has finished cleanly [pid 487]

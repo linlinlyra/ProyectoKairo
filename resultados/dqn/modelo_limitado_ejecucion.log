@@ -1,0 +1,52 @@
+Lote: /mnt/c/ProyectoKairo/resultados/dqn/modelo_limitado_20261108_095559_Im7LGS
+test_inversion_frena_antes_de_acelerar (test_modelo_limitado.TestModeloLimitado.test_inversion_frena_antes_de_acelerar) ... ok
+test_rampa_y_velocidad_constante (test_modelo_limitado.TestModeloLimitado.test_rampa_y_velocidad_constante) ... ok
+test_vectorizacion_equivale_a_predicciones_separadas (test_modelo_limitado.TestModeloLimitado.test_vectorizacion_equivale_a_predicciones_separadas) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.180s
+
+OK
+[INFO] [1794149766.110852770] [gestor_episodios]: Deteniendo Kairo y bloqueando el accionamiento
+[INFO] [1794149776.215075857] [gestor_episodios]: Episodio listo: /mnt/c/ProyectoKairo/resultados/dqn/modelo_limitado_20261108_095559_Im7LGS/nueva_izquierda/escenario_actual.json
+{"secuencia": 1, "nombre": "nueva_izquierda", "acciones": [0, 2, 4, 0, 1, 3], "muestras": 51, "ejecucion_id": "c1513ef585104af78ced26253b1cac08", "ultimo_tiempo_s": 3.9920000000000004}
+[INFO] [1794149790.177495865] [gestor_episodios]: Deteniendo Kairo y bloqueando el accionamiento
+[INFO] [1794149794.031947661] [gestor_episodios]: Episodio listo: /mnt/c/ProyectoKairo/resultados/dqn/modelo_limitado_20261108_095559_Im7LGS/nueva_derecha/escenario_actual.json
+{"secuencia": 2, "nombre": "nueva_derecha", "acciones": [0, 4, 2, 0, 3, 1], "muestras": 57, "ejecucion_id": "f9af39008ba9464f9158db4981be8ba8", "ultimo_tiempo_s": 3.967}
+{
+  "parametros_congelados": {
+    "acceleration": 1.1,
+    "braking": 1.4000000000000001,
+    "delay": 0.15000000000000002
+  },
+  "parametros_reajustados": false,
+  "criterio": {
+    "rmse_max_rad": 0.15,
+    "error_max_rad": 0.3,
+    "debe_mejorar_ideal": true
+  },
+  "validado_en_estas_secuencias": false,
+  "ensayos": [
+    {
+      "ensayo": "nueva_izquierda",
+      "uuid": "c1513ef585104af78ced26253b1cac08",
+      "muestras": 51,
+      "rmse_limitado_rad": 0.17594721207083885,
+      "rmse_anterior_rad": 0.6183510180604446,
+      "rmse_ideal_rad": 0.5524847760589648,
+      "max_error_limitado_rad": 0.3031653150441296,
+      "cumple": false
+    },
+    {
+      "ensayo": "nueva_derecha",
+      "uuid": "f9af39008ba9464f9158db4981be8ba8",
+      "muestras": 57,
+      "rmse_limitado_rad": 0.19045347401674173,
+      "rmse_anterior_rad": 0.08811667228988627,
+      "rmse_ideal_rad": 0.39572153285972766,
+      "max_error_limitado_rad": 0.32792116489804657,
+      "cumple": false
+    }
+  ],
+  "alcance": "Dos secuencias nuevas; no valida din\u00e1mica lineal, odometr\u00eda ni \u00e9xito del DQN."
+}

@@ -1,0 +1,56 @@
+[INFO] [launch]: All log files can be found below /home/lyralin/.ros/log/2026-11-09-15-53-00-959732-DESKTOP-7BR5VU3-1142
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [gz-1]: process started with pid [1166]
+[INFO] [parameter_bridge-2]: process started with pid [1167]
+[INFO] [emulador_sensores-3]: process started with pid [1168]
+[INFO] [estado-4]: process started with pid [1169]
+[INFO] [monitor_episodios-5]: process started with pid [1170]
+[INFO] [python-6]: process started with pid [1171]
+[parameter_bridge-2] [INFO] [1794257581.514092134] [kairo_bridge]: Creating ROS->GZ service bridge [/world/arena_2x2/control (ros_gz_interfaces/srv/ControlWorld -> /)]
+[parameter_bridge-2] [INFO] [1794257581.538152330] [kairo_bridge]: Creating ROS->GZ service bridge [/world/arena_2x2/set_pose/blocking (ros_gz_interfaces/srv/SetEntityPose -> /)]
+[parameter_bridge-2] [INFO] [1794257582.529548816] [kairo_bridge]: Creating GZ->ROS Bridge: [/scan (gz.msgs.LaserScan) -> /scan (sensor_msgs/msg/LaserScan)] (Lazy 0)
+[parameter_bridge-2] [INFO] [1794257582.541902359] [kairo_bridge]: Creating GZ->ROS Bridge: [/odom (gz.msgs.Odometry) -> /odom (nav_msgs/msg/Odometry)] (Lazy 0)
+[parameter_bridge-2] [INFO] [1794257582.554701851] [kairo_bridge]: Creating ROS->GZ Bridge: [/cmd_vel (geometry_msgs/msg/Twist) -> /cmd_vel (gz.msgs.Twist)] (Lazy 0)
+[parameter_bridge-2] [INFO] [1794257582.560676224] [kairo_bridge]: Creating GZ->ROS Bridge: [/world/arena_2x2/clock (gz.msgs.Clock) -> /clock (rosgraph_msgs/msg/Clock)] (Lazy 0)
+[parameter_bridge-2] [INFO] [1794257582.573312087] [kairo_bridge]: Creating GZ->ROS Bridge: [/kairo/poses_mundo (gz.msgs.Pose_V) -> /kairo/poses_mundo (tf2_msgs/msg/TFMessage)] (Lazy 0)
+[parameter_bridge-2] [INFO] [1794257582.585105940] [kairo_bridge]: Creating ROS->GZ Bridge: [/model/Kairo/enable (std_msgs/msg/Bool) -> /model/Kairo/enable (gz.msgs.Boolean)] (Lazy 0)
+[parameter_bridge-2] [INFO] [1794257583.151164468] [kairo_bridge]: Passing message from ROS geometry_msgs/msg/Twist to Gazebo gz.msgs.Twist (showing msg only once per type)
+[parameter_bridge-2] [INFO] [1794257583.154108916] [kairo_bridge]: Passing message from ROS std_msgs/msg/Bool to Gazebo gz.msgs.Boolean (showing msg only once per type)
+[gz-1] [1;33mWarning [Utils.cc:132][0m [/sdf/model[@name="turtlebot3_burger"]/link[@name="base_scan"]/sensor[@name="hls_lfcd_lds"]/gz_frame_id:/mnt/c/ProyectoKairo/modelos/kairo_burger_wsl/model.sdf:L133]: XML Element[gz_frame_id], child of element[sensor], not defined in SDF. Copying[gz_frame_id] as children of [sensor].
+[gz-1] [1;33mWarning [Utils.cc:132][0m [/sdf/model[@name="turtlebot3_burger"]/link[@name="base_scan"]/sensor[@name="hls_lfcd_lds"]/gz_frame_id:/mnt/c/ProyectoKairo/modelos/kairo_burger_wsl/model.sdf:L133]: XML Element[gz_frame_id], child of element[sensor], not defined in SDF. Copying[gz_frame_id] as children of [sensor].
+[emulador_sensores-3] [INFO] [1794257585.009826866] [emulador_sensores]: Cinco Range a 5 Hz; ángulos: +70, +35, 0, -35, -70 grados
+[estado-4] [INFO] [1794257585.110051483] [estado_kairo]: Esperando escenario válido: Episodio en transición o con error
+[estado-4] [INFO] [1794257585.155910991] [estado_kairo]: Estado a 5 Hz; escenario: /mnt/c/ProyectoKairo/avance2/demos/demo_NdbDU7/simulacion/escenario_actual.json
+[monitor_episodios-5] [INFO] [1794257585.459353940] [monitor_episodios]: Monitor listo; esperando episodios en /mnt/c/ProyectoKairo/avance2/demos/demo_NdbDU7/simulacion/escenario_actual.json
+[gz-1] [1;33mWarning [Utils.cc:132][0m [/sdf/model[@name="Kairo"]/link[@name="base_scan"]/sensor[@name="hls_lfcd_lds"]/gz_frame_id:<data-string>:L166]: XML Element[gz_frame_id], child of element[sensor], not defined in SDF. Copying[gz_frame_id] as children of [sensor].
+[gz-1] [1;33mWarning [Utils.cc:132][0m [/sdf/model[@name="Kairo"]/link[@name="base_scan"]/sensor[@name="hls_lfcd_lds"]/gz_frame_id:<data-string>:L166]: XML Element[gz_frame_id], child of element[sensor], not defined in SDF. Copying[gz_frame_id] as children of [sensor].
+[monitor_episodios-5] [INFO] [1794257592.674142055] [monitor_episodios]: Preparando evaluación: seed=4200, episodio=1001, método=difuso_demo
+[estado-4] [INFO] [1794257592.950746991] [estado_kairo]: Meta cargada: {'x': 0.7, 'y': 0.0}; origen odom: {'frame_id': 'odom', 'x': -0.7001785995947176, 'y': -1.5557920907530188e-11, 'yaw_rad': -4.1856043073444736e-10}
+[estado-4] [INFO] [1794257593.037583617] [estado_kairo]: Esperando cinco rangos y odometría
+[monitor_episodios-5] [INFO] [1794257593.108632428] [monitor_episodios]: Episodio activo: 300 pasos de 0,2 s desde sensores disponibles
+[estado-4] [INFO] [1794257593.129483351] [estado_kairo]: Publicando /estado_kairo: siete valores a 5 Hz
+[monitor_episodios-5] [INFO] [1794257651.783931702] [monitor_episodios]: FIN: meta; resultado: /mnt/c/ProyectoKairo/avance2/demos/demo_NdbDU7/simulacion/evaluaciones/difuso_demo/a3b480ff65f54157bc39238b1ee8476f/resultado.json
+[INFO] [gz-1]: process has finished cleanly [pid 1166]
+[estado-4] [INFO] [1794257693.290068624] [estado_kairo]: Reloj reiniciado; esperando entradas nuevas
+[estado-4] [INFO] [1794257693.357050353] [estado_kairo]: Esperando cinco rangos y odometría
+[estado-4] [INFO] [1794257702.010283825] [estado_kairo]: Publicando /estado_kairo: siete valores a 5 Hz
+[estado-4] [INFO] [1794258370.672389897] [estado_kairo]: Reloj reiniciado; esperando entradas nuevas
+[estado-4] [INFO] [1794258370.717363881] [estado_kairo]: Esperando cinco rangos y odometría
+[estado-4] [INFO] [1794258379.900716456] [estado_kairo]: Publicando /estado_kairo: siete valores a 5 Hz
+[estado-4] [INFO] [1794274112.479089149] [estado_kairo]: Reloj reiniciado; esperando entradas nuevas
+[estado-4] [INFO] [1794274112.616637385] [estado_kairo]: Esperando cinco rangos y odometría
+[estado-4] [INFO] [1794274121.041119595] [estado_kairo]: Publicando /estado_kairo: siete valores a 5 Hz
+[estado-4] [INFO] [1794274327.495652386] [estado_kairo]: Reloj reiniciado; esperando entradas nuevas
+[estado-4] [INFO] [1794274327.533997540] [estado_kairo]: Esperando cinco rangos y odometría
+[estado-4] [INFO] [1794274331.394309393] [estado_kairo]: Publicando /estado_kairo: siete valores a 5 Hz
+[estado-4] [INFO] [1794274387.299758097] [estado_kairo]: Reloj reiniciado; esperando entradas nuevas
+[estado-4] [INFO] [1794274387.346112272] [estado_kairo]: Esperando cinco rangos y odometría
+[estado-4] [INFO] [1794274395.139834502] [estado_kairo]: Publicando /estado_kairo: siete valores a 5 Hz
+[estado-4] [INFO] [1794274408.907900352] [estado_kairo]: Rangos y odometría demasiado separados en el tiempo
+[estado-4] [INFO] [1794274409.078182994] [estado_kairo]: Publicando /estado_kairo: siete valores a 5 Hz
+[estado-4] [INFO] [1794275465.193430849] [estado_kairo]: Reloj reiniciado; esperando entradas nuevas
+[estado-4] [INFO] [1794275465.276158642] [estado_kairo]: Esperando cinco rangos y odometría
+[estado-4] [INFO] [1794275473.688440151] [estado_kairo]: Publicando /estado_kairo: siete valores a 5 Hz
+[estado-4] [INFO] [1794276102.990188484] [estado_kairo]: Reloj reiniciado; esperando entradas nuevas
+[estado-4] [INFO] [1794276103.106141929] [estado_kairo]: Esperando cinco rangos y odometría
+[estado-4] [INFO] [1794276111.555211755] [estado_kairo]: Publicando /estado_kairo: siete valores a 5 Hz

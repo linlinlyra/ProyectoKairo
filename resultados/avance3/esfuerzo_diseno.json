@@ -1,0 +1,15 @@
+{
+  "astar": {
+    "dias_referidos": 1,
+    "detalle": "El integrante realizó A* en un día."
+  },
+  "difuso": {
+    "dias_referidos": 2,
+    "detalle": "Tiempo dedicado al difuso, incluida la implementación en Gazebo y la integración."
+  },
+  "dqn": {
+    "dias_referidos": 1,
+    "detalle": "El integrante entregó DQN en un día."
+  },
+  "fuente": "Estimación del equipo. Horas efectivas de diseño desconocidas."
+}

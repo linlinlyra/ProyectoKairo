@@ -1,0 +1,176 @@
+[INFO] [launch]: All log files can be found below /home/lyralin/.ros/log/2026-12-05-08-50-01-439874-DESKTOP-7BR5VU3-816
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [gz-1]: process started with pid [837]
+[INFO] [parameter_bridge-2]: process started with pid [838]
+[INFO] [emulador_sensores-3]: process started with pid [839]
+[INFO] [estado-4]: process started with pid [840]
+[INFO] [monitor_episodios-5]: process started with pid [841]
+[INFO] [python3-6]: process started with pid [842]
+[parameter_bridge-2] [INFO] [1796478602.655509537] [kairo_bridge]: Creating ROS->GZ service bridge [/world/arena_2x2/control (ros_gz_interfaces/srv/ControlWorld -> /)]
+[parameter_bridge-2] [INFO] [1796478602.686798132] [kairo_bridge]: Creating ROS->GZ service bridge [/world/arena_2x2/set_pose/blocking (ros_gz_interfaces/srv/SetEntityPose -> /)]
+[parameter_bridge-2] [INFO] [1796478603.746273797] [kairo_bridge]: Creating GZ->ROS Bridge: [/scan (gz.msgs.LaserScan) -> /scan (sensor_msgs/msg/LaserScan)] (Lazy 0)
+[parameter_bridge-2] [INFO] [1796478603.757450455] [kairo_bridge]: Creating GZ->ROS Bridge: [/odom (gz.msgs.Odometry) -> /odom (nav_msgs/msg/Odometry)] (Lazy 0)
+[parameter_bridge-2] [INFO] [1796478603.763904736] [kairo_bridge]: Creating ROS->GZ Bridge: [/cmd_vel (geometry_msgs/msg/Twist) -> /cmd_vel (gz.msgs.Twist)] (Lazy 0)
+[parameter_bridge-2] [INFO] [1796478603.779993537] [kairo_bridge]: Creating GZ->ROS Bridge: [/world/arena_2x2/clock (gz.msgs.Clock) -> /clock (rosgraph_msgs/msg/Clock)] (Lazy 0)
+[parameter_bridge-2] [INFO] [1796478603.793241863] [kairo_bridge]: Creating GZ->ROS Bridge: [/kairo/poses_mundo (gz.msgs.Pose_V) -> /kairo/poses_mundo (tf2_msgs/msg/TFMessage)] (Lazy 0)
+[parameter_bridge-2] [INFO] [1796478603.823804409] [kairo_bridge]: Creating ROS->GZ Bridge: [/model/Kairo/enable (std_msgs/msg/Bool) -> /model/Kairo/enable (gz.msgs.Boolean)] (Lazy 0)
+[gz-1] [1;33mWarning [Utils.cc:132][0m [/sdf/model[@name="turtlebot3_burger"]/link[@name="base_scan"]/sensor[@name="hls_lfcd_lds"]/gz_frame_id:/mnt/c/ProyectoKairo/modelos/kairo_burger_wsl/model.sdf:L133]: XML Element[gz_frame_id], child of element[sensor], not defined in SDF. Copying[gz_frame_id] as children of [sensor].
+[gz-1] [1;33mWarning [Utils.cc:132][0m [/sdf/model[@name="turtlebot3_burger"]/link[@name="base_scan"]/sensor[@name="hls_lfcd_lds"]/gz_frame_id:/mnt/c/ProyectoKairo/modelos/kairo_burger_wsl/model.sdf:L133]: XML Element[gz_frame_id], child of element[sensor], not defined in SDF. Copying[gz_frame_id] as children of [sensor].
+[emulador_sensores-3] [INFO] [1796478619.112686336] [emulador_sensores]: Cinco Range a 5 Hz; ángulos: +70, +35, 0, -35, -70 grados
+[estado-4] [INFO] [1796478619.891483271] [estado_kairo]: Esperando escenario válido: Episodio en transición o con error
+[parameter_bridge-2] [INFO] [1796478619.937620518] [kairo_bridge]: Passing message from ROS std_msgs/msg/Bool to Gazebo gz.msgs.Boolean (showing msg only once per type)
+[parameter_bridge-2] [INFO] [1796478619.938010799] [kairo_bridge]: Passing message from ROS geometry_msgs/msg/Twist to Gazebo gz.msgs.Twist (showing msg only once per type)
+[estado-4] [INFO] [1796478620.221364232] [estado_kairo]: Estado a 5 Hz; escenario: /mnt/c/ProyectoKairo/resultados/avance3/astar_perfecto/simulacion/escenario_actual.json
+[monitor_episodios-5] [INFO] [1796478622.599211497] [monitor_episodios]: Monitor listo; esperando episodios en /mnt/c/ProyectoKairo/resultados/avance3/astar_perfecto/simulacion/escenario_actual.json
+[monitor_episodios-5] [INFO] [1796478640.532738858] [monitor_episodios]: Preparando evaluación: seed=4090, episodio=1, método=astar_perfecto
+[estado-4] [INFO] [1796478640.913365454] [estado_kairo]: Meta cargada: {'x': -0.201, 'y': -0.551}; origen odom: {'frame_id': 'odom', 'x': 0.5009076631971334, 'y': 0.25269236635863296, 'yaw_rad': 1.2791999993619998}
+[estado-4] [INFO] [1796478641.064792639] [estado_kairo]: Esperando cinco rangos y odometría
+[estado-4] [INFO] [1796478641.762268349] [estado_kairo]: Publicando /estado_kairo: siete valores a 5 Hz
+[monitor_episodios-5] [INFO] [1796478641.776935009] [monitor_episodios]: Episodio activo: 300 pasos de 0,2 s desde sensores disponibles
+[monitor_episodios-5] [INFO] [1796478712.206905916] [monitor_episodios]: FIN: colision; resultado: /mnt/c/ProyectoKairo/resultados/avance3/astar_perfecto/simulacion/evaluaciones/astar_perfecto/1f5498ddeed44a59a1f7af2a50358368/resultado.json
+[estado-4] [INFO] [1796478717.171713202] [estado_kairo]: Esperando escenario válido: Episodio en transición o con error
+[monitor_episodios-5] [INFO] [1796478721.951894806] [monitor_episodios]: Preparando evaluación: seed=4090, episodio=2, método=astar_perfecto
+[estado-4] [INFO] [1796478722.009364543] [estado_kairo]: Meta cargada: {'x': 0.762, 'y': -0.678}; origen odom: {'frame_id': 'odom', 'x': -0.025485353112610576, 'y': -0.06281722107350467, 'yaw_rad': -1.6005289290898947}
+[estado-4] [INFO] [1796478722.175101262] [estado_kairo]: Esperando cinco rangos y odometría
+[estado-4] [INFO] [1796478722.900962413] [estado_kairo]: Publicando /estado_kairo: siete valores a 5 Hz
+[monitor_episodios-5] [INFO] [1796478722.937302529] [monitor_episodios]: Episodio activo: 300 pasos de 0,2 s desde sensores disponibles
+[monitor_episodios-5] [INFO] [1796478779.221462482] [monitor_episodios]: FIN: colision; resultado: /mnt/c/ProyectoKairo/resultados/avance3/astar_perfecto/simulacion/evaluaciones/astar_perfecto/56dc818c3db64880a6f92ef47902d9f5/resultado.json
+[estado-4] [INFO] [1796478786.781322607] [estado_kairo]: Esperando escenario válido: Episodio en transición o con error
+[monitor_episodios-5] [INFO] [1796478791.195268612] [monitor_episodios]: Preparando evaluación: seed=4090, episodio=3, método=astar_perfecto
+[estado-4] [INFO] [1796478791.441191800] [estado_kairo]: Meta cargada: {'x': 0.844, 'y': 0.371}; origen odom: {'frame_id': 'odom', 'x': -0.05761638020685099, 'y': -0.024766301150959208, 'yaw_rad': -0.2649086038482924}
+[estado-4] [INFO] [1796478791.581254701] [estado_kairo]: Esperando cinco rangos y odometría
+[estado-4] [INFO] [1796478792.492262216] [estado_kairo]: Publicando /estado_kairo: siete valores a 5 Hz
+[monitor_episodios-5] [INFO] [1796478792.496941833] [monitor_episodios]: Episodio activo: 300 pasos de 0,2 s desde sensores disponibles
+[monitor_episodios-5] [INFO] [1796478893.084023476] [monitor_episodios]: FIN: meta; resultado: /mnt/c/ProyectoKairo/resultados/avance3/astar_perfecto/simulacion/evaluaciones/astar_perfecto/e4033773b3e44b028bd8352d74bdf442/resultado.json
+[estado-4] [INFO] [1796478898.061563786] [estado_kairo]: Esperando escenario válido: Episodio en transición o con error
+[monitor_episodios-5] [INFO] [1796478903.352170604] [monitor_episodios]: Preparando evaluación: seed=4090, episodio=4, método=astar_perfecto
+[estado-4] [INFO] [1796478903.693480409] [estado_kairo]: Meta cargada: {'x': -0.593, 'y': 0.722}; origen odom: {'frame_id': 'odom', 'x': -1.3302911964656832, 'y': -0.024179991005257938, 'yaw_rad': -1.641283312800913}
+[estado-4] [INFO] [1796478903.786297773] [estado_kairo]: Esperando cinco rangos y odometría
+[estado-4] [INFO] [1796478904.163704653] [estado_kairo]: Publicando /estado_kairo: siete valores a 5 Hz
+[monitor_episodios-5] [INFO] [1796478904.166690569] [monitor_episodios]: Episodio activo: 300 pasos de 0,2 s desde sensores disponibles
+[monitor_episodios-5] [INFO] [1796478938.594714805] [monitor_episodios]: FIN: colision; resultado: /mnt/c/ProyectoKairo/resultados/avance3/astar_perfecto/simulacion/evaluaciones/astar_perfecto/e5d97b73301848dbbe889b9fe029edfb/resultado.json
+[estado-4] [INFO] [1796478948.539058334] [estado_kairo]: Esperando escenario válido: Episodio en transición o con error
+[monitor_episodios-5] [INFO] [1796478953.849046432] [monitor_episodios]: Preparando evaluación: seed=4090, episodio=5, método=astar_perfecto
+[estado-4] [INFO] [1796478954.173564331] [estado_kairo]: Meta cargada: {'x': 0.233, 'y': -0.463}; origen odom: {'frame_id': 'odom', 'x': -0.5359712623668875, 'y': -0.6904979912121435, 'yaw_rad': 0.04148443232270393}
+[estado-4] [INFO] [1796478954.240602101] [estado_kairo]: Esperando cinco rangos y odometría
+[monitor_episodios-5] [INFO] [1796478954.248666029] [monitor_episodios]: Episodio activo: 300 pasos de 0,2 s desde sensores disponibles
+[estado-4] [INFO] [1796478954.386660334] [estado_kairo]: Publicando /estado_kairo: siete valores a 5 Hz
+[monitor_episodios-5] [INFO] [1796478959.520412879] [monitor_episodios]: FIN: colision; resultado: /mnt/c/ProyectoKairo/resultados/avance3/astar_perfecto/simulacion/evaluaciones/astar_perfecto/4ec373d0fce84f678a4b9b983bfdca33/resultado.json
+[monitor_episodios-5] [INFO] [1796478967.706092370] [monitor_episodios]: Esperando escenario válido: [Errno 2] No such file or directory: '/mnt/c/ProyectoKairo/resultados/avance3/astar_perfecto/simulacion/escenario_actual.json'
+[estado-4] [INFO] [1796478967.715008079] [estado_kairo]: Esperando escenario válido: Episodio en transición o con error
+[monitor_episodios-5] [INFO] [1796478972.297083550] [monitor_episodios]: Preparando evaluación: seed=4090, episodio=6, método=astar_perfecto
+[estado-4] [INFO] [1796478972.643318272] [estado_kairo]: Meta cargada: {'x': -0.258, 'y': -0.614}; origen odom: {'frame_id': 'odom', 'x': -1.5140715478393538, 'y': 0.7518272961100299, 'yaw_rad': -2.093406496981311}
+[estado-4] [INFO] [1796478972.744270241] [estado_kairo]: Esperando cinco rangos y odometría
+[monitor_episodios-5] [INFO] [1796478973.088325015] [monitor_episodios]: Episodio activo: 300 pasos de 0,2 s desde sensores disponibles
+[estado-4] [INFO] [1796478973.798993375] [estado_kairo]: Publicando /estado_kairo: siete valores a 5 Hz
+[monitor_episodios-5] [INFO] [1796478999.688162761] [monitor_episodios]: FIN: colision; resultado: /mnt/c/ProyectoKairo/resultados/avance3/astar_perfecto/simulacion/evaluaciones/astar_perfecto/fcc2ac70c4d14694a8063c9fba7ca7e3/resultado.json
+[monitor_episodios-5] [INFO] [1796479002.150989852] [monitor_episodios]: Esperando escenario válido: [Errno 2] No such file or directory: '/mnt/c/ProyectoKairo/resultados/avance3/astar_perfecto/simulacion/escenario_actual.json'
+[estado-4] [INFO] [1796479002.153674836] [estado_kairo]: Esperando escenario válido: [Errno 2] No such file or directory: '/mnt/c/ProyectoKairo/resultados/avance3/astar_perfecto/simulacion/escenario_actual.json'
+[estado-4] [INFO] [1796479002.418895217] [estado_kairo]: Esperando escenario válido: Episodio en transición o con error
+[monitor_episodios-5] [INFO] [1796479007.265286282] [monitor_episodios]: Preparando evaluación: seed=4090, episodio=7, método=astar_perfecto
+[estado-4] [INFO] [1796479007.554999165] [estado_kairo]: Meta cargada: {'x': -0.212, 'y': 0.601}; origen odom: {'frame_id': 'odom', 'x': 0.25977739504777586, 'y': 0.3402447112998499, 'yaw_rad': 1.3605329948462928}
+[estado-4] [INFO] [1796479007.687083079] [estado_kairo]: Esperando cinco rangos y odometría
+[monitor_episodios-5] [INFO] [1796479008.469980411] [monitor_episodios]: Episodio activo: 300 pasos de 0,2 s desde sensores disponibles
+[estado-4] [INFO] [1796479008.609117509] [estado_kairo]: Publicando /estado_kairo: siete valores a 5 Hz
+[estado-4] [INFO] [1796479053.487500952] [estado_kairo]: Rangos y odometría demasiado separados en el tiempo
+[estado-4] [INFO] [1796479053.672286593] [estado_kairo]: Publicando /estado_kairo: siete valores a 5 Hz
+[monitor_episodios-5] [INFO] [1796479067.362188009] [monitor_episodios]: FIN: colision; resultado: /mnt/c/ProyectoKairo/resultados/avance3/astar_perfecto/simulacion/evaluaciones/astar_perfecto/eceb4e163bc74a8bb3c7625222f3ffec/resultado.json
+[monitor_episodios-5] [INFO] [1796479075.356856352] [monitor_episodios]: Esperando escenario válido: [Errno 2] No such file or directory: '/mnt/c/ProyectoKairo/resultados/avance3/astar_perfecto/simulacion/escenario_actual.json'
+[estado-4] [INFO] [1796479075.377433794] [estado_kairo]: Esperando escenario válido: Episodio en transición o con error
+[monitor_episodios-5] [INFO] [1796479079.676240070] [monitor_episodios]: Preparando evaluación: seed=4090, episodio=8, método=astar_perfecto
+[estado-4] [INFO] [1796479079.944957968] [estado_kairo]: Meta cargada: {'x': 0.115, 'y': 0.047}; origen odom: {'frame_id': 'odom', 'x': -0.7822849197483823, 'y': 0.20667582307299814, 'yaw_rad': -0.018421557391931742}
+[estado-4] [INFO] [1796479080.070218110] [estado_kairo]: Esperando cinco rangos y odometría
+[monitor_episodios-5] [INFO] [1796479080.292136912] [monitor_episodios]: Episodio activo: 300 pasos de 0,2 s desde sensores disponibles
+[estado-4] [INFO] [1796479080.353213502] [estado_kairo]: Publicando /estado_kairo: siete valores a 5 Hz
+[monitor_episodios-5] [INFO] [1796479106.654576926] [monitor_episodios]: FIN: colision; resultado: /mnt/c/ProyectoKairo/resultados/avance3/astar_perfecto/simulacion/evaluaciones/astar_perfecto/4be3e67acf5c47d992af6ced05bf23af/resultado.json
+[estado-4] [INFO] [1796479117.941829028] [estado_kairo]: Esperando escenario válido: [Errno 2] No such file or directory: '/mnt/c/ProyectoKairo/resultados/avance3/astar_perfecto/simulacion/escenario_actual.json'
+[estado-4] [INFO] [1796479118.171987308] [estado_kairo]: Esperando escenario válido: Episodio en transición o con error
+[monitor_episodios-5] [INFO] [1796479122.846568860] [monitor_episodios]: Preparando evaluación: seed=4090, episodio=9, método=astar_perfecto
+[estado-4] [INFO] [1796479123.145919568] [estado_kairo]: Meta cargada: {'x': -0.596, 'y': 0.738}; origen odom: {'frame_id': 'odom', 'x': 1.0142564455333423, 'y': 0.9116317792524637, 'yaw_rad': -3.080066864366646}
+[estado-4] [INFO] [1796479123.233679790] [estado_kairo]: Esperando cinco rangos y odometría
+[estado-4] [INFO] [1796479123.959012076] [estado_kairo]: Publicando /estado_kairo: siete valores a 5 Hz
+[monitor_episodios-5] [INFO] [1796479124.025340088] [monitor_episodios]: Episodio activo: 300 pasos de 0,2 s desde sensores disponibles
+[monitor_episodios-5] [INFO] [1796479149.150891457] [monitor_episodios]: FIN: colision; resultado: /mnt/c/ProyectoKairo/resultados/avance3/astar_perfecto/simulacion/evaluaciones/astar_perfecto/ae0558d2f0574cf79c118de200580991/resultado.json
+[estado-4] [INFO] [1796479154.093520549] [estado_kairo]: Esperando escenario válido: Episodio en transición o con error
+[monitor_episodios-5] [INFO] [1796479158.625561072] [monitor_episodios]: Preparando evaluación: seed=4090, episodio=10, método=astar_perfecto
+[estado-4] [INFO] [1796479158.947809110] [estado_kairo]: Meta cargada: {'x': 0.706, 'y': -0.567}; origen odom: {'frame_id': 'odom', 'x': 1.1861862343751568, 'y': 0.04185472297976511, 'yaw_rad': 1.5096577420848436}
+[estado-4] [INFO] [1796479159.101459278] [estado_kairo]: Esperando cinco rangos y odometría
+[estado-4] [INFO] [1796479159.724357813] [estado_kairo]: Publicando /estado_kairo: siete valores a 5 Hz
+[monitor_episodios-5] [INFO] [1796479159.731478762] [monitor_episodios]: Episodio activo: 300 pasos de 0,2 s desde sensores disponibles
+[monitor_episodios-5] [INFO] [1796479252.112538367] [monitor_episodios]: FIN: colision; resultado: /mnt/c/ProyectoKairo/resultados/avance3/astar_perfecto/simulacion/evaluaciones/astar_perfecto/8351cdf970724331a755d9ddf6d1b469/resultado.json
+[estado-4] [INFO] [1796479256.696912654] [estado_kairo]: Esperando escenario válido: Episodio en transición o con error
+[monitor_episodios-5] [INFO] [1796479262.502193783] [monitor_episodios]: Preparando evaluación: seed=4090, episodio=11, método=astar_perfecto
+[estado-4] [INFO] [1796479262.667290272] [estado_kairo]: Meta cargada: {'x': -0.185, 'y': 0.83}; origen odom: {'frame_id': 'odom', 'x': 1.2095620032702707, 'y': -0.8230120775204464, 'yaw_rad': 1.5302242563448671}
+[estado-4] [INFO] [1796479262.814519452] [estado_kairo]: Esperando cinco rangos y odometría
+[estado-4] [INFO] [1796479263.836124591] [estado_kairo]: Publicando /estado_kairo: siete valores a 5 Hz
+[monitor_episodios-5] [INFO] [1796479264.470243748] [monitor_episodios]: Episodio activo: 300 pasos de 0,2 s desde sensores disponibles
+[monitor_episodios-5] [INFO] [1796479306.333072724] [monitor_episodios]: FIN: colision; resultado: /mnt/c/ProyectoKairo/resultados/avance3/astar_perfecto/simulacion/evaluaciones/astar_perfecto/847477f627604c7ca4f7af3d83d144d4/resultado.json
+[estado-4] [INFO] [1796479317.931635914] [estado_kairo]: Esperando escenario válido: Episodio en transición o con error
+[monitor_episodios-5] [INFO] [1796479324.505451211] [monitor_episodios]: Preparando evaluación: seed=4090, episodio=12, método=astar_perfecto
+[estado-4] [INFO] [1796479324.738703501] [estado_kairo]: Meta cargada: {'x': -0.537, 'y': 0.321}; origen odom: {'frame_id': 'odom', 'x': 0.45137205076539155, 'y': 0.0042262459320618895, 'yaw_rad': 0.5292842553107664}
+[estado-4] [INFO] [1796479324.942711836] [estado_kairo]: Esperando cinco rangos y odometría
+[monitor_episodios-5] [INFO] [1796479326.214299024] [monitor_episodios]: Episodio activo: 300 pasos de 0,2 s desde sensores disponibles
+[estado-4] [INFO] [1796479326.336865121] [estado_kairo]: Publicando /estado_kairo: siete valores a 5 Hz
+[monitor_episodios-5] [INFO] [1796479365.826366908] [monitor_episodios]: FIN: colision; resultado: /mnt/c/ProyectoKairo/resultados/avance3/astar_perfecto/simulacion/evaluaciones/astar_perfecto/62c3004a982c4e5d9c10da1b4d0ac9a1/resultado.json
+[estado-4] [INFO] [1796479376.628336850] [estado_kairo]: Esperando escenario válido: Episodio en transición o con error
+[monitor_episodios-5] [INFO] [1796479386.270664549] [monitor_episodios]: Preparando evaluación: seed=4090, episodio=13, método=astar_perfecto
+[estado-4] [INFO] [1796479386.371652104] [estado_kairo]: Meta cargada: {'x': -0.391, 'y': 0.815}; origen odom: {'frame_id': 'odom', 'x': 0.029315121724302007, 'y': -0.6729931450197444, 'yaw_rad': 0.6382055803062561}
+[estado-4] [INFO] [1796479386.971868625] [estado_kairo]: Esperando cinco rangos y odometría
+[monitor_episodios-5] [INFO] [1796479387.383175327] [monitor_episodios]: Episodio activo: 300 pasos de 0,2 s desde sensores disponibles
+[estado-4] [INFO] [1796479387.417275184] [estado_kairo]: Publicando /estado_kairo: siete valores a 5 Hz
+[monitor_episodios-5] [INFO] [1796479443.489126907] [monitor_episodios]: FIN: colision; resultado: /mnt/c/ProyectoKairo/resultados/avance3/astar_perfecto/simulacion/evaluaciones/astar_perfecto/c2380824db3d4c57943821223c8195e7/resultado.json
+[estado-4] [INFO] [1796479446.626978656] [estado_kairo]: Esperando escenario válido: Episodio en transición o con error
+[monitor_episodios-5] [INFO] [1796479452.152350912] [monitor_episodios]: Preparando evaluación: seed=4090, episodio=14, método=astar_perfecto
+[estado-4] [INFO] [1796479452.284169031] [estado_kairo]: Meta cargada: {'x': -0.47, 'y': 0.294}; origen odom: {'frame_id': 'odom', 'x': 1.6578033215991326, 'y': -0.04742594627169994, 'yaw_rad': 2.4685152007802036}
+[estado-4] [INFO] [1796479452.470897532] [estado_kairo]: Esperando cinco rangos y odometría
+[estado-4] [INFO] [1796479453.244796125] [estado_kairo]: Publicando /estado_kairo: siete valores a 5 Hz
+[monitor_episodios-5] [INFO] [1796479453.253964978] [monitor_episodios]: Episodio activo: 300 pasos de 0,2 s desde sensores disponibles
+[monitor_episodios-5] [INFO] [1796479462.503554628] [monitor_episodios]: FIN: colision; resultado: /mnt/c/ProyectoKairo/resultados/avance3/astar_perfecto/simulacion/evaluaciones/astar_perfecto/48b15d3eccb34156b635eb4b681b1754/resultado.json
+[estado-4] [INFO] [1796479473.977242378] [estado_kairo]: Esperando escenario válido: Episodio en transición o con error
+[monitor_episodios-5] [INFO] [1796479479.344975478] [monitor_episodios]: Preparando evaluación: seed=4090, episodio=15, método=astar_perfecto
+[estado-4] [INFO] [1796479479.599801244] [estado_kairo]: Meta cargada: {'x': 0.694, 'y': 0.365}; origen odom: {'frame_id': 'odom', 'x': 0.3671914857331855, 'y': -1.6199178219497483, 'yaw_rad': 0.32077998478023684}
+[estado-4] [INFO] [1796479479.914871432] [estado_kairo]: Esperando cinco rangos y odometría
+[monitor_episodios-5] [INFO] [1796479480.374510963] [monitor_episodios]: Episodio activo: 300 pasos de 0,2 s desde sensores disponibles
+[estado-4] [INFO] [1796479480.398180625] [estado_kairo]: Publicando /estado_kairo: siete valores a 5 Hz
+[monitor_episodios-5] [INFO] [1796479511.578386937] [monitor_episodios]: FIN: colision; resultado: /mnt/c/ProyectoKairo/resultados/avance3/astar_perfecto/simulacion/evaluaciones/astar_perfecto/d40d562c91944b059a2d0c3510563ca7/resultado.json
+[estado-4] [INFO] [1796479514.632164421] [estado_kairo]: Esperando escenario válido: Episodio en transición o con error
+[monitor_episodios-5] [INFO] [1796479519.125972907] [monitor_episodios]: Preparando evaluación: seed=4090, episodio=16, método=astar_perfecto
+[estado-4] [INFO] [1796479519.380445030] [estado_kairo]: Meta cargada: {'x': -0.567, 'y': 0.808}; origen odom: {'frame_id': 'odom', 'x': -1.345565414318659, 'y': 0.7452572257372803, 'yaw_rad': -1.3236848274151194}
+[estado-4] [INFO] [1796479519.505466068] [estado_kairo]: Esperando cinco rangos y odometría
+[estado-4] [INFO] [1796479520.039619391] [estado_kairo]: Publicando /estado_kairo: siete valores a 5 Hz
+[monitor_episodios-5] [INFO] [1796479520.073078594] [monitor_episodios]: Episodio activo: 300 pasos de 0,2 s desde sensores disponibles
+[monitor_episodios-5] [INFO] [1796479537.613371710] [monitor_episodios]: FIN: colision; resultado: /mnt/c/ProyectoKairo/resultados/avance3/astar_perfecto/simulacion/evaluaciones/astar_perfecto/abbe93d264b64ad88aaf860666e446b2/resultado.json
+[estado-4] [INFO] [1796479548.078165581] [estado_kairo]: Esperando escenario válido: Episodio en transición o con error
+[monitor_episodios-5] [INFO] [1796479553.424353796] [monitor_episodios]: Preparando evaluación: seed=4090, episodio=17, método=astar_perfecto
+[estado-4] [INFO] [1796479553.636089407] [estado_kairo]: Meta cargada: {'x': -0.316, 'y': 0.192}; origen odom: {'frame_id': 'odom', 'x': -0.31466673125130895, 'y': -0.7319773534380649, 'yaw_rad': -0.798899563782858}
+[estado-4] [INFO] [1796479553.792954360] [estado_kairo]: Esperando cinco rangos y odometría
+[monitor_episodios-5] [INFO] [1796479554.281814903] [monitor_episodios]: Episodio activo: 300 pasos de 0,2 s desde sensores disponibles
+[estado-4] [INFO] [1796479554.301075792] [estado_kairo]: Publicando /estado_kairo: siete valores a 5 Hz
+[monitor_episodios-5] [INFO] [1796479572.243792984] [monitor_episodios]: FIN: colision; resultado: /mnt/c/ProyectoKairo/resultados/avance3/astar_perfecto/simulacion/evaluaciones/astar_perfecto/909aa67e263846e6bc48e8ca4b4f7d57/resultado.json
+[estado-4] [INFO] [1796479580.634164950] [estado_kairo]: Esperando escenario válido: Episodio en transición o con error
+[monitor_episodios-5] [INFO] [1796479586.319324580] [monitor_episodios]: Esperando escenario válido: [Errno 2] No such file or directory: '/mnt/c/ProyectoKairo/resultados/avance3/astar_perfecto/simulacion/escenario_actual.json'
+[monitor_episodios-5] [INFO] [1796479586.494363960] [monitor_episodios]: Preparando evaluación: seed=4090, episodio=18, método=astar_perfecto
+[estado-4] [INFO] [1796479586.942824155] [estado_kairo]: Meta cargada: {'x': -0.809, 'y': 0.258}; origen odom: {'frame_id': 'odom', 'x': 0.4748015678490935, 'y': -0.5370407500512406, 'yaw_rad': 2.0071362783832747}
+[estado-4] [INFO] [1796479587.021906339] [estado_kairo]: Esperando cinco rangos y odometría
+[estado-4] [INFO] [1796479587.294991646] [estado_kairo]: Publicando /estado_kairo: siete valores a 5 Hz
+[monitor_episodios-5] [INFO] [1796479587.311321927] [monitor_episodios]: Episodio activo: 300 pasos de 0,2 s desde sensores disponibles
+[monitor_episodios-5] [INFO] [1796479647.456971147] [monitor_episodios]: FIN: colision; resultado: /mnt/c/ProyectoKairo/resultados/avance3/astar_perfecto/simulacion/evaluaciones/astar_perfecto/0d55634df99c4362b0366b8a4f410712/resultado.json
+[estado-4] [INFO] [1796479660.643838926] [estado_kairo]: Esperando escenario válido: Episodio en transición o con error
+[monitor_episodios-5] [INFO] [1796479668.089891349] [monitor_episodios]: Preparando evaluación: seed=4090, episodio=19, método=astar_perfecto
+[estado-4] [INFO] [1796479668.277927942] [estado_kairo]: Meta cargada: {'x': -0.484, 'y': -0.204}; origen odom: {'frame_id': 'odom', 'x': -0.10796476550811795, 'y': 0.7935150765806817, 'yaw_rad': -1.0425424693896097}
+[estado-4] [INFO] [1796479668.631212541] [estado_kairo]: Esperando cinco rangos y odometría
+[estado-4] [INFO] [1796479670.633719983] [estado_kairo]: Publicando /estado_kairo: siete valores a 5 Hz
+[monitor_episodios-5] [INFO] [1796479670.835650870] [monitor_episodios]: Episodio activo: 300 pasos de 0,2 s desde sensores disponibles
+[monitor_episodios-5] [INFO] [1796479702.009878616] [monitor_episodios]: FIN: colision; resultado: /mnt/c/ProyectoKairo/resultados/avance3/astar_perfecto/simulacion/evaluaciones/astar_perfecto/d4add82c9f86434a9d0d676ce574c19e/resultado.json
+[estado-4] [INFO] [1796479707.767451338] [estado_kairo]: Esperando escenario válido: Episodio en transición o con error
+[monitor_episodios-5] [INFO] [1796479717.324468216] [monitor_episodios]: Preparando evaluación: seed=4090, episodio=20, método=astar_perfecto
+[estado-4] [INFO] [1796479717.670287288] [estado_kairo]: Meta cargada: {'x': -0.74, 'y': 0.232}; origen odom: {'frame_id': 'odom', 'x': 0.521152275149435, 'y': -0.18529071106886708, 'yaw_rad': 2.3586821136199605}
+[estado-4] [INFO] [1796479718.030976378] [estado_kairo]: Esperando cinco rangos y odometría
+[estado-4] [INFO] [1796479718.852728297] [estado_kairo]: Publicando /estado_kairo: siete valores a 5 Hz
+[monitor_episodios-5] [INFO] [1796479718.855618710] [monitor_episodios]: Episodio activo: 300 pasos de 0,2 s desde sensores disponibles
+[monitor_episodios-5] [INFO] [1796479739.309682866] [monitor_episodios]: FIN: colision; resultado: /mnt/c/ProyectoKairo/resultados/avance3/astar_perfecto/simulacion/evaluaciones/astar_perfecto/87d45afc0f19474e93479de71487aa62/resultado.json
+[parameter_bridge-2] [INFO] [1796479775.967329529] [rclcpp]: signal_handler(signum=2)
+[ERROR] [parameter_bridge-2]: process has died [pid 838, exit code -11, cmd '/opt/ros/lyrical/lib/ros_gz_bridge/parameter_bridge /world/arena_2x2/control@ros_gz_interfaces/srv/ControlWorld /world/arena_2x2/set_pose/blocking@ros_gz_interfaces/srv/SetEntityPose --ros-args -r __node:=kairo_bridge --params-file /tmp/launch_params_k0h48p03'].
+[INFO] [gz-1]: process has finished cleanly [pid 837]
+[INFO] [emulador_sensores-3]: process has finished cleanly [pid 839]
+[INFO] [estado-4]: process has finished cleanly [pid 840]

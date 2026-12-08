@@ -1,0 +1,104 @@
+test_empty_and_failure_metrics (test_evaluacion_lotes.TestLotes.test_empty_and_failure_metrics) ... ok
+test_invalid_and_duplicate_not_silently_counted (test_evaluacion_lotes.TestLotes.test_invalid_and_duplicate_not_silently_counted) ... ok
+test_pairing_by_episode_not_order (test_evaluacion_lotes.TestLotes.test_pairing_by_episode_not_order) ... ok
+test_threshold_requires_complete_sample (test_evaluacion_lotes.TestLotes.test_threshold_requires_complete_sample) ... ok
+test_weighted_latency (test_evaluacion_lotes.TestLotes.test_weighted_latency) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.008s
+
+OK
+[INFO] [1794113487.109956817] [gestor_episodios]: Deteniendo Kairo y bloqueando el accionamiento
+[INFO] [1794113495.940889024] [gestor_episodios]: Episodio listo: /mnt/c/ProyectoKairo/resultados/dqn/evaluacion_gazebo_2027_001/simulacion/escenario_actual.json
+{"episodio": 1, "resultado": "meta", "pasos": 37, "tiempo_s": 7.4030000000000005, "completados": 1, "exitos": 1}
+[INFO] [1794113520.765383767] [gestor_episodios]: Deteniendo Kairo y bloqueando el accionamiento
+[INFO] [1794113524.234511286] [gestor_episodios]: Episodio listo: /mnt/c/ProyectoKairo/resultados/dqn/evaluacion_gazebo_2027_001/simulacion/escenario_actual.json
+{"episodio": 2, "resultado": "meta", "pasos": 45, "tiempo_s": 9.004000000000001, "completados": 2, "exitos": 2}
+[INFO] [1794113558.427748031] [gestor_episodios]: Deteniendo Kairo y bloqueando el accionamiento
+[INFO] [1794113562.112098445] [gestor_episodios]: Episodio listo: /mnt/c/ProyectoKairo/resultados/dqn/evaluacion_gazebo_2027_001/simulacion/escenario_actual.json
+{"episodio": 3, "resultado": "meta", "pasos": 31, "tiempo_s": 6.203, "completados": 3, "exitos": 3}
+[INFO] [1794113583.792908837] [gestor_episodios]: Deteniendo Kairo y bloqueando el accionamiento
+[INFO] [1794113587.143277587] [gestor_episodios]: Episodio listo: /mnt/c/ProyectoKairo/resultados/dqn/evaluacion_gazebo_2027_001/simulacion/escenario_actual.json
+{"episodio": 4, "resultado": "colision", "pasos": 21, "tiempo_s": 4.202, "completados": 4, "exitos": 3}
+[INFO] [1794113607.718512878] [gestor_episodios]: Deteniendo Kairo y bloqueando el accionamiento
+[INFO] [1794113611.452114348] [gestor_episodios]: Episodio listo: /mnt/c/ProyectoKairo/resultados/dqn/evaluacion_gazebo_2027_001/simulacion/escenario_actual.json
+{"episodio": 5, "resultado": "meta", "pasos": 48, "tiempo_s": 9.602, "completados": 5, "exitos": 4}
+[INFO] [1794113652.821323602] [gestor_episodios]: Deteniendo Kairo y bloqueando el accionamiento
+[INFO] [1794113656.940930475] [gestor_episodios]: Episodio listo: /mnt/c/ProyectoKairo/resultados/dqn/evaluacion_gazebo_2027_001/simulacion/escenario_actual.json
+{"episodio": 6, "resultado": "meta", "pasos": 26, "tiempo_s": 5.206, "completados": 6, "exitos": 5}
+[INFO] [1794113676.767451518] [gestor_episodios]: Deteniendo Kairo y bloqueando el accionamiento
+[INFO] [1794113681.099958077] [gestor_episodios]: Episodio listo: /mnt/c/ProyectoKairo/resultados/dqn/evaluacion_gazebo_2027_001/simulacion/escenario_actual.json
+{"episodio": 7, "resultado": "colision", "pasos": 47, "tiempo_s": 9.413, "completados": 7, "exitos": 5}
+[INFO] [1794113712.202287897] [gestor_episodios]: Deteniendo Kairo y bloqueando el accionamiento
+[INFO] [1794113715.955328144] [gestor_episodios]: Episodio listo: /mnt/c/ProyectoKairo/resultados/dqn/evaluacion_gazebo_2027_001/simulacion/escenario_actual.json
+{"episodio": 8, "resultado": "meta", "pasos": 35, "tiempo_s": 7.0, "completados": 8, "exitos": 6}
+[INFO] [1794113739.279578325] [gestor_episodios]: Deteniendo Kairo y bloqueando el accionamiento
+[INFO] [1794113743.432633889] [gestor_episodios]: Episodio listo: /mnt/c/ProyectoKairo/resultados/dqn/evaluacion_gazebo_2027_001/simulacion/escenario_actual.json
+{"episodio": 9, "resultado": "colision", "pasos": 38, "tiempo_s": 7.609000000000001, "completados": 9, "exitos": 6}
+[INFO] [1794113767.269491862] [gestor_episodios]: Deteniendo Kairo y bloqueando el accionamiento
+[INFO] [1794113770.879287930] [gestor_episodios]: Episodio listo: /mnt/c/ProyectoKairo/resultados/dqn/evaluacion_gazebo_2027_001/simulacion/escenario_actual.json
+{"episodio": 10, "resultado": "colision", "pasos": 11, "tiempo_s": 2.201, "completados": 10, "exitos": 6}
+[INFO] [1794113782.877655746] [gestor_episodios]: Deteniendo Kairo y bloqueando el accionamiento
+[INFO] [1794113786.617812640] [gestor_episodios]: Episodio listo: /mnt/c/ProyectoKairo/resultados/dqn/evaluacion_gazebo_2027_001/simulacion/escenario_actual.json
+{"episodio": 11, "resultado": "meta", "pasos": 25, "tiempo_s": 5.001, "completados": 11, "exitos": 7}
+[INFO] [1794113804.275337551] [gestor_episodios]: Deteniendo Kairo y bloqueando el accionamiento
+[INFO] [1794113808.332271526] [gestor_episodios]: Episodio listo: /mnt/c/ProyectoKairo/resultados/dqn/evaluacion_gazebo_2027_001/simulacion/escenario_actual.json
+{"episodio": 12, "resultado": "colision", "pasos": 42, "tiempo_s": 8.408000000000001, "completados": 12, "exitos": 7}
+[INFO] [1794113843.212221690] [gestor_episodios]: Deteniendo Kairo y bloqueando el accionamiento
+[INFO] [1794113848.141968069] [gestor_episodios]: Episodio listo: /mnt/c/ProyectoKairo/resultados/dqn/evaluacion_gazebo_2027_001/simulacion/escenario_actual.json
+{"episodio": 13, "resultado": "meta", "pasos": 49, "tiempo_s": 9.813, "completados": 13, "exitos": 8}
+[INFO] [1794113882.229218048] [gestor_episodios]: Deteniendo Kairo y bloqueando el accionamiento
+[INFO] [1794113885.592518934] [gestor_episodios]: Episodio listo: /mnt/c/ProyectoKairo/resultados/dqn/evaluacion_gazebo_2027_001/simulacion/escenario_actual.json
+{"episodio": 14, "resultado": "colision", "pasos": 16, "tiempo_s": 3.2020000000000004, "completados": 14, "exitos": 8}
+[INFO] [1794113899.962577539] [gestor_episodios]: Deteniendo Kairo y bloqueando el accionamiento
+[INFO] [1794113903.699064842] [gestor_episodios]: Episodio listo: /mnt/c/ProyectoKairo/resultados/dqn/evaluacion_gazebo_2027_001/simulacion/escenario_actual.json
+{"episodio": 15, "resultado": "meta", "pasos": 38, "tiempo_s": 7.606000000000001, "completados": 15, "exitos": 9}
+[INFO] [1794113927.821511816] [gestor_episodios]: Deteniendo Kairo y bloqueando el accionamiento
+[INFO] [1794113932.040068981] [gestor_episodios]: Episodio listo: /mnt/c/ProyectoKairo/resultados/dqn/evaluacion_gazebo_2027_001/simulacion/escenario_actual.json
+{"episodio": 16, "resultado": "meta", "pasos": 39, "tiempo_s": 7.812, "completados": 16, "exitos": 10}
+[INFO] [1794113962.168507179] [gestor_episodios]: Deteniendo Kairo y bloqueando el accionamiento
+[INFO] [1794113966.001643847] [gestor_episodios]: Episodio listo: /mnt/c/ProyectoKairo/resultados/dqn/evaluacion_gazebo_2027_001/simulacion/escenario_actual.json
+{"episodio": 17, "resultado": "colision", "pasos": 54, "tiempo_s": 10.803, "completados": 17, "exitos": 10}
+[INFO] [1794114008.241880413] [gestor_episodios]: Deteniendo Kairo y bloqueando el accionamiento
+[INFO] [1794114013.387938704] [gestor_episodios]: Episodio listo: /mnt/c/ProyectoKairo/resultados/dqn/evaluacion_gazebo_2027_001/simulacion/escenario_actual.json
+{"episodio": 18, "resultado": "colision", "pasos": 11, "tiempo_s": 2.212, "completados": 18, "exitos": 10}
+[INFO] [1794114026.172533876] [gestor_episodios]: Deteniendo Kairo y bloqueando el accionamiento
+[INFO] [1794114030.101746468] [gestor_episodios]: Episodio listo: /mnt/c/ProyectoKairo/resultados/dqn/evaluacion_gazebo_2027_001/simulacion/escenario_actual.json
+{"episodio": 19, "resultado": "colision", "pasos": 32, "tiempo_s": 6.407, "completados": 19, "exitos": 10}
+[INFO] [1794114055.931021699] [gestor_episodios]: Deteniendo Kairo y bloqueando el accionamiento
+[INFO] [1794114060.213230987] [gestor_episodios]: Episodio listo: /mnt/c/ProyectoKairo/resultados/dqn/evaluacion_gazebo_2027_001/simulacion/escenario_actual.json
+{"episodio": 20, "resultado": "colision", "pasos": 36, "tiempo_s": 7.210000000000001, "completados": 20, "exitos": 10}
+{
+  "episodios_validos": 20,
+  "episodios_solicitados": 20,
+  "muestra_completa": true,
+  "exitos": 10,
+  "colisiones": 10,
+  "tiempos_agotados": 0,
+  "tasa_exito": 0.5,
+  "tiempo_medio_s": 6.81585,
+  "longitud_media_m": 0.7225127958280351,
+  "tiempo_medio_exitos_s": 7.465000000000001,
+  "longitud_media_exitos_m": 0.8379351021169019,
+  "decisiones_con_tiempo": 641,
+  "tiempo_decision_medio_ms": 0.4328540265193213,
+  "tiempo_decision_max_ms": 11.003412000007984,
+  "cumple_umbral_70_pct": false
+}
+{
+  "episodios_validos": 20,
+  "episodios_solicitados": 20,
+  "muestra_completa": true,
+  "exitos": 10,
+  "colisiones": 10,
+  "tiempos_agotados": 0,
+  "tasa_exito": 0.5,
+  "tiempo_medio_s": 6.81585,
+  "longitud_media_m": 0.7225127958280351,
+  "tiempo_medio_exitos_s": 7.465000000000001,
+  "longitud_media_exitos_m": 0.8379351021169019,
+  "decisiones_con_tiempo": 641,
+  "tiempo_decision_medio_ms": 0.4328540265193213,
+  "tiempo_decision_max_ms": 11.003412000007984,
+  "cumple_umbral_70_pct": false
+}

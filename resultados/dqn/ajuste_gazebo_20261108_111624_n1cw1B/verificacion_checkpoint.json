@@ -1,0 +1,10 @@
+{
+  "red_online": true,
+  "red_objetivo": true,
+  "optimizador": true,
+  "replay_y_muestreo": true,
+  "rng_acciones": true,
+  "episodios_checkpoint": 5,
+  "pasos": 756,
+  "actualizaciones": 693
+}

@@ -1,0 +1,36 @@
+[INFO] [1794179264.842964036] [gestor_episodios]: Deteniendo Kairo y bloqueando el accionamiento
+[INFO] [1794179274.184724988] [gestor_episodios]: Episodio listo: /mnt/c/ProyectoKairo/resultados/astar/piloto_4070_20261108_v2/desactualizado/simulacion/escenario_actual.json
+{"modo": "desactualizado", "episodio": 1, "reloj_ns": 6348000000}
+{"episodio": 1, "ejecucion_id": "6543e582aa6b452ab4081dc70151879c", "resultado": "colision", "tiempo_simulado_s": 6.214, "longitud_trayectoria_m": 0.682188698298266, "distancia_meta_m": 0.8088934267007785, "decisiones_con_tiempo": 31, "tiempo_decision_medio_ms": 1.5074870967741936, "tiempo_decision_max_ms": 21.5547, "resultado_path": "/mnt/c/ProyectoKairo/resultados/astar/piloto_4070_20261108_v2/desactualizado/simulacion/evaluaciones/astar_desactualizado/6543e582aa6b452ab4081dc70151879c/resultado.json", "estado_plan": "ruta", "tiempo_planificacion_ms": 19.9511, "longitud_planificada_m": 1.3516847475063296, "episodio_mapa": 0}
+[INFO] [1794179301.797851701] [gestor_episodios]: Deteniendo Kairo y bloqueando el accionamiento
+[INFO] [1794179306.699612088] [gestor_episodios]: Episodio listo: /mnt/c/ProyectoKairo/resultados/astar/piloto_4070_20261108_v2/desactualizado/simulacion/escenario_actual.json
+{"modo": "desactualizado", "episodio": 2, "reloj_ns": 14076000000}
+{"modo": "desactualizado", "episodio": 2, "reloj_ns": 18291000000}
+{"modo": "desactualizado", "episodio": 2, "reloj_ns": 22823000000}
+{"modo": "desactualizado", "episodio": 2, "reloj_ns": 27019000000}
+{"modo": "desactualizado", "episodio": 2, "reloj_ns": 31512000000}
+{"modo": "desactualizado", "episodio": 2, "reloj_ns": 36234000000}
+{"modo": "desactualizado", "episodio": 2, "reloj_ns": 40449000000}
+{"modo": "desactualizado", "episodio": 2, "reloj_ns": 45140000000}
+{"modo": "desactualizado", "episodio": 2, "reloj_ns": 49723000000}
+{"modo": "desactualizado", "episodio": 2, "reloj_ns": 54121000000}
+{"modo": "desactualizado", "episodio": 2, "reloj_ns": 58413000000}
+{"modo": "desactualizado", "episodio": 2, "reloj_ns": 63132000000}
+{"modo": "desactualizado", "episodio": 2, "reloj_ns": 67373000000}
+{"episodio": 2, "ejecucion_id": "120fdd7295eb4fe5bffa7b416a7a686e", "resultado": "tiempo_agotado", "tiempo_simulado_s": 60.0, "longitud_trayectoria_m": 8.947531259862052e-05, "distancia_meta_m": 1.0959092390265326, "decisiones_con_tiempo": 300, "tiempo_decision_medio_ms": 0.010134, "tiempo_decision_max_ms": 0.3581, "resultado_path": "/mnt/c/ProyectoKairo/resultados/astar/piloto_4070_20261108_v2/desactualizado/simulacion/evaluaciones/astar_desactualizado/120fdd7295eb4fe5bffa7b416a7a686e/resultado.json", "estado_plan": "sin_ruta", "tiempo_planificacion_ms": 43.7056, "longitud_planificada_m": 0, "episodio_mapa": 1}
+[INFO] [1794179512.156579706] [gestor_episodios]: Deteniendo Kairo y bloqueando el accionamiento
+[INFO] [1794179515.914151420] [gestor_episodios]: Episodio listo: /mnt/c/ProyectoKairo/resultados/astar/piloto_4070_20261108_v2/desactualizado/simulacion/escenario_actual.json
+{"modo": "desactualizado", "episodio": 3, "reloj_ns": 75735000000}
+{"modo": "desactualizado", "episodio": 3, "reloj_ns": 80158000000}
+{"modo": "desactualizado", "episodio": 3, "reloj_ns": 84809000000}
+{"modo": "desactualizado", "episodio": 3, "reloj_ns": 89567000000}
+{"modo": "desactualizado", "episodio": 3, "reloj_ns": 93742000000}
+{"modo": "desactualizado", "episodio": 3, "reloj_ns": 97486000000}
+{"modo": "desactualizado", "episodio": 3, "reloj_ns": 101318000000}
+{"modo": "desactualizado", "episodio": 3, "reloj_ns": 105281000000}
+{"modo": "desactualizado", "episodio": 3, "reloj_ns": 109894000000}
+{"modo": "desactualizado", "episodio": 3, "reloj_ns": 114101000000}
+{"modo": "desactualizado", "episodio": 3, "reloj_ns": 118697000000}
+{"modo": "desactualizado", "episodio": 3, "reloj_ns": 123309000000}
+{"modo": "desactualizado", "episodio": 3, "reloj_ns": 127954000000}
+{"episodio": 3, "ejecucion_id": "e3bbd81644524638824d23905c96b222", "resultado": "tiempo_agotado", "tiempo_simulado_s": 60.0, "longitud_trayectoria_m": 0.022205414235393232, "distancia_meta_m": 1.2249163478460496, "decisiones_con_tiempo": 299, "tiempo_decision_medio_ms": 0.0083, "tiempo_decision_max_ms": 0.0461, "resultado_path": "/mnt/c/ProyectoKairo/resultados/astar/piloto_4070_20261108_v2/desactualizado/simulacion/evaluaciones/astar_desactualizado/e3bbd81644524638824d23905c96b222/resultado.json", "estado_plan": "sin_ruta", "tiempo_planificacion_ms": 82.27199999999999, "longitud_planificada_m": 0, "episodio_mapa": 2}

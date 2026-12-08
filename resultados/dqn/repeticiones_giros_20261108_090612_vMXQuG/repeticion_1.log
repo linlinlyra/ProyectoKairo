@@ -1,0 +1,8 @@
+ROS_DOMAIN_ID=151 GZ_PARTITION=kairo_movimientos_1529
+[INFO] [1794146781.021800403] [gestor_episodios]: Deteniendo Kairo y bloqueando el accionamiento
+[INFO] [1794146789.868401269] [gestor_episodios]: Episodio listo: /mnt/c/ProyectoKairo/resultados/dqn/repeticiones_giros_20261108_090612_vMXQuG/repeticion_1/cerrado_izquierda/escenario_actual.json
+{"ensayo": "cerrado_izquierda", "v_orden_m_s": 0.05, "w_orden_rad_s": 1.2, "duracion_orden_s": 3.0, "muestras": 45, "error_pos_final_m": 0.015559451719572431, "error_yaw_final_rad": -1.0349120621681183, "real_v_proyectada_m_s": 0.007919610175387769, "real_rapidez_trayectoria_m_s": 0.034845776504943714, "real_w_rad_s": 0.9787651216969943, "odom_w_rad_s": 1.1998486682975626, "odom_v_media_m_s": 0.049999999998578924}
+[INFO] [1794146800.154729653] [gestor_episodios]: Deteniendo Kairo y bloqueando el accionamiento
+[INFO] [1794146817.979661522] [gestor_episodios]: Episodio listo: /mnt/c/ProyectoKairo/resultados/dqn/repeticiones_giros_20261108_090612_vMXQuG/repeticion_1/cerrado_derecha/escenario_actual.json
+{"ensayo": "cerrado_derecha", "v_orden_m_s": 0.05, "w_orden_rad_s": -1.2, "duracion_orden_s": 3.0, "muestras": 42, "error_pos_final_m": 0.11315119371633757, "error_yaw_final_rad": 0.8361398048070614, "real_v_proyectada_m_s": 0.019385503154261196, "real_rapidez_trayectoria_m_s": 0.063354996023595, "real_w_rad_s": -1.0783568076785779, "odom_w_rad_s": -1.200713898997338, "odom_v_media_m_s": 0.05000000000444754}
+Resultados: /mnt/c/ProyectoKairo/resultados/dqn/repeticiones_giros_20261108_090612_vMXQuG/repeticion_1

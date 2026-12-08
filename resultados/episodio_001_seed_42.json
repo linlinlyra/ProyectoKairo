@@ -1,0 +1,59 @@
+{
+  "semilla": 42,
+  "episodio": 1,
+  "mundo": "arena_2x2",
+  "resolucion_m": 0.05,
+  "robot": {
+    "nombre": "Kairo",
+    "x": -0.581,
+    "y": 0.022,
+    "z": 0.1,
+    "yaw_rad": -1.67961
+  },
+  "meta": {
+    "x": -0.624,
+    "y": -0.585
+  },
+  "obstaculos": [
+    {
+      "nombre": "cilindro_01",
+      "x": 0.097,
+      "y": 0.191,
+      "z": 0.125
+    },
+    {
+      "nombre": "cilindro_02",
+      "x": 0.755,
+      "y": 0.103,
+      "z": 0.125
+    },
+    {
+      "nombre": "cilindro_03",
+      "x": -0.135,
+      "y": -0.825,
+      "z": 0.125
+    },
+    {
+      "nombre": "cilindro_04",
+      "x": 0.01,
+      "y": 0.818,
+      "z": 0.125
+    },
+    {
+      "nombre": "cilindro_05",
+      "x": -0.275,
+      "y": 0.486,
+      "z": 0.125
+    },
+    {
+      "nombre": "cilindro_06",
+      "x": 0.129,
+      "y": -0.325,
+      "z": 0.125
+    }
+  ],
+  "verificacion": "Conectividad aproximada en rejilla 0.05 m, obstaculos inflados",
+  "intentos": 1,
+  "aplicado_en_gazebo": true,
+  "fecha_utc": "2026-11-04T02:55:56.045434+00:00"
+}

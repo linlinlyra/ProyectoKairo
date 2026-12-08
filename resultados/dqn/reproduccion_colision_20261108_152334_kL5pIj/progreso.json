@@ -1,0 +1,22 @@
+{
+  "repeticiones": [
+    {
+      "repeticion": 1,
+      "ejecucion_id": "27fea9187a1a4ad4855735f6c6a722ee",
+      "resultado": "meta",
+      "tiempo_s": 9.605
+    },
+    {
+      "repeticion": 2,
+      "ejecucion_id": "97c0026522754b49bcd0757d0b575bc2",
+      "resultado": "meta",
+      "tiempo_s": 10.009
+    },
+    {
+      "repeticion": 3,
+      "ejecucion_id": "dcebcbcf101949aab44d69bf09b5ce9d",
+      "resultado": "meta",
+      "tiempo_s": 9.607000000000001
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+[
+  {
+    "secuencia": 1,
+    "acciones": [
+      0,
+      2,
+      4,
+      1,
+      3
+    ],
+    "muestras": 55,
+    "ejecucion_id": "f63ba81e9aee4d6395b0e03d14411727",
+    "ultimo_tiempo_s": 3.9690000000000003
+  },
+  {
+    "secuencia": 2,
+    "acciones": [
+      0,
+      4,
+      2,
+      3,
+      1
+    ],
+    "muestras": 59,
+    "ejecucion_id": "462068594a584adcb3390c216123622f",
+    "ultimo_tiempo_s": 3.982
+  }
+]

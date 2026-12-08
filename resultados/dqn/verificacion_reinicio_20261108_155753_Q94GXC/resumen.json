@@ -1,0 +1,39 @@
+{
+  "ensayos": [
+    {
+      "ensayo": 1,
+      "condicion_previa": "reposo",
+      "ejecucion_id": "bbf7a0dfca1d4ce58e7254c577228fde"
+    },
+    {
+      "ensayo": 2,
+      "condicion_previa": "giro_izquierda",
+      "ejecucion_id": "64e781bb07774225adc1070a743b3dd9"
+    },
+    {
+      "ensayo": 3,
+      "condicion_previa": "giro_derecha",
+      "ejecucion_id": "c54d75a4b26d482e847a9873f47434ff"
+    },
+    {
+      "ensayo": 4,
+      "condicion_previa": "reposo",
+      "ejecucion_id": "eb062e724af14076b7234496ba106aad"
+    },
+    {
+      "ensayo": 5,
+      "condicion_previa": "giro_izquierda",
+      "ejecucion_id": "172f4d8f9af64c33b7ecd31bb4705c3c"
+    },
+    {
+      "ensayo": 6,
+      "condicion_previa": "giro_derecha",
+      "ejecucion_id": "80181f6df40742a982ea3cc82e2a9896"
+    }
+  ],
+  "navegacion": false,
+  "fuente_pose": "mundo_idealizado",
+  "semilla": 4070,
+  "episodio": 3,
+  "alcance": "Reinicio y primeras observaciones; acciones calculadas fuera de línea, no ejecutadas."
+}

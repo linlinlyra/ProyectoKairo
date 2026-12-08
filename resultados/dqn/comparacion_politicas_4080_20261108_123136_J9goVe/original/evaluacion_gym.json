@@ -1,0 +1,169 @@
+{
+  "semilla": 4080,
+  "episodios": [
+    {
+      "episodio": 1,
+      "resultado": "colision",
+      "recompensa": -153.68184138497193,
+      "pasos": 15,
+      "tiempo_simulado_s": 3.0,
+      "longitud_m": 0.15000000000000008
+    },
+    {
+      "episodio": 2,
+      "resultado": "colision",
+      "recompensa": -148.10504583418577,
+      "pasos": 59,
+      "tiempo_simulado_s": 11.8,
+      "longitud_m": 0.8300000000000006
+    },
+    {
+      "episodio": 3,
+      "resultado": "meta",
+      "recompensa": 107.93708971513331,
+      "pasos": 26,
+      "tiempo_simulado_s": 5.2,
+      "longitud_m": 0.6000000000000003
+    },
+    {
+      "episodio": 4,
+      "resultado": "meta",
+      "recompensa": 109.5965719526625,
+      "pasos": 25,
+      "tiempo_simulado_s": 5.0,
+      "longitud_m": 0.6700000000000004
+    },
+    {
+      "episodio": 5,
+      "resultado": "colision",
+      "recompensa": -133.61631727651422,
+      "pasos": 55,
+      "tiempo_simulado_s": 11.0,
+      "longitud_m": 1.1700000000000008
+    },
+    {
+      "episodio": 6,
+      "resultado": "meta",
+      "recompensa": 114.54790868966546,
+      "pasos": 36,
+      "tiempo_simulado_s": 7.2,
+      "longitud_m": 0.9200000000000006
+    },
+    {
+      "episodio": 7,
+      "resultado": "colision",
+      "recompensa": -147.4665861798693,
+      "pasos": 15,
+      "tiempo_simulado_s": 3.0,
+      "longitud_m": 0.25
+    },
+    {
+      "episodio": 8,
+      "resultado": "meta",
+      "recompensa": 109.89347055253906,
+      "pasos": 19,
+      "tiempo_simulado_s": 3.8000000000000003,
+      "longitud_m": 0.5500000000000003
+    },
+    {
+      "episodio": 9,
+      "resultado": "colision",
+      "recompensa": -145.3601497237598,
+      "pasos": 37,
+      "tiempo_simulado_s": 7.4,
+      "longitud_m": 0.49000000000000027
+    },
+    {
+      "episodio": 10,
+      "resultado": "meta",
+      "recompensa": 115.37212952536447,
+      "pasos": 29,
+      "tiempo_simulado_s": 5.800000000000001,
+      "longitud_m": 0.8700000000000006
+    },
+    {
+      "episodio": 11,
+      "resultado": "colision",
+      "recompensa": -142.26191995986883,
+      "pasos": 30,
+      "tiempo_simulado_s": 6.0,
+      "longitud_m": 0.5200000000000002
+    },
+    {
+      "episodio": 12,
+      "resultado": "meta",
+      "recompensa": 110.65645628628332,
+      "pasos": 25,
+      "tiempo_simulado_s": 5.0,
+      "longitud_m": 0.6500000000000004
+    },
+    {
+      "episodio": 13,
+      "resultado": "colision",
+      "recompensa": -144.89811917798463,
+      "pasos": 27,
+      "tiempo_simulado_s": 5.4,
+      "longitud_m": 0.41000000000000025
+    },
+    {
+      "episodio": 14,
+      "resultado": "meta",
+      "recompensa": 118.99193321850244,
+      "pasos": 47,
+      "tiempo_simulado_s": 9.4,
+      "longitud_m": 1.2100000000000009
+    },
+    {
+      "episodio": 15,
+      "resultado": "meta",
+      "recompensa": 113.2856545624103,
+      "pasos": 36,
+      "tiempo_simulado_s": 7.2,
+      "longitud_m": 0.9400000000000006
+    },
+    {
+      "episodio": 16,
+      "resultado": "colision",
+      "recompensa": -143.1031146632323,
+      "pasos": 22,
+      "tiempo_simulado_s": 4.4,
+      "longitud_m": 0.44000000000000017
+    },
+    {
+      "episodio": 17,
+      "resultado": "meta",
+      "recompensa": 113.68099786704646,
+      "pasos": 25,
+      "tiempo_simulado_s": 5.0,
+      "longitud_m": 0.7500000000000004
+    },
+    {
+      "episodio": 18,
+      "resultado": "meta",
+      "recompensa": 108.57275443922362,
+      "pasos": 21,
+      "tiempo_simulado_s": 4.2,
+      "longitud_m": 0.5900000000000003
+    },
+    {
+      "episodio": 19,
+      "resultado": "meta",
+      "recompensa": 115.20463367002759,
+      "pasos": 30,
+      "tiempo_simulado_s": 6.0,
+      "longitud_m": 0.8800000000000006
+    },
+    {
+      "episodio": 20,
+      "resultado": "meta",
+      "recompensa": 126.05355239550215,
+      "pasos": 58,
+      "tiempo_simulado_s": 11.600000000000001,
+      "longitud_m": 1.5600000000000012
+    }
+  ],
+  "tasa_exito": 0.6,
+  "colisiones": 8,
+  "tiempos_agotados": 0,
+  "recompensa_media": 10.265002933698693
+}

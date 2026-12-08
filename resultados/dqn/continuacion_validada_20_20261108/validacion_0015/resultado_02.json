@@ -1,0 +1,12 @@
+{
+  "episodio": 2,
+  "semilla": 4070,
+  "sha256_politica": "495474e324a62d9ba511f9ddf3f00b1b6cceaa778b954e0f6041ffd6ec18210c",
+  "ejecucion_id": "c8beae5b43274a93b928318b6b63d867",
+  "resultado": "colision",
+  "pasos": 41,
+  "recompensa": -139.69391028282462,
+  "tiempo_simulado_s": 8.200000000000001,
+  "distancia_meta_m": 0.44816002360886004,
+  "min_centro_m": 0.1241244323523107
+}

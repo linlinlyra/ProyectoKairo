@@ -1,0 +1,30 @@
+[INFO] [launch]: All log files can be found below /home/lyralin/.ros/log/2026-11-10-22-40-46-950080-DESKTOP-7BR5VU3-507
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [gz-1]: process started with pid [543]
+[INFO] [parameter_bridge-2]: process started with pid [544]
+[INFO] [emulador_sensores-3]: process started with pid [545]
+[INFO] [estado-4]: process started with pid [546]
+[INFO] [monitor_episodios-5]: process started with pid [547]
+[INFO] [python-6]: process started with pid [548]
+[parameter_bridge-2] [INFO] [1794368447.762217576] [kairo_bridge]: Creating ROS->GZ service bridge [/world/arena_2x2/control (ros_gz_interfaces/srv/ControlWorld -> /)]
+[parameter_bridge-2] [INFO] [1794368447.796391758] [kairo_bridge]: Creating ROS->GZ service bridge [/world/arena_2x2/set_pose/blocking (ros_gz_interfaces/srv/SetEntityPose -> /)]
+[parameter_bridge-2] [INFO] [1794368448.799279366] [kairo_bridge]: Creating GZ->ROS Bridge: [/scan (gz.msgs.LaserScan) -> /scan (sensor_msgs/msg/LaserScan)] (Lazy 0)
+[parameter_bridge-2] [INFO] [1794368448.862529744] [kairo_bridge]: Creating GZ->ROS Bridge: [/odom (gz.msgs.Odometry) -> /odom (nav_msgs/msg/Odometry)] (Lazy 0)
+[parameter_bridge-2] [INFO] [1794368448.902502842] [kairo_bridge]: Creating ROS->GZ Bridge: [/cmd_vel (geometry_msgs/msg/Twist) -> /cmd_vel (gz.msgs.Twist)] (Lazy 0)
+[parameter_bridge-2] [INFO] [1794368448.929115994] [kairo_bridge]: Creating GZ->ROS Bridge: [/world/arena_2x2/clock (gz.msgs.Clock) -> /clock (rosgraph_msgs/msg/Clock)] (Lazy 0)
+[parameter_bridge-2] [INFO] [1794368448.947042137] [kairo_bridge]: Creating GZ->ROS Bridge: [/kairo/poses_mundo (gz.msgs.Pose_V) -> /kairo/poses_mundo (tf2_msgs/msg/TFMessage)] (Lazy 0)
+[parameter_bridge-2] [INFO] [1794368448.967006953] [kairo_bridge]: Creating ROS->GZ Bridge: [/model/Kairo/enable (std_msgs/msg/Bool) -> /model/Kairo/enable (gz.msgs.Boolean)] (Lazy 0)
+[estado-4] [INFO] [1794368450.551163302] [estado_kairo]: Esperando escenario válido: [Errno 2] No such file or directory: '/mnt/c/ProyectoKairo/avance2/demos/demo_mIq9Ut/simulacion/escenario_actual.json'
+[estado-4] [INFO] [1794368450.630204061] [estado_kairo]: Estado a 5 Hz; escenario: /mnt/c/ProyectoKairo/avance2/demos/demo_mIq9Ut/simulacion/escenario_actual.json
+[emulador_sensores-3] [INFO] [1794368450.825236647] [emulador_sensores]: Cinco Range a 5 Hz; ángulos: +70, +35, 0, -35, -70 grados
+[monitor_episodios-5] [INFO] [1794368450.995148374] [monitor_episodios]: Monitor listo; esperando episodios en /mnt/c/ProyectoKairo/avance2/demos/demo_mIq9Ut/simulacion/escenario_actual.json
+[parameter_bridge-2] [INFO] [1794368451.275188181] [kairo_bridge]: Passing message from ROS std_msgs/msg/Bool to Gazebo gz.msgs.Boolean (showing msg only once per type)
+[parameter_bridge-2] [INFO] [1794368451.278232153] [kairo_bridge]: Passing message from ROS geometry_msgs/msg/Twist to Gazebo gz.msgs.Twist (showing msg only once per type)
+[WARNING] [launch]: user interrupted with ctrl-c (SIGINT)
+[parameter_bridge-2] [INFO] [1794368471.998536740] [rclcpp]: signal_handler(signum=2)
+[parameter_bridge-2] double free or corruption (!prev)
+[ERROR] [parameter_bridge-2]: process has died [pid 544, exit code -6, cmd '/opt/ros/lyrical/lib/ros_gz_bridge/parameter_bridge /world/arena_2x2/control@ros_gz_interfaces/srv/ControlWorld /world/arena_2x2/set_pose/blocking@ros_gz_interfaces/srv/SetEntityPose --ros-args -r __node:=kairo_bridge --params-file /tmp/launch_params_o5n64htb'].
+[INFO] [estado-4]: process has finished cleanly [pid 546]
+[INFO] [emulador_sensores-3]: process has finished cleanly [pid 545]
+[INFO] [monitor_episodios-5]: process has finished cleanly [pid 547]
+[INFO] [python-6]: process has finished cleanly [pid 548]

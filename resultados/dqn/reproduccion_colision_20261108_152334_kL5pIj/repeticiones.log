@@ -1,0 +1,15 @@
+[INFO] [1794169422.349061310] [gestor_episodios]: Deteniendo Kairo y bloqueando el accionamiento
+[INFO] [1794169431.687748222] [gestor_episodios]: Episodio listo: /mnt/c/ProyectoKairo/resultados/dqn/reproduccion_colision_20261108_152334_kL5pIj/simulacion/escenario_actual.json
+{"repeticion": 1, "reloj_ns": 4690000000}
+{"repeticion": 1, "reloj_ns": 8028000000}
+{"repeticion": 1, "ejecucion_id": "27fea9187a1a4ad4855735f6c6a722ee", "resultado": "meta", "tiempo_s": 9.605}
+[INFO] [1794169461.644694243] [gestor_episodios]: Deteniendo Kairo y bloqueando el accionamiento
+[INFO] [1794169465.740746201] [gestor_episodios]: Episodio listo: /mnt/c/ProyectoKairo/resultados/dqn/reproduccion_colision_20261108_152334_kL5pIj/simulacion/escenario_actual.json
+{"repeticion": 2, "reloj_ns": 16005000000}
+{"repeticion": 2, "reloj_ns": 19408000000}
+{"repeticion": 2, "ejecucion_id": "97c0026522754b49bcd0757d0b575bc2", "resultado": "meta", "tiempo_s": 10.009}
+[INFO] [1794169497.257287853] [gestor_episodios]: Deteniendo Kairo y bloqueando el accionamiento
+[INFO] [1794169500.971489467] [gestor_episodios]: Episodio listo: /mnt/c/ProyectoKairo/resultados/dqn/reproduccion_colision_20261108_152334_kL5pIj/simulacion/escenario_actual.json
+{"repeticion": 3, "reloj_ns": 27567000000}
+{"repeticion": 3, "reloj_ns": 31029000000}
+{"repeticion": 3, "ejecucion_id": "dcebcbcf101949aab44d69bf09b5ce9d", "resultado": "meta", "tiempo_s": 9.607000000000001}

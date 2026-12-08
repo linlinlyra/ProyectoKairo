@@ -1,0 +1,54 @@
+{
+  "modo": "perfecto",
+  "estado": "completo",
+  "episodios": [
+    {
+      "episodio": 1,
+      "ejecucion_id": "3e549dbb0bd748e28b6cec9ad25ee34d",
+      "resultado": "tiempo_agotado",
+      "tiempo_simulado_s": 60.0,
+      "longitud_trayectoria_m": 0.88200906522335,
+      "distancia_meta_m": 0.5960521084834884,
+      "decisiones_con_tiempo": 299,
+      "tiempo_decision_medio_ms": 1.5999408026755852,
+      "tiempo_decision_max_ms": 76.6562,
+      "resultado_path": "/mnt/c/ProyectoKairo/resultados/astar/piloto_4070_20261108_v2/perfecto/simulacion/evaluaciones/astar_perfecto/3e549dbb0bd748e28b6cec9ad25ee34d/resultado.json",
+      "estado_plan": "ruta",
+      "tiempo_planificacion_ms": 198.0917,
+      "longitud_planificada_m": 1.3516847475063296,
+      "episodio_mapa": 1
+    },
+    {
+      "episodio": 2,
+      "ejecucion_id": "37e51aa463fa40b39937051369180889",
+      "resultado": "tiempo_agotado",
+      "tiempo_simulado_s": 60.0,
+      "longitud_trayectoria_m": 1.2385774151026483,
+      "distancia_meta_m": 1.0568484437806493,
+      "decisiones_con_tiempo": 299,
+      "tiempo_decision_medio_ms": 0.9319585284280936,
+      "tiempo_decision_max_ms": 7.921799999999999,
+      "resultado_path": "/mnt/c/ProyectoKairo/resultados/astar/piloto_4070_20261108_v2/perfecto/simulacion/evaluaciones/astar_perfecto/37e51aa463fa40b39937051369180889/resultado.json",
+      "estado_plan": "ruta",
+      "tiempo_planificacion_ms": 53.640800000000006,
+      "longitud_planificada_m": 1.4309140726230178,
+      "episodio_mapa": 2
+    },
+    {
+      "episodio": 3,
+      "ejecucion_id": "eec8c1c9f8a341a19984958fdd6f960f",
+      "resultado": "colision",
+      "tiempo_simulado_s": 9.603,
+      "longitud_trayectoria_m": 1.0552226930581265,
+      "distancia_meta_m": 0.43438399872280875,
+      "decisiones_con_tiempo": 47,
+      "tiempo_decision_medio_ms": 0.9304595744680851,
+      "tiempo_decision_max_ms": 4.6572000000000005,
+      "resultado_path": "/mnt/c/ProyectoKairo/resultados/astar/piloto_4070_20261108_v2/perfecto/simulacion/evaluaciones/astar_perfecto/eec8c1c9f8a341a19984958fdd6f960f/resultado.json",
+      "estado_plan": "ruta",
+      "tiempo_planificacion_ms": 28.1339,
+      "longitud_planificada_m": 1.5900661850036146,
+      "episodio_mapa": 3
+    }
+  ]
+}

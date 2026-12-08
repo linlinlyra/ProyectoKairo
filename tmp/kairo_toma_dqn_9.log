@@ -1,0 +1,59 @@
+Método: dqn | Episodio: 9 | Semilla: 4090 | ROS_DOMAIN_ID=122
+Archivos de la demostración: /tmp/kairo_demo_dqn_AC3Kaa
+
+dqn | Episodio 9. Pulsa Enter para iniciar la prueba.
+[INFO] [launch]: All log files can be found below /home/lyralin/.ros/log/2026-12-05-18-35-22-305553-DESKTOP-7BR5VU3-5312
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [gz-1]: process started with pid [5324]
+[INFO] [parameter_bridge-2]: process started with pid [5325]
+[INFO] [emulador_sensores-3]: process started with pid [5326]
+[INFO] [estado-4]: process started with pid [5327]
+[INFO] [monitor_episodios-5]: process started with pid [5328]
+[INFO] [agente_dqn-6]: process started with pid [5329]
+[parameter_bridge-2] [INFO] [1796513723.416556206] [kairo_bridge]: Creating ROS->GZ service bridge [/world/arena_2x2/control (ros_gz_interfaces/srv/ControlWorld -> /)]
+[parameter_bridge-2] [INFO] [1796513723.485170543] [kairo_bridge]: Creating ROS->GZ service bridge [/world/arena_2x2/set_pose/blocking (ros_gz_interfaces/srv/SetEntityPose -> /)]
+[parameter_bridge-2] [INFO] [1796513724.524741973] [kairo_bridge]: Creating GZ->ROS Bridge: [/scan (gz.msgs.LaserScan) -> /scan (sensor_msgs/msg/LaserScan)] (Lazy 0)
+[parameter_bridge-2] [INFO] [1796513724.623855845] [kairo_bridge]: Creating GZ->ROS Bridge: [/odom (gz.msgs.Odometry) -> /odom (nav_msgs/msg/Odometry)] (Lazy 0)
+[parameter_bridge-2] [INFO] [1796513724.679713388] [kairo_bridge]: Creating ROS->GZ Bridge: [/cmd_vel (geometry_msgs/msg/Twist) -> /cmd_vel (gz.msgs.Twist)] (Lazy 0)
+[parameter_bridge-2] [INFO] [1796513724.700651009] [kairo_bridge]: Creating GZ->ROS Bridge: [/world/arena_2x2/clock (gz.msgs.Clock) -> /clock (rosgraph_msgs/msg/Clock)] (Lazy 0)
+[parameter_bridge-2] [INFO] [1796513724.727419565] [kairo_bridge]: Creating GZ->ROS Bridge: [/kairo/poses_mundo (gz.msgs.Pose_V) -> /kairo/poses_mundo (tf2_msgs/msg/TFMessage)] (Lazy 0)
+[parameter_bridge-2] [INFO] [1796513724.773011117] [kairo_bridge]: Creating ROS->GZ Bridge: [/model/Kairo/enable (std_msgs/msg/Bool) -> /model/Kairo/enable (gz.msgs.Boolean)] (Lazy 0)
+[gz-1] [1;33mWarning [Utils.cc:132][0m [/sdf/model[@name="turtlebot3_burger"]/link[@name="base_scan"]/sensor[@name="hls_lfcd_lds"]/gz_frame_id:/mnt/c/ProyectoKairo/modelos/kairo_burger_wsl/model.sdf:L133]: XML Element[gz_frame_id], child of element[sensor], not defined in SDF. Copying[gz_frame_id] as children of [sensor].
+[gz-1] [1;33mWarning [Utils.cc:132][0m [/sdf/model[@name="turtlebot3_burger"]/link[@name="base_scan"]/sensor[@name="hls_lfcd_lds"]/gz_frame_id:/mnt/c/ProyectoKairo/modelos/kairo_burger_wsl/model.sdf:L133]: XML Element[gz_frame_id], child of element[sensor], not defined in SDF. Copying[gz_frame_id] as children of [sensor].
+[agente_dqn-6] [INFO] [1796513727.822340306] [agente_dqn]: Política cargada: /mnt/c/ProyectoKairo/modelos/dqn/politica.npz; episodio de entrenamiento 1000
+[estado-4] [INFO] [1796513727.958903871] [estado_kairo]: Esperando escenario válido: [Errno 2] No such file or directory: '/tmp/kairo_demo_dqn_AC3Kaa/escenario_actual.json'
+[estado-4] [INFO] [1796513728.046592001] [estado_kairo]: Estado a 5 Hz; escenario: /tmp/kairo_demo_dqn_AC3Kaa/escenario_actual.json
+[emulador_sensores-3] [INFO] [1796513728.466976088] [emulador_sensores]: Cinco Range a 5 Hz; ángulos: +70, +35, 0, -35, -70 grados
+[monitor_episodios-5] [INFO] [1796513729.234182812] [monitor_episodios]: Monitor listo; esperando episodios en /tmp/kairo_demo_dqn_AC3Kaa/escenario_actual.json
+[monitor_episodios-5] [INFO] [1796513729.385103498] [monitor_episodios]: Esperando escenario válido: [Errno 2] No such file or directory: '/tmp/kairo_demo_dqn_AC3Kaa/escenario_actual.json'
+[gz-1] [1;33mWarning [Utils.cc:132][0m [/sdf/model[@name="Kairo"]/link[@name="base_scan"]/sensor[@name="hls_lfcd_lds"]/gz_frame_id:<data-string>:L166]: XML Element[gz_frame_id], child of element[sensor], not defined in SDF. Copying[gz_frame_id] as children of [sensor].
+[gz-1] [1;33mWarning [Utils.cc:132][0m [/sdf/model[@name="Kairo"]/link[@name="base_scan"]/sensor[@name="hls_lfcd_lds"]/gz_frame_id:<data-string>:L166]: XML Element[gz_frame_id], child of element[sensor], not defined in SDF. Copying[gz_frame_id] as children of [sensor].
+[gz-1] [1;33mWarning [Utils.cc:132][0m [/sdf/model[@name="Kairo"]/link[@name="base_scan"]/sensor[@name="hls_lfcd_lds"]/gz_frame_id:<data-string>:L166]: XML Element[gz_frame_id], child of element[sensor], not defined in SDF. Copying[gz_frame_id] as children of [sensor].
+[estado-4] [INFO] [1796513981.923535878] [estado_kairo]: Esperando escenario válido: Episodio en transición o con error
+[INFO] [1796513983.742489177] [gestor_episodios]: Deteniendo Kairo y bloqueando el accionamiento
+[parameter_bridge-2] [INFO] [1796513983.813558258] [kairo_bridge]: Passing message from ROS std_msgs/msg/Bool to Gazebo gz.msgs.Boolean (showing msg only once per type)
+[parameter_bridge-2] [INFO] [1796513983.858303472] [kairo_bridge]: Passing message from ROS geometry_msgs/msg/Twist to Gazebo gz.msgs.Twist (showing msg only once per type)
+[monitor_episodios-5] [INFO] [1796513995.841460376] [monitor_episodios]: Preparando evaluación: seed=4090, episodio=9, método=dqn
+[estado-4] [INFO] [1796513995.955212348] [estado_kairo]: Meta cargada: {'x': -0.596, 'y': 0.738}; origen odom: {'frame_id': 'odom', 'x': 0.724293112101164, 'y': 0.2825615916131671, 'yaw_rad': 2.1601298495415104}
+[estado-4] [INFO] [1796513996.227253266] [estado_kairo]: Esperando cinco rangos y odometría
+[INFO] [1796513996.264851901] [gestor_episodios]: Episodio listo: /tmp/kairo_demo_dqn_AC3Kaa/escenario_actual.json
+{
+  "semilla": 4090,
+  "episodio": 9,
+  "robot_medido": {
+    "x": 0.7242931121011317,
+    "y": 0.2825615916132154,
+    "yaw_rad": 2.160129849495916
+  },
+  "meta": {
+    "x": -0.596,
+    "y": 0.738
+  },
+  "inicio_sim_ns": 27704000000
+}
+[estado-4] [INFO] [1796513997.031882844] [estado_kairo]: Publicando /estado_kairo: siete valores a 5 Hz
+[monitor_episodios-5] [INFO] [1796513997.056847882] [monitor_episodios]: Episodio activo: 300 pasos de 0,2 s desde sensores disponibles
+
+Recorrido terminado. Pulsa Enter para repetir el episodio 9, o Ctrl+C para cerrar.
+[monitor_episodios-5] [INFO] [1796514082.345918632] [monitor_episodios]: FIN: meta; resultado: /tmp/kairo_demo_dqn_AC3Kaa/evaluaciones/dqn/b5bacd57120540a0a8703814b8fc911d/resultado.json
+/mnt/c/ProyectoKairo/avance3/demostrar_wsl.sh: line 58: read: 0: read error: Input/output error

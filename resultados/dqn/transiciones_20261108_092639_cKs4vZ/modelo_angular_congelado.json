@@ -1,0 +1,115 @@
+{
+  "modelo_sha256": "9cb2950ddf1c65791329d717f40ef16522e029f22cb2f4bb1ff5d3538b86d4ef",
+  "modelo": "w_real_dot=(ganancia*w_orden-w_real)/tau, con retardo puro",
+  "estado": "candidato descriptivo; no integrado en entrenamiento",
+  "ensayos": [
+    {
+      "repeticion": 1,
+      "sentido": "cerrado_izquierda",
+      "ejecucion_id": "3ac70a808e7c4a7a944548e535191992",
+      "parametros": {
+        "tau_s": 0.4,
+        "retardo_s": 0.11,
+        "ganancia": 0.8522131964535515
+      },
+      "rmse_ajuste_rad": 0.005843519540598909,
+      "rmse_validacion_otras_repeticiones_rad": 0.21474526026493038,
+      "rmse_cinematica_ideal_rad": 0.7553606392714213,
+      "error_yaw_final_rad": -1.0349120621681183,
+      "error_pos_final_m": 0.015559451719572431
+    },
+    {
+      "repeticion": 1,
+      "sentido": "cerrado_derecha",
+      "ejecucion_id": "441538fc0a1a453c9bdd774c30cb047b",
+      "parametros": {
+        "tau_s": 0.78,
+        "retardo_s": 0.08,
+        "ganancia": 1.0738865836092133
+      },
+      "rmse_ajuste_rad": 0.011737474062060634,
+      "rmse_validacion_otras_repeticiones_rad": 0.08747929108211996,
+      "rmse_cinematica_ideal_rad": 0.7028013038837789,
+      "error_yaw_final_rad": 0.8361398048070614,
+      "error_pos_final_m": 0.11315119371633757
+    },
+    {
+      "repeticion": 2,
+      "sentido": "cerrado_izquierda",
+      "ejecucion_id": "6ce815189a7b48f9b150abc948531a54",
+      "parametros": {
+        "tau_s": 0.6,
+        "retardo_s": 0.23,
+        "ganancia": 0.9415152183067704
+      },
+      "rmse_ajuste_rad": 0.016477650491365976,
+      "rmse_validacion_otras_repeticiones_rad": 0.07092301595290108,
+      "rmse_cinematica_ideal_rad": 0.8939627109031453,
+      "error_yaw_final_rad": -1.1400257313308126,
+      "error_pos_final_m": 0.03213796316805957
+    },
+    {
+      "repeticion": 2,
+      "sentido": "cerrado_derecha",
+      "ejecucion_id": "afd1ac91e56942f99155e4fc3a006255",
+      "parametros": {
+        "tau_s": 0.4,
+        "retardo_s": 0.09,
+        "ganancia": 0.8136706402712114
+      },
+      "rmse_ajuste_rad": 0.005015049865725568,
+      "rmse_validacion_otras_repeticiones_rad": 0.12082932499999671,
+      "rmse_cinematica_ideal_rad": 0.8078263860619561,
+      "error_yaw_final_rad": 1.1184960998456488,
+      "error_pos_final_m": 0.12450544028942126
+    },
+    {
+      "repeticion": 3,
+      "sentido": "cerrado_izquierda",
+      "ejecucion_id": "75789a25b20b454ba3bca873dd064bd8",
+      "parametros": {
+        "tau_s": 1.24,
+        "retardo_s": 0.0,
+        "ganancia": 0.9347249653457833
+      },
+      "rmse_ajuste_rad": 0.011477027958362524,
+      "rmse_validacion_otras_repeticiones_rad": 0.25264498482182723,
+      "rmse_cinematica_ideal_rad": 1.0688948704210952,
+      "error_yaw_final_rad": -1.5059902242694287,
+      "error_pos_final_m": 0.04346912234839787
+    },
+    {
+      "repeticion": 3,
+      "sentido": "cerrado_derecha",
+      "ejecucion_id": "2296d4b3b49a4652bff04ea84d891a86",
+      "parametros": {
+        "tau_s": 0.67,
+        "retardo_s": 0.02,
+        "ganancia": 0.9656020173224615
+      },
+      "rmse_ajuste_rad": 0.01614784382750814,
+      "rmse_validacion_otras_repeticiones_rad": 0.04352342441966811,
+      "rmse_cinematica_ideal_rad": 0.6971735414292424,
+      "error_yaw_final_rad": 0.883020986158549,
+      "error_pos_final_m": 0.11471932222261058
+    }
+  ],
+  "ajuste_conjunto_por_sentido": {
+    "cerrado_izquierda": {
+      "tau_s": 0.53,
+      "retardo_s": 0.14,
+      "ganancia": 0.8356685078821786
+    },
+    "cerrado_derecha": {
+      "tau_s": 0.56,
+      "retardo_s": 0.07,
+      "ganancia": 0.9185980410248922
+    }
+  },
+  "limites": [
+    "Solo arranque desde reposo, v=0.05 y w=+/-1.2 durante 3 s.",
+    "Tres repeticiones por sentido; no representan todas las condiciones de navegaci\u00f3n.",
+    "Tau, ganancia y retardo no se identifican de forma \u00fanica con estas trazas.",
+    "No modela error lineal ni deriva completa de odometr\u00eda; no cambia la pol\u00edtica."
+  ]
+}

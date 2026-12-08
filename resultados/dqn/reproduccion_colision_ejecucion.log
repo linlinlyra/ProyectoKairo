@@ -1,0 +1,347 @@
+Reproducción: /mnt/c/ProyectoKairo/resultados/dqn/reproduccion_colision_20261108_152334_kL5pIj
+{
+  "repeticiones": [
+    {
+      "repeticion": 1,
+      "resultado": "meta",
+      "tiempo_s": 9.605,
+      "acciones_registradas": 49,
+      "acciones_por_indice": {
+        "2": 10,
+        "1": 19,
+        "3": 20
+      },
+      "intervalos_medidos": 48,
+      "intervalos_giro_opuesto": 10,
+      "inversiones_ordenadas": [
+        {
+          "tiempo_s": 2.58,
+          "orden_anterior": 0.5,
+          "orden_nueva": -0.5,
+          "respuesta_media_nueva": 0.6646005729823917
+        },
+        {
+          "tiempo_s": 5.178,
+          "orden_anterior": -0.5,
+          "orden_nueva": 0.5,
+          "respuesta_media_nueva": -0.4192693788522879
+        },
+        {
+          "tiempo_s": 6.579000000000001,
+          "orden_anterior": 0.5,
+          "orden_nueva": -0.5,
+          "respuesta_media_nueva": 0.37175358398841657
+        },
+        {
+          "tiempo_s": 7.5760000000000005,
+          "orden_anterior": -0.5,
+          "orden_nueva": 0.5,
+          "respuesta_media_nueva": -0.3827041434638667
+        },
+        {
+          "tiempo_s": 9.377,
+          "orden_anterior": 0.5,
+          "orden_nueva": -0.5,
+          "respuesta_media_nueva": 0.4010173617536726
+        }
+      ],
+      "ultimas_acciones": [
+        {
+          "tiempo_s": 8.578000000000001,
+          "fin_intervalo_s": 8.778,
+          "accion": 1,
+          "v_orden_m_s": 0.15,
+          "w_orden_rad_s": 0.5,
+          "v_real_media_m_s": 0.14338173375248167,
+          "w_real_media_rad_s": 0.4708490967012113,
+          "sentido_angular_opuesto": false,
+          "min_centro_m": 0.2919342670181358,
+          "bearing_min_rad": -1.8534884828689324,
+          "rango_frontal_estado_m": 0.5380114912986755
+        },
+        {
+          "tiempo_s": 8.787,
+          "fin_intervalo_s": 8.978,
+          "accion": 1,
+          "v_orden_m_s": 0.15,
+          "w_orden_rad_s": 0.5,
+          "v_real_media_m_s": 0.1452965174540985,
+          "w_real_media_rad_s": 0.500002337445351,
+          "sentido_angular_opuesto": false,
+          "min_centro_m": 0.3022578684922099,
+          "bearing_min_rad": -2.03631517229559,
+          "rango_frontal_estado_m": 0.5005419254302979
+        },
+        {
+          "tiempo_s": 8.978,
+          "fin_intervalo_s": 9.177999999999999,
+          "accion": 1,
+          "v_orden_m_s": 0.15,
+          "w_orden_rad_s": 0.5,
+          "v_real_media_m_s": 0.14537295286036714,
+          "w_real_media_rad_s": 0.5000030363964363,
+          "sentido_angular_opuesto": false,
+          "min_centro_m": 0.308616337283382,
+          "bearing_min_rad": 1.2831110038585758,
+          "rango_frontal_estado_m": 0.4937291741371155
+        },
+        {
+          "tiempo_s": 9.179,
+          "fin_intervalo_s": 9.377,
+          "accion": 1,
+          "v_orden_m_s": 0.15,
+          "w_orden_rad_s": 0.5,
+          "v_real_media_m_s": 0.14552659665544018,
+          "w_real_media_rad_s": 0.4996442510232354,
+          "sentido_angular_opuesto": false,
+          "min_centro_m": 0.2988207151953361,
+          "bearing_min_rad": 1.1400716023642323,
+          "rango_frontal_estado_m": 0.46395328640937805
+        },
+        {
+          "tiempo_s": 9.377,
+          "fin_intervalo_s": 9.541,
+          "accion": 3,
+          "v_orden_m_s": 0.15,
+          "w_orden_rad_s": -0.5,
+          "v_real_media_m_s": 0.19966247528534234,
+          "w_real_media_rad_s": 0.4010173617536726,
+          "sentido_angular_opuesto": true,
+          "min_centro_m": 0.28631794951356965,
+          "bearing_min_rad": 1.0516110550227462,
+          "rango_frontal_estado_m": 0.4585936665534973
+        }
+      ],
+      "min_centro_m": 0.18990699324187954,
+      "bearing_min_grados": 93.64717072195853,
+      "orden_cero_entre_acciones": false
+    },
+    {
+      "repeticion": 2,
+      "resultado": "meta",
+      "tiempo_s": 10.009,
+      "acciones_registradas": 50,
+      "acciones_por_indice": {
+        "2": 10,
+        "1": 18,
+        "3": 19,
+        "4": 3
+      },
+      "intervalos_medidos": 50,
+      "intervalos_giro_opuesto": 10,
+      "inversiones_ordenadas": [
+        {
+          "tiempo_s": 2.605,
+          "orden_anterior": 0.5,
+          "orden_nueva": -0.5,
+          "respuesta_media_nueva": 0.88202382485173
+        },
+        {
+          "tiempo_s": 5.809,
+          "orden_anterior": -0.5,
+          "orden_nueva": 0.5,
+          "respuesta_media_nueva": -0.42708250865999065
+        },
+        {
+          "tiempo_s": 7.204000000000001,
+          "orden_anterior": 0.5,
+          "orden_nueva": -0.5,
+          "respuesta_media_nueva": 0.3564896594416838
+        },
+        {
+          "tiempo_s": 8.402000000000001,
+          "orden_anterior": -0.5,
+          "orden_nueva": 0.5,
+          "respuesta_media_nueva": -0.391698780318922
+        }
+      ],
+      "ultimas_acciones": [
+        {
+          "tiempo_s": 9.003,
+          "fin_intervalo_s": 9.203,
+          "accion": 1,
+          "v_orden_m_s": 0.15,
+          "w_orden_rad_s": 0.5,
+          "v_real_media_m_s": 0.12062600237701022,
+          "w_real_media_rad_s": 0.15798895885223743,
+          "sentido_angular_opuesto": false,
+          "min_centro_m": 0.2985079439156918,
+          "bearing_min_rad": 1.6956394015225917,
+          "rango_frontal_estado_m": 0.5450035333633423
+        },
+        {
+          "tiempo_s": 9.206000000000001,
+          "fin_intervalo_s": 9.405000000000001,
+          "accion": 1,
+          "v_orden_m_s": 0.15,
+          "w_orden_rad_s": 0.5,
+          "v_real_media_m_s": 0.13066901312642093,
+          "w_real_media_rad_s": 0.3004684051343585,
+          "sentido_angular_opuesto": false,
+          "min_centro_m": 0.3010398323911754,
+          "bearing_min_rad": 1.642324040187647,
+          "rango_frontal_estado_m": 0.5093375444412231
+        },
+        {
+          "tiempo_s": 9.405000000000001,
+          "fin_intervalo_s": 9.603,
+          "accion": 1,
+          "v_orden_m_s": 0.15,
+          "w_orden_rad_s": 0.5,
+          "v_real_media_m_s": 0.14309042552305196,
+          "w_real_media_rad_s": 0.4735495543273099,
+          "sentido_angular_opuesto": false,
+          "min_centro_m": 0.3022670087105982,
+          "bearing_min_rad": 1.5715587751689322,
+          "rango_frontal_estado_m": 0.49068915843963623
+        },
+        {
+          "tiempo_s": 9.603,
+          "fin_intervalo_s": 9.802999999999999,
+          "accion": 1,
+          "v_orden_m_s": 0.15,
+          "w_orden_rad_s": 0.5,
+          "v_real_media_m_s": 0.14492453033954528,
+          "w_real_media_rad_s": 0.49928507752929013,
+          "sentido_angular_opuesto": false,
+          "min_centro_m": 0.30180042511119537,
+          "bearing_min_rad": 1.4830812013002703,
+          "rango_frontal_estado_m": 0.44361233711242676
+        },
+        {
+          "tiempo_s": 9.806000000000001,
+          "fin_intervalo_s": 9.968,
+          "accion": 1,
+          "v_orden_m_s": 0.15,
+          "w_orden_rad_s": 0.5,
+          "v_real_media_m_s": 0.14516363406989835,
+          "w_real_media_rad_s": 0.5000391491586856,
+          "sentido_angular_opuesto": false,
+          "min_centro_m": 0.2983503080473242,
+          "bearing_min_rad": 1.3768409192502553,
+          "rango_frontal_estado_m": 0.4483247697353363
+        }
+      ],
+      "min_centro_m": 0.1666827983112062,
+      "bearing_min_grados": 90.89821075281199,
+      "orden_cero_entre_acciones": false
+    },
+    {
+      "repeticion": 3,
+      "resultado": "meta",
+      "tiempo_s": 9.607000000000001,
+      "acciones_registradas": 48,
+      "acciones_por_indice": {
+        "2": 9,
+        "1": 21,
+        "3": 18
+      },
+      "intervalos_medidos": 48,
+      "intervalos_giro_opuesto": 10,
+      "inversiones_ordenadas": [
+        {
+          "tiempo_s": 3.0010000000000003,
+          "orden_anterior": 0.5,
+          "orden_nueva": -0.5,
+          "respuesta_media_nueva": 0.4330358915530308
+        },
+        {
+          "tiempo_s": 4.803,
+          "orden_anterior": -0.5,
+          "orden_nueva": 0.5,
+          "respuesta_media_nueva": -0.37407576151623323
+        },
+        {
+          "tiempo_s": 6.211,
+          "orden_anterior": 0.5,
+          "orden_nueva": -0.5,
+          "respuesta_media_nueva": 0.3668496710037663
+        },
+        {
+          "tiempo_s": 7.4,
+          "orden_anterior": -0.5,
+          "orden_nueva": 0.5,
+          "respuesta_media_nueva": -0.3690024112171477
+        },
+        {
+          "tiempo_s": 9.011000000000001,
+          "orden_anterior": 0.5,
+          "orden_nueva": -0.5,
+          "respuesta_media_nueva": 0.38372481968723277
+        }
+      ],
+      "ultimas_acciones": [
+        {
+          "tiempo_s": 8.600000000000001,
+          "fin_intervalo_s": 8.8,
+          "accion": 1,
+          "v_orden_m_s": 0.15,
+          "w_orden_rad_s": 0.5,
+          "v_real_media_m_s": 0.14526477806731933,
+          "w_real_media_rad_s": 0.49999944094934784,
+          "sentido_angular_opuesto": false,
+          "min_centro_m": 0.2855222677186672,
+          "bearing_min_rad": -2.0588711526711636,
+          "rango_frontal_estado_m": 0.5415937900543213
+        },
+        {
+          "tiempo_s": 8.801,
+          "fin_intervalo_s": 9.001,
+          "accion": 1,
+          "v_orden_m_s": 0.15,
+          "w_orden_rad_s": 0.5,
+          "v_real_media_m_s": 0.1522759876522074,
+          "w_real_media_rad_s": 0.4917412141774422,
+          "sentido_angular_opuesto": false,
+          "min_centro_m": 0.30102215126532583,
+          "bearing_min_rad": -2.236027971643931,
+          "rango_frontal_estado_m": 0.5136770009994507
+        },
+        {
+          "tiempo_s": 9.011000000000001,
+          "fin_intervalo_s": 9.200000000000001,
+          "accion": 3,
+          "v_orden_m_s": 0.15,
+          "w_orden_rad_s": -0.5,
+          "v_real_media_m_s": 0.19248616821085537,
+          "w_real_media_rad_s": 0.38372481968723277,
+          "sentido_angular_opuesto": true,
+          "min_centro_m": 0.3058537584194835,
+          "bearing_min_rad": 1.10113496200708,
+          "rango_frontal_estado_m": 0.5175739526748657
+        },
+        {
+          "tiempo_s": 9.200000000000001,
+          "fin_intervalo_s": 9.4,
+          "accion": 3,
+          "v_orden_m_s": 0.15,
+          "w_orden_rad_s": -0.5,
+          "v_real_media_m_s": 0.1972874097736997,
+          "w_real_media_rad_s": 0.15629162731309598,
+          "sentido_angular_opuesto": true,
+          "min_centro_m": 0.28640374779547517,
+          "bearing_min_rad": 0.9770582092063383,
+          "rango_frontal_estado_m": 0.46673715114593506
+        },
+        {
+          "tiempo_s": 9.413,
+          "fin_intervalo_s": 9.607000000000001,
+          "accion": 3,
+          "v_orden_m_s": 0.15,
+          "w_orden_rad_s": -0.5,
+          "v_real_media_m_s": 0.1828864053094417,
+          "w_real_media_rad_s": -0.06676438462123299,
+          "sentido_angular_opuesto": false,
+          "min_centro_m": 0.2642203984367355,
+          "bearing_min_rad": 0.9655746500234677,
+          "rango_frontal_estado_m": 0.4228966236114502
+        }
+      ],
+      "min_centro_m": 0.2363707439081767,
+      "bearing_min_grados": -92.75083773115124,
+      "orden_cero_entre_acciones": false
+    }
+  ],
+  "metodo_velocidad": "Desplazamiento/yaw real medio durante hasta 0.2 s tras cada orden; yaw desenvuelto e interpolaci\u00f3n lineal.",
+  "alcance": "Observaci\u00f3n descriptiva, no medida causal de frenado ni prueba formal de \u00e9xito."
+}

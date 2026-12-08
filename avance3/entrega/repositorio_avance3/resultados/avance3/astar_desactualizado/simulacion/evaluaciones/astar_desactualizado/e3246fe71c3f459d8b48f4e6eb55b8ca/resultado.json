@@ -1,0 +1,115 @@
+{
+  "fuente_pose_evaluacion": "Gazebo PosePublisher: Kairo en arena_2x2",
+  "filtro_retornos_aislados": true,
+  "semilla": 4090,
+  "episodio": 20,
+  "ejecucion_id": "e3246fe71c3f459d8b48f4e6eb55b8ca",
+  "metodo": "astar_desactualizado",
+  "resultado": "tiempo_agotado",
+  "episodio_valido": true,
+  "exito": false,
+  "colision": false,
+  "pasos": 300,
+  "tiempo_simulado_s": 60.0,
+  "tiempo_deteccion_s": 60.012,
+  "longitud_trayectoria_m": 0.022402105297294528,
+  "distancia_meta_m": 0.8793242597402509,
+  "min_centro_m": 0.220647809141868,
+  "min_scan_m": 0.22979502379894257,
+  "edad_scan_s": 0.028,
+  "muestras_evaluadas": 299,
+  "pasos_sin_registro": 2,
+  "inicio_preparacion_sim_ns": 562522000000,
+  "inicio_evaluacion_sim_ns": 562616000000,
+  "fecha_utc": "2026-12-05T15:23:30.920741+00:00",
+  "parada_solicitada": true,
+  "criterio_colision": "minimo de extremos de /scan completo respecto al centro < 0.13 m; no sensor de contacto",
+  "fuente_trayectoria": "/kairo/poses_mundo: Kairo en arena_2x2",
+  "decisiones_con_tiempo": 300,
+  "tiempo_decision_medio_ms": 0.009008666666666667,
+  "tiempo_decision_max_ms": 0.14100000000000001,
+  "configuracion": {
+    "semilla": 4090,
+    "episodio": 20,
+    "mundo": "arena_2x2",
+    "resolucion_m": 0.05,
+    "robot": {
+      "nombre": "Kairo",
+      "x": -0.036,
+      "y": -0.324,
+      "z": 0.1,
+      "yaw_rad": -0.51125
+    },
+    "meta": {
+      "x": -0.74,
+      "y": 0.232
+    },
+    "obstaculos": [
+      {
+        "nombre": "cilindro_01",
+        "x": 0.765,
+        "y": 0.869,
+        "z": 0.125
+      },
+      {
+        "nombre": "cilindro_02",
+        "x": -0.132,
+        "y": -0.599,
+        "z": 0.125
+      },
+      {
+        "nombre": "cilindro_03",
+        "x": 0.156,
+        "y": 0.813,
+        "z": 0.125
+      },
+      {
+        "nombre": "cilindro_04",
+        "x": 0.4,
+        "y": 0.336,
+        "z": 0.125
+      },
+      {
+        "nombre": "cilindro_05",
+        "x": 0.5,
+        "y": -0.79,
+        "z": 0.125
+      },
+      {
+        "nombre": "cilindro_06",
+        "x": -0.501,
+        "y": 0.012,
+        "z": 0.125
+      }
+    ],
+    "verificacion": "Conectividad aproximada en rejilla 0.05 m, obstaculos inflados",
+    "intentos": 1,
+    "estado": "listo",
+    "aplicado_en_gazebo": true,
+    "ejecucion_id": "e3246fe71c3f459d8b48f4e6eb55b8ca",
+    "fecha_utc": "2026-12-05T15:18:48.900030+00:00",
+    "odom_en_mundo": {
+      "frame_id": "odom",
+      "x": -0.7731696375760673,
+      "y": 0.43903803225329363,
+      "yaw_rad": -0.6363322954799653
+    },
+    "robot_medido": {
+      "x": -0.03611505316598384,
+      "y": -0.3239354479920953,
+      "yaw_rad": -0.5112500009265122
+    },
+    "odom_al_inicio": {
+      "x": 1.0461954439483094,
+      "y": -0.17565046262245224,
+      "yaw_rad": 0.1250822945534531
+    },
+    "velocidad_inicial": {
+      "v_m_s": 0.0,
+      "w_rad_s": 0.0
+    },
+    "inicio_sim_ns": 562522000000,
+    "publicar_desde_ns": 562522000000,
+    "sensores": "Sensores reiniciados; seed=42"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "episodios_historial": 1500,
+  "episodios_curva": 300,
+  "fuente": "resultados/dqn/entrenamiento_001",
+  "hash_historial": "6e216e779b82c4e826e7a6cef0fb94d8a020a6a0b3d36098d29a4c918d7bdbf0",
+  "hash_curva": "4a8c78c5b9ead045b93062ae783381fd13980ba8662674529a01969fda4a0011",
+  "pesos_seleccionados": "modelos/dqn/politica.npz",
+  "criterio": "Selección por validación; la evidencia de 300 episodios no afirma éxito en Gazebo."
+}

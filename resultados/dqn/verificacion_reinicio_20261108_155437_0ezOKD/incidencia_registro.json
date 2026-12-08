@@ -1,0 +1,7 @@
+{
+  "estado": "registro_insuficiente_para_auditoria",
+  "ensayos_completados": 6,
+  "motivo": "Cola de registro BEST_EFFORT de profundidad 5: algunas ventanas contienen menos de cuatro poses; no se emite aprobación del reinicio.",
+  "politica_y_gestor_modificados": false,
+  "repetir_con_cola_registro": 1000
+}

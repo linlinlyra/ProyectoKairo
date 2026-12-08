@@ -1,0 +1,43 @@
+[INFO] [launch]: All log files can be found below /home/lyralin/.ros/log/2026-11-09-15-50-11-269647-DESKTOP-7BR5VU3-538
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [gz-1]: process started with pid [574]
+[INFO] [parameter_bridge-2]: process started with pid [575]
+[INFO] [emulador_sensores-3]: process started with pid [576]
+[INFO] [estado-4]: process started with pid [577]
+[INFO] [monitor_episodios-5]: process started with pid [578]
+[INFO] [python-6]: process started with pid [579]
+[parameter_bridge-2] [INFO] [1794257412.025501784] [kairo_bridge]: Creating ROS->GZ service bridge [/world/arena_2x2/control (ros_gz_interfaces/srv/ControlWorld -> /)]
+[parameter_bridge-2] [INFO] [1794257412.057033645] [kairo_bridge]: Creating ROS->GZ service bridge [/world/arena_2x2/set_pose/blocking (ros_gz_interfaces/srv/SetEntityPose -> /)]
+[parameter_bridge-2] [INFO] [1794257413.060738423] [kairo_bridge]: Creating GZ->ROS Bridge: [/scan (gz.msgs.LaserScan) -> /scan (sensor_msgs/msg/LaserScan)] (Lazy 0)
+[parameter_bridge-2] [INFO] [1794257413.110211538] [kairo_bridge]: Creating GZ->ROS Bridge: [/odom (gz.msgs.Odometry) -> /odom (nav_msgs/msg/Odometry)] (Lazy 0)
+[parameter_bridge-2] [INFO] [1794257413.161615908] [kairo_bridge]: Creating ROS->GZ Bridge: [/cmd_vel (geometry_msgs/msg/Twist) -> /cmd_vel (gz.msgs.Twist)] (Lazy 0)
+[parameter_bridge-2] [INFO] [1794257413.183312584] [kairo_bridge]: Creating GZ->ROS Bridge: [/world/arena_2x2/clock (gz.msgs.Clock) -> /clock (rosgraph_msgs/msg/Clock)] (Lazy 0)
+[parameter_bridge-2] [INFO] [1794257413.199828550] [kairo_bridge]: Creating GZ->ROS Bridge: [/kairo/poses_mundo (gz.msgs.Pose_V) -> /kairo/poses_mundo (tf2_msgs/msg/TFMessage)] (Lazy 0)
+[parameter_bridge-2] [INFO] [1794257413.226522022] [kairo_bridge]: Creating ROS->GZ Bridge: [/model/Kairo/enable (std_msgs/msg/Bool) -> /model/Kairo/enable (gz.msgs.Boolean)] (Lazy 0)
+[gz-1] [1;33mWarning [Utils.cc:132][0m [/sdf/model[@name="turtlebot3_burger"]/link[@name="base_scan"]/sensor[@name="hls_lfcd_lds"]/gz_frame_id:/mnt/c/ProyectoKairo/modelos/kairo_burger_wsl/model.sdf:L133]: XML Element[gz_frame_id], child of element[sensor], not defined in SDF. Copying[gz_frame_id] as children of [sensor].
+[estado-4] [INFO] [1794257414.749812111] [estado_kairo]: Esperando escenario válido: [Errno 2] No such file or directory: '/mnt/c/ProyectoKairo/avance2/demos/demo_QARKfk/simulacion/escenario_actual.json'
+[estado-4] [INFO] [1794257414.806453968] [estado_kairo]: Estado a 5 Hz; escenario: /mnt/c/ProyectoKairo/avance2/demos/demo_QARKfk/simulacion/escenario_actual.json
+[emulador_sensores-3] [INFO] [1794257415.051603753] [emulador_sensores]: Cinco Range a 5 Hz; ángulos: +70, +35, 0, -35, -70 grados
+[gz-1] [1;33mWarning [Utils.cc:132][0m [/sdf/model[@name="turtlebot3_burger"]/link[@name="base_scan"]/sensor[@name="hls_lfcd_lds"]/gz_frame_id:/mnt/c/ProyectoKairo/modelos/kairo_burger_wsl/model.sdf:L133]: XML Element[gz_frame_id], child of element[sensor], not defined in SDF. Copying[gz_frame_id] as children of [sensor].
+[estado-4] [INFO] [1794257415.303262382] [estado_kairo]: Esperando escenario válido: Episodio en transición o con error
+[monitor_episodios-5] [INFO] [1794257415.415160266] [monitor_episodios]: Monitor listo; esperando episodios en /mnt/c/ProyectoKairo/avance2/demos/demo_QARKfk/simulacion/escenario_actual.json
+[parameter_bridge-2] [INFO] [1794257415.476895389] [kairo_bridge]: Passing message from ROS std_msgs/msg/Bool to Gazebo gz.msgs.Boolean (showing msg only once per type)
+[parameter_bridge-2] [INFO] [1794257415.478161918] [kairo_bridge]: Passing message from ROS geometry_msgs/msg/Twist to Gazebo gz.msgs.Twist (showing msg only once per type)
+[gz-1] [1;33mWarning [Utils.cc:132][0m [/sdf/model[@name="Kairo"]/link[@name="base_scan"]/sensor[@name="hls_lfcd_lds"]/gz_frame_id:<data-string>:L166]: XML Element[gz_frame_id], child of element[sensor], not defined in SDF. Copying[gz_frame_id] as children of [sensor].
+[gz-1] [1;33mWarning [Utils.cc:132][0m [/sdf/model[@name="Kairo"]/link[@name="base_scan"]/sensor[@name="hls_lfcd_lds"]/gz_frame_id:<data-string>:L166]: XML Element[gz_frame_id], child of element[sensor], not defined in SDF. Copying[gz_frame_id] as children of [sensor].
+[monitor_episodios-5] [INFO] [1794257422.943088813] [monitor_episodios]: Preparando evaluación: seed=4200, episodio=1001, método=difuso_demo
+[estado-4] [INFO] [1794257423.230790882] [estado_kairo]: Meta cargada: {'x': 0.7, 'y': 0.0}; origen odom: {'frame_id': 'odom', 'x': -0.701029303632725, 'y': 1.252334889925527e-11, 'yaw_rad': -4.1379392395605587e-10}
+[estado-4] [INFO] [1794257423.301930406] [estado_kairo]: Esperando cinco rangos y odometría
+[estado-4] [INFO] [1794257423.719667887] [estado_kairo]: Publicando /estado_kairo: siete valores a 5 Hz
+[monitor_episodios-5] [INFO] [1794257423.883649879] [monitor_episodios]: Episodio activo: 300 pasos de 0,2 s desde sensores disponibles
+[monitor_episodios-5] [INFO] [1794257467.192771087] [monitor_episodios]: FIN: meta; resultado: /mnt/c/ProyectoKairo/avance2/demos/demo_QARKfk/simulacion/evaluaciones/difuso_demo/4a7e3d3bdd784e42b6b52ef05b7ce835/resultado.json
+[INFO] [gz-1]: process has finished cleanly [pid 574]
+[estado-4] [INFO] [1794257584.379249129] [estado_kairo]: Reloj reiniciado; esperando entradas nuevas
+[estado-4] [INFO] [1794257584.493876443] [estado_kairo]: Esperando cinco rangos y odometría
+[estado-4] [INFO] [1794257594.000013679] [estado_kairo]: Publicando /estado_kairo: siete valores a 5 Hz
+[WARNING] [launch]: user interrupted with ctrl-c (SIGINT)
+[parameter_bridge-2] [INFO] [1794257668.464516615] [rclcpp]: signal_handler(signum=2)
+[ERROR] [parameter_bridge-2]: process has died [pid 575, exit code -11, cmd '/opt/ros/lyrical/lib/ros_gz_bridge/parameter_bridge /world/arena_2x2/control@ros_gz_interfaces/srv/ControlWorld /world/arena_2x2/set_pose/blocking@ros_gz_interfaces/srv/SetEntityPose --ros-args -r __node:=kairo_bridge --params-file /tmp/launch_params_4o23jm_o'].
+[INFO] [estado-4]: process has finished cleanly [pid 577]
+[INFO] [emulador_sensores-3]: process has finished cleanly [pid 576]
+[INFO] [monitor_episodios-5]: process has finished cleanly [pid 578]

@@ -1,0 +1,214 @@
+Ajuste con validación: /mnt/c/ProyectoKairo/resultados/dqn/continuacion_validada_20_20261108; total objetivo 20
+test_empate_conserva_anterior_y_mayor_numero_de_metas_gana (test_seleccion_gazebo.TestSeleccion.test_empate_conserva_anterior_y_mayor_numero_de_metas_gana) ... ok
+test_validacion_no_aprende_ni_repite_resultados_y_verifica_pesos (test_seleccion_gazebo.TestSeleccion.test_validacion_no_aprende_ni_repite_resultados_y_verifica_pesos) ... {"fase": "validacion", "checkpoint": 0, "episodio": 1, "semilla": 4070, "sha256_politica": "f9c65a838b9355cb1b26d7176027da262002b8c81ee8d1539dc4ca1425fde106", "ejecucion_id": "test_1", "resultado": "meta", "pasos": 1, "recompensa": 100.0, "tiempo_simulado_s": 0.2, "distancia_meta_m": 0.1, "min_centro_m": 0.5}
+{"fase": "validacion", "checkpoint": 0, "episodio": 2, "semilla": 4070, "sha256_politica": "f9c65a838b9355cb1b26d7176027da262002b8c81ee8d1539dc4ca1425fde106", "ejecucion_id": "test_2", "resultado": "meta", "pasos": 1, "recompensa": 100.0, "tiempo_simulado_s": 0.2, "distancia_meta_m": 0.1, "min_centro_m": 0.5}
+{"fase": "validacion", "checkpoint": 0, "episodio": 3, "semilla": 4070, "sha256_politica": "f9c65a838b9355cb1b26d7176027da262002b8c81ee8d1539dc4ca1425fde106", "ejecucion_id": "test_3", "resultado": "meta", "pasos": 1, "recompensa": 100.0, "tiempo_simulado_s": 0.2, "distancia_meta_m": 0.1, "min_centro_m": 0.5}
+ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 4.792s
+
+OK
+[INFO] [1794172103.382768210] [gestor_episodios]: Deteniendo Kairo y bloqueando el accionamiento
+[INFO] [1794172107.093142080] [gestor_episodios]: Episodio listo: /mnt/c/ProyectoKairo/resultados/dqn/continuacion_validada_20_20261108/episodios/escenario_actual.json
+{"fase": "entrenamiento", "episodio": 11, "semilla": 4100, "epsilon": 0.1902220260931544, "ejecucion_id": "93c28a4cedfd4763afe538c202eb2f5e", "resultado": "colision", "pasos": 50, "recompensa": -145.5040336830503, "loss_media": 1.4807837444543839, "pasos_acumulados": 1175, "actualizaciones": 1112}
+[INFO] [1794172140.852518309] [gestor_episodios]: Deteniendo Kairo y bloqueando el accionamiento
+[INFO] [1794172146.387716462] [gestor_episodios]: Episodio listo: /mnt/c/ProyectoKairo/resultados/dqn/continuacion_validada_20_20261108/episodios/escenario_actual.json
+{"fase": "entrenamiento", "episodio": 12, "semilla": 4100, "epsilon": 0.1892709159626886, "ejecucion_id": "5ef401484f8843748d98db41cb15fd62", "resultado": "colision", "pasos": 21, "recompensa": -141.14034990764748, "loss_media": 1.4809359652655465, "pasos_acumulados": 1196, "actualizaciones": 1133}
+[INFO] [1794172162.594493961] [gestor_episodios]: Deteniendo Kairo y bloqueando el accionamiento
+[INFO] [1794172166.646343631] [gestor_episodios]: Episodio listo: /mnt/c/ProyectoKairo/resultados/dqn/continuacion_validada_20_20261108/episodios/escenario_actual.json
+{"fase": "entrenamiento", "episodio": 13, "semilla": 4100, "epsilon": 0.18832456138287515, "ejecucion_id": "19f706aea0164a708807b592abf1d1d6", "resultado": "meta", "pasos": 23, "recompensa": 108.70256233604607, "loss_media": 1.8511627057324285, "pasos_acumulados": 1219, "actualizaciones": 1156}
+[INFO] [1794172180.895458505] [gestor_episodios]: Deteniendo Kairo y bloqueando el accionamiento
+[INFO] [1794172183.811727148] [gestor_episodios]: Episodio listo: /mnt/c/ProyectoKairo/resultados/dqn/continuacion_validada_20_20261108/episodios/escenario_actual.json
+{"fase": "entrenamiento", "episodio": 14, "semilla": 4100, "epsilon": 0.18738293857596078, "ejecucion_id": "8221bb894c004081a0b968054899bdcc", "resultado": "meta", "pasos": 34, "recompensa": 108.66376608123774, "loss_media": 1.481935382765882, "pasos_acumulados": 1253, "actualizaciones": 1190}
+[INFO] [1794172204.597585640] [gestor_episodios]: Deteniendo Kairo y bloqueando el accionamiento
+[INFO] [1794172207.908895772] [gestor_episodios]: Episodio listo: /mnt/c/ProyectoKairo/resultados/dqn/continuacion_validada_20_20261108/episodios/escenario_actual.json
+{"fase": "entrenamiento", "episodio": 15, "semilla": 4100, "epsilon": 0.18644602388308099, "ejecucion_id": "fdd6767b9b7a49b3b0299846b59929d1", "resultado": "colision", "pasos": 54, "recompensa": -133.65955097834495, "loss_media": 1.6941251804431279, "pasos_acumulados": 1307, "actualizaciones": 1244}
+[INFO] [1794172239.719338502] [gestor_episodios]: Deteniendo Kairo y bloqueando el accionamiento
+[INFO] [1794172242.610946169] [gestor_episodios]: Episodio listo: /mnt/c/ProyectoKairo/resultados/dqn/continuacion_validada_20_20261108/validacion_0015/escenarios/escenario_actual.json
+{"fase": "validacion", "checkpoint": 15, "episodio": 1, "semilla": 4070, "sha256_politica": "495474e324a62d9ba511f9ddf3f00b1b6cceaa778b954e0f6041ffd6ec18210c", "ejecucion_id": "d3ff69bf68b646d0872d9cce96aabb8d", "resultado": "tiempo_agotado", "pasos": 300, "recompensa": -2.812237833099962, "tiempo_simulado_s": 60.0, "distancia_meta_m": 0.2742595079671474, "min_centro_m": 0.5429907860796283}
+[INFO] [1794172417.127977198] [gestor_episodios]: Deteniendo Kairo y bloqueando el accionamiento
+[INFO] [1794172422.248933917] [gestor_episodios]: Episodio listo: /mnt/c/ProyectoKairo/resultados/dqn/continuacion_validada_20_20261108/validacion_0015/escenarios/escenario_actual.json
+{"fase": "validacion", "checkpoint": 15, "episodio": 2, "semilla": 4070, "sha256_politica": "495474e324a62d9ba511f9ddf3f00b1b6cceaa778b954e0f6041ffd6ec18210c", "ejecucion_id": "c8beae5b43274a93b928318b6b63d867", "resultado": "colision", "pasos": 41, "recompensa": -139.69391028282462, "tiempo_simulado_s": 8.200000000000001, "distancia_meta_m": 0.44816002360886004, "min_centro_m": 0.1241244323523107}
+[INFO] [1794172448.293000433] [gestor_episodios]: Deteniendo Kairo y bloqueando el accionamiento
+[INFO] [1794172452.778271979] [gestor_episodios]: Episodio listo: /mnt/c/ProyectoKairo/resultados/dqn/continuacion_validada_20_20261108/validacion_0015/escenarios/escenario_actual.json
+{"fase": "validacion", "checkpoint": 15, "episodio": 3, "semilla": 4070, "sha256_politica": "495474e324a62d9ba511f9ddf3f00b1b6cceaa778b954e0f6041ffd6ec18210c", "ejecucion_id": "2ee11d91c20f47048439de367287607c", "resultado": "colision", "pasos": 39, "recompensa": -140.03093117861727, "tiempo_simulado_s": 7.800000000000001, "distancia_meta_m": 0.5944856630146972, "min_centro_m": 0.11821433838056591}
+{"fase": "seleccion", "checkpoint": 15, "mejor_checkpoint": 0, "metas_mejor": 2}
+[INFO] [1794172476.450007944] [gestor_episodios]: Deteniendo Kairo y bloqueando el accionamiento
+[INFO] [1794172481.481115199] [gestor_episodios]: Episodio listo: /mnt/c/ProyectoKairo/resultados/dqn/continuacion_validada_20_20261108/episodios/escenario_actual.json
+{"fase": "entrenamiento", "episodio": 16, "semilla": 4100, "epsilon": 0.18551379376366559, "ejecucion_id": "31258aa4587c44ceb8532bd443bbb749", "resultado": "colision", "pasos": 10, "recompensa": -150.78671309328007, "loss_media": 2.97869226038456, "pasos_acumulados": 1317, "actualizaciones": 1254}
+[INFO] [1794172488.854867359] [gestor_episodios]: Deteniendo Kairo y bloqueando el accionamiento
+[INFO] [1794172494.957461465] [gestor_episodios]: Episodio listo: /mnt/c/ProyectoKairo/resultados/dqn/continuacion_validada_20_20261108/episodios/escenario_actual.json
+{"fase": "entrenamiento", "episodio": 17, "semilla": 4100, "epsilon": 0.18458622479484724, "ejecucion_id": "de3cbf8907ff44648087a038eae14c9b", "resultado": "colision", "pasos": 39, "recompensa": -148.21870133527383, "loss_media": 1.2916206480600896, "pasos_acumulados": 1356, "actualizaciones": 1293}
+[INFO] [1794172519.422954427] [gestor_episodios]: Deteniendo Kairo y bloqueando el accionamiento
+[INFO] [1794172522.704811150] [gestor_episodios]: Episodio listo: /mnt/c/ProyectoKairo/resultados/dqn/continuacion_validada_20_20261108/episodios/escenario_actual.json
+{"fase": "entrenamiento", "episodio": 18, "semilla": 4100, "epsilon": 0.183663293670873, "ejecucion_id": "b3d112f1301d46b9aa2f19f4cfa37995", "resultado": "colision", "pasos": 51, "recompensa": -147.36381251358242, "loss_media": 2.0068683811262544, "pasos_acumulados": 1407, "actualizaciones": 1344}
+[INFO] [1794172553.093560861] [gestor_episodios]: Deteniendo Kairo y bloqueando el accionamiento
+[INFO] [1794172557.410173114] [gestor_episodios]: Episodio listo: /mnt/c/ProyectoKairo/resultados/dqn/continuacion_validada_20_20261108/episodios/escenario_actual.json
+{"fase": "entrenamiento", "episodio": 19, "semilla": 4100, "epsilon": 0.18274497720251864, "ejecucion_id": "0ea3e46561cc42c89c0adb06d6f7d703", "resultado": "meta", "pasos": 38, "recompensa": 116.75873700864307, "loss_media": 2.268194664465754, "pasos_acumulados": 1445, "actualizaciones": 1382}
+[INFO] [1794172583.587695525] [gestor_episodios]: Deteniendo Kairo y bloqueando el accionamiento
+[INFO] [1794172587.294695153] [gestor_episodios]: Episodio listo: /mnt/c/ProyectoKairo/resultados/dqn/continuacion_validada_20_20261108/episodios/escenario_actual.json
+{"fase": "entrenamiento", "episodio": 20, "semilla": 4100, "epsilon": 0.18183125231650604, "ejecucion_id": "3b4196b9e42b46f488ee9c66541c8429", "resultado": "colision", "pasos": 48, "recompensa": -141.8908978719666, "loss_media": 2.2967314068228006, "pasos_acumulados": 1493, "actualizaciones": 1430}
+[INFO] [1794172617.464552083] [gestor_episodios]: Deteniendo Kairo y bloqueando el accionamiento
+[INFO] [1794172621.602874468] [gestor_episodios]: Episodio listo: /mnt/c/ProyectoKairo/resultados/dqn/continuacion_validada_20_20261108/validacion_0020/escenarios/escenario_actual.json
+{"fase": "validacion", "checkpoint": 20, "episodio": 1, "semilla": 4070, "sha256_politica": "89b682db851cbc900518a0c0914830125ce03d437c7d64318c827662936f98c9", "ejecucion_id": "7ffaf6b4334845fd8a6024cafb441df8", "resultado": "colision", "pasos": 43, "recompensa": -143.9049319601641, "tiempo_simulado_s": 8.6, "distancia_meta_m": 0.39185041386694375, "min_centro_m": 0.11026810807385133}
+[INFO] [1794172647.848268282] [gestor_episodios]: Deteniendo Kairo y bloqueando el accionamiento
+[INFO] [1794172650.705121853] [gestor_episodios]: Episodio listo: /mnt/c/ProyectoKairo/resultados/dqn/continuacion_validada_20_20261108/validacion_0020/escenarios/escenario_actual.json
+{"fase": "validacion", "checkpoint": 20, "episodio": 2, "semilla": 4070, "sha256_politica": "89b682db851cbc900518a0c0914830125ce03d437c7d64318c827662936f98c9", "ejecucion_id": "e6d1dec4a4f84657a475ec86f4437f4e", "resultado": "colision", "pasos": 43, "recompensa": -142.44923669578864, "tiempo_simulado_s": 8.6, "distancia_meta_m": 0.5602173143003655, "min_centro_m": 0.10867315415252306}
+[INFO] [1794172675.879296562] [gestor_episodios]: Deteniendo Kairo y bloqueando el accionamiento
+[INFO] [1794172678.814010069] [gestor_episodios]: Episodio listo: /mnt/c/ProyectoKairo/resultados/dqn/continuacion_validada_20_20261108/validacion_0020/escenarios/escenario_actual.json
+{"fase": "validacion", "checkpoint": 20, "episodio": 3, "semilla": 4070, "sha256_politica": "89b682db851cbc900518a0c0914830125ce03d437c7d64318c827662936f98c9", "ejecucion_id": "fc2446ec74e6493da333751ceeeab160", "resultado": "meta", "pasos": 48, "recompensa": 119.38859103731748, "tiempo_simulado_s": 9.600000000000001, "distancia_meta_m": 0.14229905307839907, "min_centro_m": 0.1691613744094259}
+{"fase": "seleccion", "checkpoint": 20, "mejor_checkpoint": 0, "metas_mejor": 2}
+{
+  "estado": "completo",
+  "episodios": 20,
+  "pasos": 1493,
+  "actualizaciones": 1430,
+  "validaciones": [
+    {
+      "episodio_entrenamiento": 0,
+      "semilla_validacion": 4070,
+      "episodios": 3,
+      "metas": 2,
+      "colisiones": 0,
+      "tiempos_agotados": 1,
+      "recompensa_media": 77.97072986721635,
+      "sha256_politica": "c21992cdc5ab3124eb135ade60e1f69f59c3e3b1c787179a3e1fa2d52e0fc128",
+      "sin_cambios_replay_pesos_rng": true
+    },
+    {
+      "episodio_entrenamiento": 5,
+      "semilla_validacion": 4070,
+      "episodios": 3,
+      "metas": 1,
+      "colisiones": 1,
+      "tiempos_agotados": 1,
+      "recompensa_media": -9.272207368986832,
+      "sha256_politica": "0b8b2732434265617d8a5c63f91d65d8fc9197318361649dc266987f010bfb60",
+      "sin_cambios_replay_pesos_rng": true
+    },
+    {
+      "episodio_entrenamiento": 10,
+      "semilla_validacion": 4070,
+      "episodios": 3,
+      "metas": 2,
+      "colisiones": 0,
+      "tiempos_agotados": 1,
+      "recompensa_media": 77.84288254640865,
+      "sha256_politica": "f41bc4f652fb93cfbd565292b9e2427fe3f922efd19ee1473c24c644926dbc35",
+      "sin_cambios_replay_pesos_rng": true
+    },
+    {
+      "episodio_entrenamiento": 15,
+      "semilla_validacion": 4070,
+      "episodios": 3,
+      "metas": 0,
+      "colisiones": 2,
+      "tiempos_agotados": 1,
+      "recompensa_media": -94.17902643151395,
+      "sha256_politica": "495474e324a62d9ba511f9ddf3f00b1b6cceaa778b954e0f6041ffd6ec18210c",
+      "sin_cambios_replay_pesos_rng": true
+    },
+    {
+      "episodio_entrenamiento": 20,
+      "semilla_validacion": 4070,
+      "episodios": 3,
+      "metas": 1,
+      "colisiones": 2,
+      "tiempos_agotados": 0,
+      "recompensa_media": -55.65519253954509,
+      "sha256_politica": "89b682db851cbc900518a0c0914830125ce03d437c7d64318c827662936f98c9",
+      "sin_cambios_replay_pesos_rng": true
+    }
+  ],
+  "checkpoint_seleccionado": 0,
+  "metas_validacion_mejor": 2,
+  "wall_s_esta_invocacion": 605.030134735,
+  "alcance": "Selecci\u00f3n por 3 escenarios de validaci\u00f3n; no es prueba formal ni publicaci\u00f3n de pesos."
+}
+{
+  "estado": "completo",
+  "episodios": 20,
+  "pasos": 1493,
+  "actualizaciones": 1430,
+  "validaciones": [
+    {
+      "episodio_entrenamiento": 0,
+      "semilla_validacion": 4070,
+      "episodios": 3,
+      "metas": 2,
+      "colisiones": 0,
+      "tiempos_agotados": 1,
+      "recompensa_media": 77.97072986721635,
+      "sha256_politica": "c21992cdc5ab3124eb135ade60e1f69f59c3e3b1c787179a3e1fa2d52e0fc128",
+      "sin_cambios_replay_pesos_rng": true
+    },
+    {
+      "episodio_entrenamiento": 5,
+      "semilla_validacion": 4070,
+      "episodios": 3,
+      "metas": 1,
+      "colisiones": 1,
+      "tiempos_agotados": 1,
+      "recompensa_media": -9.272207368986832,
+      "sha256_politica": "0b8b2732434265617d8a5c63f91d65d8fc9197318361649dc266987f010bfb60",
+      "sin_cambios_replay_pesos_rng": true
+    },
+    {
+      "episodio_entrenamiento": 10,
+      "semilla_validacion": 4070,
+      "episodios": 3,
+      "metas": 2,
+      "colisiones": 0,
+      "tiempos_agotados": 1,
+      "recompensa_media": 77.84288254640865,
+      "sha256_politica": "f41bc4f652fb93cfbd565292b9e2427fe3f922efd19ee1473c24c644926dbc35",
+      "sin_cambios_replay_pesos_rng": true
+    },
+    {
+      "episodio_entrenamiento": 15,
+      "semilla_validacion": 4070,
+      "episodios": 3,
+      "metas": 0,
+      "colisiones": 2,
+      "tiempos_agotados": 1,
+      "recompensa_media": -94.17902643151395,
+      "sha256_politica": "495474e324a62d9ba511f9ddf3f00b1b6cceaa778b954e0f6041ffd6ec18210c",
+      "sin_cambios_replay_pesos_rng": true
+    },
+    {
+      "episodio_entrenamiento": 20,
+      "semilla_validacion": 4070,
+      "episodios": 3,
+      "metas": 1,
+      "colisiones": 2,
+      "tiempos_agotados": 0,
+      "recompensa_media": -55.65519253954509,
+      "sha256_politica": "89b682db851cbc900518a0c0914830125ce03d437c7d64318c827662936f98c9",
+      "sin_cambios_replay_pesos_rng": true
+    }
+  ],
+  "checkpoint_seleccionado": 0,
+  "metas_validacion_mejor": 2,
+  "wall_s_esta_invocacion": 0.2537076280000292,
+  "alcance": "Selecci\u00f3n por 3 escenarios de validaci\u00f3n; no es prueba formal ni publicaci\u00f3n de pesos."
+}
+{
+  "entrenamiento_uuid_unicos": 20,
+  "validacion_uuid_unicos": 15,
+  "uuid_compartidos": 0,
+  "seleccion_y_pesos_coherentes": true,
+  "episodio_seleccionado": 0,
+  "metas_mejor": 2,
+  "cambio_maximo_por_tensor_mejor_vs_original": {
+    "w1": 0.0,
+    "b1": 0.0,
+    "w2": 0.0,
+    "b2": 0.0,
+    "w3": 0.0,
+    "b3": 0.0
+  },
+  "pesos_mejores_iguales_a_original": true,
+  "inicial_conservada": true,
+  "semilla_prueba_no_utilizada": 4090
+}

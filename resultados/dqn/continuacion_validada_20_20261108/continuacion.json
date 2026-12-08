@@ -1,0 +1,11 @@
+{
+  "origen": "C:\\ProyectoKairo\\resultados\\dqn\\ajuste_validado_20261108_134719_wtNBu0",
+  "episodios_heredados": 10,
+  "transiciones_heredadas": 1125,
+  "actualizaciones_heredadas": 1062,
+  "objetivo_acumulado": 20,
+  "episodios_adicionales": 10,
+  "checkpoint_origen_sha256": "751f9415e4ca1a2aac94d76882931ee826fac35c3075b308cf7ef6da8b216161",
+  "politica_publicada_sha256": "4b1b3e2db07906db96eb569c55494ff6543b539dcdeb7514a5ca3ceb7269cbfd",
+  "regla": "Restaurar redes, Adam, replay y RNG. Validar 15 y 20; solo más metas reemplaza al mejor. No publicar automáticamente."
+}

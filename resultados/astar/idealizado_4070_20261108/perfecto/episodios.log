@@ -1,0 +1,20 @@
+[INFO] [1794184069.980994998] [gestor_episodios]: Deteniendo Kairo y bloqueando el accionamiento
+[INFO] [1794184078.852684633] [gestor_episodios]: Episodio listo: /mnt/c/ProyectoKairo/resultados/astar/idealizado_4070_20261108/perfecto/simulacion/escenario_actual.json
+{"modo": "perfecto", "episodio": 1, "reloj_ns": 5785000000}
+{"modo": "perfecto", "episodio": 1, "reloj_ns": 10639000000}
+{"modo": "perfecto", "episodio": 1, "reloj_ns": 14923000000}
+{"modo": "perfecto", "episodio": 1, "reloj_ns": 19945000000}
+{"modo": "perfecto", "episodio": 1, "reloj_ns": 24672000000}
+{"modo": "perfecto", "episodio": 1, "reloj_ns": 29450000000}
+{"modo": "perfecto", "episodio": 1, "reloj_ns": 34514000000}
+{"modo": "perfecto", "episodio": 1, "reloj_ns": 39586000000}
+{"modo": "perfecto", "episodio": 1, "reloj_ns": 44035000000}
+{"modo": "perfecto", "episodio": 1, "reloj_ns": 49102000000}
+{"modo": "perfecto", "episodio": 1, "reloj_ns": 54277000000}
+{"modo": "perfecto", "episodio": 1, "reloj_ns": 59599000000}
+Traceback (most recent call last):
+  File "/mnt/c/ProyectoKairo/scripts/evaluar_astar.py", line 69, in <module>
+  File "/mnt/c/ProyectoKairo/scripts/evaluar_astar.py", line 46, in main
+    incident_path = root/f'incidencias_{mode}.jsonl'
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Timeout de MATLAB en el episodio; conservar como incidencia de infraestructura

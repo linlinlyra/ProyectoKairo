@@ -1,0 +1,4 @@
+episodio,gazebo_resultado,gym_resultado,gazebo_tiempo_s,gym_tiempo_s,gazebo_longitud_m,gym_longitud_m
+1,tiempo_agotado,meta,60.0,5.6000000000000005,4.303278449394752,0.7800000000000005
+2,meta,meta,8.015,7.0,1.1374889553909087,0.9900000000000007
+3,meta,meta,9.601,8.6,1.182137446529301,1.1500000000000008

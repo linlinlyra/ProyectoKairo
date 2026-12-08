@@ -1,0 +1,85 @@
+{
+  "semilla": 4200,
+  "episodio": 1002,
+  "mundo": "arena_2x2",
+  "resolucion_m": 0.05,
+  "robot": {
+    "nombre": "Kairo",
+    "x": -0.7,
+    "y": 0.0,
+    "z": 0.1,
+    "yaw_rad": 0.0
+  },
+  "meta": {
+    "x": 0.7,
+    "y": 0.0
+  },
+  "obstaculos": [
+    {
+      "nombre": "cilindro_01",
+      "x": 0,
+      "y": 0,
+      "z": 0.125
+    },
+    {
+      "nombre": "cilindro_02",
+      "x": 3.25,
+      "y": 3.0,
+      "z": 0.125
+    },
+    {
+      "nombre": "cilindro_03",
+      "x": 3.5,
+      "y": 3.0,
+      "z": 0.125
+    },
+    {
+      "nombre": "cilindro_04",
+      "x": 3.75,
+      "y": 3.0,
+      "z": 0.125
+    },
+    {
+      "nombre": "cilindro_05",
+      "x": 4.0,
+      "y": 3.0,
+      "z": 0.125
+    },
+    {
+      "nombre": "cilindro_06",
+      "x": 4.25,
+      "y": 3.0,
+      "z": 0.125
+    }
+  ],
+  "verificacion": "Caso canónico Avance 2; cilindros no usados retirados fuera de la arena",
+  "intentos": 2,
+  "caso": "obstaculo_frontal",
+  "estado": "listo",
+  "aplicado_en_gazebo": true,
+  "ejecucion_id": "440082e1f157464a91f2838fd1add554",
+  "fecha_utc": "2026-11-09T02:55:35.316664+00:00",
+  "odom_en_mundo": {
+    "frame_id": "odom",
+    "x": -1.9670572910139896,
+    "y": -0.06539876150324356,
+    "yaw_rad": 0.09122012364380234
+  },
+  "robot_medido": {
+    "x": -0.7004411070176025,
+    "y": 2.2910168506730273e-05,
+    "yaw_rad": -2.26361929338185e-06
+  },
+  "odom_al_inicio": {
+    "x": 1.2673095103184309,
+    "y": -0.050231043612037,
+    "yaw_rad": -0.09122238726309573
+  },
+  "velocidad_inicial": {
+    "v_m_s": 0.0,
+    "w_rad_s": 0.0
+  },
+  "inicio_sim_ns": 14113000000,
+  "publicar_desde_ns": 14113000000,
+  "sensores": "Sensores reiniciados; seed=42"
+}

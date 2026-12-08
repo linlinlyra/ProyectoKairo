@@ -1,0 +1,26 @@
+{
+  "casos": [
+    {
+      "yaw": -0.62919,
+      "min_centro_crudo_m": 0.12874577468431148,
+      "min_centro_validado_m": 0.16638073971926445,
+      "distancia_geometrica_pared_m": 0.16645388753031864,
+      "error_validado_m": 7.314781105419166e-05
+    },
+    {
+      "yaw": 0.0,
+      "min_centro_crudo_m": 0.1669759060962635,
+      "min_centro_validado_m": 0.1669759060962635,
+      "distancia_geometrica_pared_m": 0.16699999991759684,
+      "error_validado_m": 2.4093821333337484e-05
+    },
+    {
+      "yaw": 0.62919,
+      "min_centro_crudo_m": 0.1675010129815078,
+      "min_centro_validado_m": 0.1675010129815078,
+      "distancia_geometrica_pared_m": 0.16730278915051633,
+      "error_validado_m": 0.00019822383099146745
+    }
+  ],
+  "cumple_3mm": true
+}

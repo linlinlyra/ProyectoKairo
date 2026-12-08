@@ -1,0 +1,22 @@
+Lote: /mnt/c/ProyectoKairo/resultados/dqn/entorno_gazebo_20261108_104231_wbBbW9
+test_recompensa_y_prioridad_terminal (test_entorno_gazebo.TestContrato.test_recompensa_y_prioridad_terminal) ... ok
+test_warm_start_conserva_q_y_replay_nuevo (test_entorno_gazebo.TestContrato.test_warm_start_conserva_q_y_replay_nuevo) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 3.388s
+
+OK
+[INFO] [1794152573.998443599] [gestor_episodios]: Deteniendo Kairo y bloqueando el accionamiento
+[INFO] [1794152577.434411517] [gestor_episodios]: Episodio listo: /mnt/c/ProyectoKairo/resultados/dqn/entorno_gazebo_20261108_104231_wbBbW9/episodios/escenario_actual.json
+[INFO] [1794152581.446672433] [gestor_episodios]: Deteniendo Kairo y bloqueando el accionamiento
+[INFO] [1794152584.523686850] [gestor_episodios]: Episodio listo: /mnt/c/ProyectoKairo/resultados/dqn/entorno_gazebo_20261108_104231_wbBbW9/episodios/escenario_actual.json
+[INFO] [1794152586.872385743] [gestor_episodios]: Deteniendo Kairo y bloqueando el accionamiento
+[INFO] [1794152590.077706109] [gestor_episodios]: Episodio listo: /mnt/c/ProyectoKairo/resultados/dqn/entorno_gazebo_20261108_104231_wbBbW9/episodios/escenario_actual.json
+[INFO] [1794152592.526498628] [gestor_episodios]: Deteniendo Kairo y bloqueando el accionamiento
+[INFO] [1794152595.908049077] [gestor_episodios]: Episodio listo: /mnt/c/ProyectoKairo/resultados/dqn/entorno_gazebo_20261108_104231_wbBbW9/episodios/escenario_actual.json
+{
+  "resultado": "pruebas funcionales completas",
+  "pasos": 5,
+  "reinicios": 4,
+  "replay": 5
+}

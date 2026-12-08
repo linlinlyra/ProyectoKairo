@@ -1,0 +1,7 @@
+{
+  "descripcion": "Configuración del arranque de arena_2x2_wsl.sdf; no reubica entidades.",
+  "episodio": "inicio_wsl",
+  "mundo": "arena_2x2",
+  "meta": {"x": 0.0, "y": 0.0},
+  "odom_en_mundo": {"frame_id": "odom", "x": -0.75, "y": 0.0, "yaw_rad": 0.0}
+}

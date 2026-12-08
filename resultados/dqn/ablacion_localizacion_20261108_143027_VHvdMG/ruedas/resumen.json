@@ -1,0 +1,38 @@
+{
+  "semilla": 4070,
+  "sha256_politica": "4b1b3e2db07906db96eb569c55494ff6543b539dcdeb7514a5ca3ceb7269cbfd",
+  "gazebo": {
+    "episodios_validos": 0,
+    "episodios_solicitados": 3,
+    "muestra_completa": false,
+    "exitos": 0,
+    "colisiones": 0,
+    "tiempos_agotados": 0,
+    "tasa_exito": null,
+    "tiempo_medio_s": null,
+    "longitud_media_m": null,
+    "tiempo_medio_exitos_s": null,
+    "longitud_media_exitos_m": null,
+    "decisiones_con_tiempo": 0,
+    "tiempo_decision_medio_ms": null,
+    "tiempo_decision_max_ms": null,
+    "cumple_umbral_70_pct": null
+  },
+  "gym_tasa_exito": 1.0,
+  "brecha_exito_puntos_porcentuales": null,
+  "episodios": [],
+  "intentos_infraestructura": [
+    {
+      "episodio": 1,
+      "intento": 1,
+      "ejecucion_id": null,
+      "error": "Detén teleoperación/controladores antes de cambiar el episodio"
+    },
+    {
+      "episodio": 1,
+      "intento": 2,
+      "ejecucion_id": null,
+      "error": "Detén teleoperación/controladores antes de cambiar el episodio"
+    }
+  ]
+}

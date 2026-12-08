@@ -1,0 +1,676 @@
+{
+  "nombre": "kairo_difuso_v2",
+  "tipo": "mamdani",
+  "and": "min",
+  "or": "max",
+  "implicacion": "min",
+  "agregacion": "max",
+  "defuzzificacion": "centroid",
+  "muestras_salida": 1001,
+  "entradas": [
+    {
+      "nombre": "angulo",
+      "rango": [
+        -180,
+        180
+      ],
+      "membresias": [
+        {
+          "nombre": "Der_grande",
+          "tipo": "trapmf",
+          "parametros": [
+            -180,
+            -180,
+            -110,
+            -60
+          ]
+        },
+        {
+          "nombre": "Der",
+          "tipo": "trimf",
+          "parametros": [
+            -110,
+            -60,
+            0
+          ]
+        },
+        {
+          "nombre": "Frente",
+          "tipo": "trimf",
+          "parametros": [
+            -25,
+            0,
+            25
+          ]
+        },
+        {
+          "nombre": "Izq",
+          "tipo": "trimf",
+          "parametros": [
+            0,
+            60,
+            110
+          ]
+        },
+        {
+          "nombre": "Izq_grande",
+          "tipo": "trapmf",
+          "parametros": [
+            60,
+            110,
+            180,
+            180
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "frontal",
+      "rango": [
+        0,
+        2
+      ],
+      "membresias": [
+        {
+          "nombre": "Muy_cerca",
+          "tipo": "trapmf",
+          "parametros": [
+            0,
+            0,
+            0.18,
+            0.3
+          ]
+        },
+        {
+          "nombre": "Cerca",
+          "tipo": "trimf",
+          "parametros": [
+            0.2,
+            0.45,
+            0.75
+          ]
+        },
+        {
+          "nombre": "Lejos",
+          "tipo": "trapmf",
+          "parametros": [
+            0.5,
+            0.85,
+            2,
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "lado",
+      "rango": [
+        -2,
+        2
+      ],
+      "membresias": [
+        {
+          "nombre": "Der_libre",
+          "tipo": "trapmf",
+          "parametros": [
+            -2,
+            -2,
+            -0.22,
+            -0.06
+          ]
+        },
+        {
+          "nombre": "Similar",
+          "tipo": "trimf",
+          "parametros": [
+            -0.18,
+            0,
+            0.18
+          ]
+        },
+        {
+          "nombre": "Izq_libre",
+          "tipo": "trapmf",
+          "parametros": [
+            0.06,
+            0.22,
+            2,
+            2
+          ]
+        }
+      ]
+    }
+  ],
+  "salidas": [
+    {
+      "nombre": "omega",
+      "rango": [
+        -1.5,
+        1.5
+      ],
+      "membresias": [
+        {
+          "nombre": "Der_fuerte",
+          "tipo": "trapmf",
+          "parametros": [
+            -1.5,
+            -1.5,
+            -1.15,
+            -0.8
+          ]
+        },
+        {
+          "nombre": "Der_suave",
+          "tipo": "trimf",
+          "parametros": [
+            -1,
+            -0.55,
+            0
+          ]
+        },
+        {
+          "nombre": "Recto",
+          "tipo": "trimf",
+          "parametros": [
+            -0.1,
+            0,
+            0.1
+          ]
+        },
+        {
+          "nombre": "Izq_suave",
+          "tipo": "trimf",
+          "parametros": [
+            0,
+            0.55,
+            1
+          ]
+        },
+        {
+          "nombre": "Izq_fuerte",
+          "tipo": "trapmf",
+          "parametros": [
+            0.8,
+            1.15,
+            1.5,
+            1.5
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "velocidad",
+      "rango": [
+        0,
+        0.15
+      ],
+      "membresias": [
+        {
+          "nombre": "Minima",
+          "tipo": "trapmf",
+          "parametros": [
+            0,
+            0,
+            0.004,
+            0.012
+          ]
+        },
+        {
+          "nombre": "Lenta",
+          "tipo": "trimf",
+          "parametros": [
+            0.02,
+            0.045,
+            0.07
+          ]
+        },
+        {
+          "nombre": "Media",
+          "tipo": "trimf",
+          "parametros": [
+            0.04,
+            0.08,
+            0.12
+          ]
+        },
+        {
+          "nombre": "Rapida",
+          "tipo": "trapmf",
+          "parametros": [
+            0.1,
+            0.13,
+            0.15,
+            0.15
+          ]
+        }
+      ]
+    }
+  ],
+  "reglas": [
+    [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    [
+      1,
+      1,
+      2,
+      5,
+      1,
+      1,
+      1
+    ],
+    [
+      1,
+      1,
+      3,
+      5,
+      1,
+      1,
+      1
+    ],
+    [
+      1,
+      2,
+      1,
+      1,
+      2,
+      1,
+      1
+    ],
+    [
+      1,
+      2,
+      2,
+      1,
+      2,
+      1,
+      1
+    ],
+    [
+      1,
+      2,
+      3,
+      5,
+      2,
+      1,
+      1
+    ],
+    [
+      1,
+      3,
+      1,
+      1,
+      2,
+      1,
+      1
+    ],
+    [
+      1,
+      3,
+      2,
+      1,
+      2,
+      1,
+      1
+    ],
+    [
+      1,
+      3,
+      3,
+      1,
+      2,
+      1,
+      1
+    ],
+    [
+      2,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    [
+      2,
+      1,
+      2,
+      5,
+      1,
+      1,
+      1
+    ],
+    [
+      2,
+      1,
+      3,
+      5,
+      1,
+      1,
+      1
+    ],
+    [
+      2,
+      2,
+      1,
+      1,
+      2,
+      1,
+      1
+    ],
+    [
+      2,
+      2,
+      2,
+      2,
+      2,
+      1,
+      1
+    ],
+    [
+      2,
+      2,
+      3,
+      5,
+      2,
+      1,
+      1
+    ],
+    [
+      2,
+      3,
+      1,
+      2,
+      3,
+      1,
+      1
+    ],
+    [
+      2,
+      3,
+      2,
+      2,
+      3,
+      1,
+      1
+    ],
+    [
+      2,
+      3,
+      3,
+      2,
+      3,
+      1,
+      1
+    ],
+    [
+      3,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    [
+      3,
+      1,
+      2,
+      5,
+      1,
+      1,
+      1
+    ],
+    [
+      3,
+      1,
+      3,
+      5,
+      1,
+      1,
+      1
+    ],
+    [
+      3,
+      2,
+      1,
+      1,
+      2,
+      1,
+      1
+    ],
+    [
+      3,
+      2,
+      2,
+      3,
+      2,
+      1,
+      1
+    ],
+    [
+      3,
+      2,
+      3,
+      5,
+      2,
+      1,
+      1
+    ],
+    [
+      3,
+      3,
+      1,
+      3,
+      4,
+      1,
+      1
+    ],
+    [
+      3,
+      3,
+      2,
+      3,
+      4,
+      1,
+      1
+    ],
+    [
+      3,
+      3,
+      3,
+      3,
+      4,
+      1,
+      1
+    ],
+    [
+      4,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    [
+      4,
+      1,
+      2,
+      5,
+      1,
+      1,
+      1
+    ],
+    [
+      4,
+      1,
+      3,
+      5,
+      1,
+      1,
+      1
+    ],
+    [
+      4,
+      2,
+      1,
+      1,
+      2,
+      1,
+      1
+    ],
+    [
+      4,
+      2,
+      2,
+      4,
+      2,
+      1,
+      1
+    ],
+    [
+      4,
+      2,
+      3,
+      5,
+      2,
+      1,
+      1
+    ],
+    [
+      4,
+      3,
+      1,
+      4,
+      3,
+      1,
+      1
+    ],
+    [
+      4,
+      3,
+      2,
+      4,
+      3,
+      1,
+      1
+    ],
+    [
+      4,
+      3,
+      3,
+      4,
+      3,
+      1,
+      1
+    ],
+    [
+      5,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    [
+      5,
+      1,
+      2,
+      5,
+      1,
+      1,
+      1
+    ],
+    [
+      5,
+      1,
+      3,
+      5,
+      1,
+      1,
+      1
+    ],
+    [
+      5,
+      2,
+      1,
+      1,
+      2,
+      1,
+      1
+    ],
+    [
+      5,
+      2,
+      2,
+      5,
+      2,
+      1,
+      1
+    ],
+    [
+      5,
+      2,
+      3,
+      5,
+      2,
+      1,
+      1
+    ],
+    [
+      5,
+      3,
+      1,
+      5,
+      2,
+      1,
+      1
+    ],
+    [
+      5,
+      3,
+      2,
+      5,
+      2,
+      1,
+      1
+    ],
+    [
+      5,
+      3,
+      3,
+      5,
+      2,
+      1,
+      1
+    ]
+  ],
+  "supervisor_borde": true,
+  "redisenio": {
+    "motivo": "El caso con obst\u00e1culo frontal agot\u00f3 60 s con estancamiento en v1.",
+    "cambios_reglas": [
+      {
+        "regla": 2,
+        "omega_antes": 1,
+        "omega_despues": 5
+      },
+      {
+        "regla": 11,
+        "omega_antes": 1,
+        "omega_despues": 5
+      }
+    ],
+    "memoria": "Hasta 8 s de las mismas tres entradas y salida angular.",
+    "borde": "Tras oscilaci\u00f3n/estancamiento, fijar lado y seguir diferencia lateral hasta salida o 20 s.",
+    "usa_distancia_meta_para_decidir": false,
+    "supervisor_lee_pose_real_adicional": false
+  }
+}

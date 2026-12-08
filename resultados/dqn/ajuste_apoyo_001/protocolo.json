@@ -1,0 +1,7 @@
+{
+  "Parametro": "caster_back_link/collision/surface/friction/ode mu y mu2",
+  "Antes": "predeterminado del motor",
+  "Candidato": 0.0,
+  "Referencia": "movimientos_20261108_010025",
+  "Criterio": "Reducir al menos 20% el error angular absoluto final en ambos sentidos; no aumentar el error de posición final en más de 0.05 m. Si mejora, repetir y comprobar rectas."
+}

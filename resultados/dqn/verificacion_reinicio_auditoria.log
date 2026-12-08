@@ -1,0 +1,28 @@
+test_conserva_movimiento_real_y_cruce_de_pi (test_reinicio.ReposoTest.test_conserva_movimiento_real_y_cruce_de_pi) ... ok
+test_no_aprueba_ventana_corta_tras_teletransporte (test_reinicio.ReposoTest.test_no_aprueba_ventana_corta_tras_teletransporte) ... ok
+test_teletransporte_no_es_velocidad_residual (test_reinicio.ReposoTest.test_teletransporte_no_es_velocidad_residual) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.004s
+
+OK
+{
+  "cumplen": 6,
+  "acciones_iniciales_calculadas": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2
+  ],
+  "amplitud_primera_observacion_normalizada": [
+    0.0003449171781539917,
+    0.0012232065200805664,
+    0.0010886788368225098,
+    0.0003167688846588135,
+    0.0006252527236938477,
+    0.00022976088928677862,
+    0.00016018631000191963
+  ]
+}

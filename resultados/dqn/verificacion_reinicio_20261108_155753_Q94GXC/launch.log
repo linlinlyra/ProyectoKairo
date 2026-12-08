@@ -1,0 +1,123 @@
+[INFO] [launch]: All log files can be found below /home/lyralin/.ros/log/2026-11-08-15-57-56-365261-DESKTOP-7BR5VU3-466
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [gz-1]: process started with pid [505]
+[INFO] [parameter_bridge-2]: process started with pid [506]
+[INFO] [emulador_sensores-3]: process started with pid [507]
+[INFO] [estado-4]: process started with pid [508]
+[parameter_bridge-2] [INFO] [1794171477.100348727] [kairo_bridge]: Creating ROS->GZ service bridge [/world/arena_2x2/control (ros_gz_interfaces/srv/ControlWorld -> /)]
+[parameter_bridge-2] [INFO] [1794171477.131166207] [kairo_bridge]: Creating ROS->GZ service bridge [/world/arena_2x2/set_pose/blocking (ros_gz_interfaces/srv/SetEntityPose -> /)]
+[parameter_bridge-2] [INFO] [1794171478.105904873] [kairo_bridge]: Creating GZ->ROS Bridge: [/scan (gz.msgs.LaserScan) -> /scan (sensor_msgs/msg/LaserScan)] (Lazy 0)
+[parameter_bridge-2] [INFO] [1794171478.143187041] [kairo_bridge]: Creating GZ->ROS Bridge: [/odom (gz.msgs.Odometry) -> /odom (nav_msgs/msg/Odometry)] (Lazy 0)
+[parameter_bridge-2] [INFO] [1794171478.159510201] [kairo_bridge]: Creating ROS->GZ Bridge: [/cmd_vel (geometry_msgs/msg/Twist) -> /cmd_vel (gz.msgs.Twist)] (Lazy 0)
+[parameter_bridge-2] [INFO] [1794171478.174288603] [kairo_bridge]: Creating GZ->ROS Bridge: [/world/arena_2x2/clock (gz.msgs.Clock) -> /clock (rosgraph_msgs/msg/Clock)] (Lazy 0)
+[parameter_bridge-2] [INFO] [1794171478.187717705] [kairo_bridge]: Creating GZ->ROS Bridge: [/kairo/poses_mundo (gz.msgs.Pose_V) -> /kairo/poses_mundo (tf2_msgs/msg/TFMessage)] (Lazy 0)
+[parameter_bridge-2] [INFO] [1794171478.210147629] [kairo_bridge]: Creating ROS->GZ Bridge: [/model/Kairo/enable (std_msgs/msg/Bool) -> /model/Kairo/enable (gz.msgs.Boolean)] (Lazy 0)
+[gz-1] [1;33mWarning [Utils.cc:132][0m [/sdf/model[@name="turtlebot3_burger"]/link[@name="base_scan"]/sensor[@name="hls_lfcd_lds"]/gz_frame_id:/mnt/c/ProyectoKairo/modelos/kairo_burger_wsl/model.sdf:L133]: XML Element[gz_frame_id], child of element[sensor], not defined in SDF. Copying[gz_frame_id] as children of [sensor].
+[estado-4] [INFO] [1794171478.875802570] [estado_kairo]: Esperando escenario válido: [Errno 2] No such file or directory: '/mnt/c/ProyectoKairo/resultados/dqn/verificacion_reinicio_20261108_155753_Q94GXC/simulacion/escenario_actual.json'
+[estado-4] [INFO] [1794171478.906561156] [estado_kairo]: Estado a 5 Hz; escenario: /mnt/c/ProyectoKairo/resultados/dqn/verificacion_reinicio_20261108_155753_Q94GXC/simulacion/escenario_actual.json
+[emulador_sensores-3] [INFO] [1794171479.076502197] [emulador_sensores]: Cinco Range a 5 Hz; ángulos: +70, +35, 0, -35, -70 grados
+[parameter_bridge-2] [INFO] [1794171479.690637296] [kairo_bridge]: Passing message from ROS std_msgs/msg/Bool to Gazebo gz.msgs.Boolean (showing msg only once per type)
+[parameter_bridge-2] [INFO] [1794171479.691964005] [kairo_bridge]: Passing message from ROS geometry_msgs/msg/Twist to Gazebo gz.msgs.Twist (showing msg only once per type)
+[estado-4] [INFO] [1794171480.550034480] [estado_kairo]: Esperando escenario válido: Episodio en transición o con error
+[gz-1] [1;33mWarning [Utils.cc:132][0m [/sdf/model[@name="turtlebot3_burger"]/link[@name="base_scan"]/sensor[@name="hls_lfcd_lds"]/gz_frame_id:/mnt/c/ProyectoKairo/modelos/kairo_burger_wsl/model.sdf:L133]: XML Element[gz_frame_id], child of element[sensor], not defined in SDF. Copying[gz_frame_id] as children of [sensor].
+[estado-4] [INFO] [1794171489.800252932] [estado_kairo]: Meta cargada: {'x': 0.7, 'y': 0.7}; origen odom: {'frame_id': 'odom', 'x': -0.00018780684436001121, 'y': -1.760059967311167e-11, 'yaw_rad': -6.655591402037178e-09}
+[estado-4] [INFO] [1794171489.874583722] [estado_kairo]: Esperando cinco rangos y odometría
+[estado-4] [INFO] [1794171490.345878581] [estado_kairo]: Publicando /estado_kairo: siete valores a 5 Hz
+[estado-4] [INFO] [1794171496.138026469] [estado_kairo]: Esperando escenario válido: Episodio en transición o con error
+[estado-4] [INFO] [1794171499.455668714] [estado_kairo]: Meta cargada: {'x': 0.743, 'y': 0.789}; origen odom: {'frame_id': 'odom', 'x': -0.4219980136635807, 'y': 0.39209569241018677, 'yaw_rad': -1.5915500005642536}
+[estado-4] [INFO] [1794171499.532969580] [estado_kairo]: Esperando cinco rangos y odometría
+[estado-4] [INFO] [1794171499.952892676] [estado_kairo]: Publicando /estado_kairo: siete valores a 5 Hz
+[estado-4] [INFO] [1794171502.355673780] [estado_kairo]: Esperando escenario válido: Episodio en transición o con error
+[estado-4] [INFO] [1794171506.252238451] [estado_kairo]: Meta cargada: {'x': 0.7, 'y': 0.7}; origen odom: {'frame_id': 'odom', 'x': -0.0002548956623401721, 'y': 7.591380171749243e-11, 'yaw_rad': -9.767529305061834e-10}
+[estado-4] [INFO] [1794171506.377237267] [estado_kairo]: Esperando cinco rangos y odometría
+[estado-4] [INFO] [1794171506.472905081] [estado_kairo]: Publicando /estado_kairo: siete valores a 5 Hz
+[estado-4] [INFO] [1794171511.650955728] [estado_kairo]: Esperando escenario válido: Episodio en transición o con error
+[estado-4] [INFO] [1794171518.072445010] [estado_kairo]: Meta cargada: {'x': 0.743, 'y': 0.789}; origen odom: {'frame_id': 'odom', 'x': -0.36641642094401466, 'y': 0.4305385789201112, 'yaw_rad': 2.7704391835408786}
+[estado-4] [INFO] [1794171518.141139024] [estado_kairo]: Esperando cinco rangos y odometría
+[estado-4] [INFO] [1794171518.541666529] [estado_kairo]: Publicando /estado_kairo: siete valores a 5 Hz
+[estado-4] [INFO] [1794171520.612205844] [estado_kairo]: Esperando escenario válido: Episodio en transición o con error
+[estado-4] [INFO] [1794171523.835289485] [estado_kairo]: Meta cargada: {'x': 0.7, 'y': 0.7}; origen odom: {'frame_id': 'odom', 'x': -0.03973801900023677, 'y': 0.054810501820081806, 'yaw_rad': -1.9211999199148555}
+[estado-4] [INFO] [1794171523.896383872] [estado_kairo]: Esperando cinco rangos y odometría
+[estado-4] [INFO] [1794171524.047764327] [estado_kairo]: Publicando /estado_kairo: siete valores a 5 Hz
+[estado-4] [INFO] [1794171528.970340156] [estado_kairo]: Esperando escenario válido: Episodio en transición o con error
+[estado-4] [INFO] [1794171541.353250668] [estado_kairo]: Meta cargada: {'x': 0.743, 'y': 0.789}; origen odom: {'frame_id': 'odom', 'x': -0.5306400792996008, 'y': 0.4726835647593754, 'yaw_rad': -1.5975500024549598}
+[estado-4] [INFO] [1794171541.427491779] [estado_kairo]: Esperando cinco rangos y odometría
+[estado-4] [INFO] [1794171541.829012549] [estado_kairo]: Publicando /estado_kairo: siete valores a 5 Hz
+[estado-4] [INFO] [1794171543.883115619] [estado_kairo]: Esperando escenario válido: Episodio en transición o con error
+[estado-4] [INFO] [1794171546.985188832] [estado_kairo]: Meta cargada: {'x': 0.7, 'y': 0.7}; origen odom: {'frame_id': 'odom', 'x': -0.07846218059858977, 'y': -0.11029105164213686, 'yaw_rad': -0.006000021069353148}
+[estado-4] [INFO] [1794171547.058082978] [estado_kairo]: Esperando cinco rangos y odometría
+[estado-4] [INFO] [1794171547.203028710] [estado_kairo]: Publicando /estado_kairo: siete valores a 5 Hz
+[estado-4] [INFO] [1794171551.110472858] [estado_kairo]: Esperando escenario válido: Episodio en transición o con error
+[estado-4] [INFO] [1794171553.994202207] [estado_kairo]: Meta cargada: {'x': 0.743, 'y': 0.789}; origen odom: {'frame_id': 'odom', 'x': -0.5306410962693171, 'y': 0.47263482689792263, 'yaw_rad': -1.5975500016028514}
+[estado-4] [INFO] [1794171554.069925300] [estado_kairo]: Esperando cinco rangos y odometría
+[estado-4] [INFO] [1794171554.417190230] [estado_kairo]: Publicando /estado_kairo: siete valores a 5 Hz
+[estado-4] [INFO] [1794171556.615583491] [estado_kairo]: Esperando escenario válido: Episodio en transición o con error
+[estado-4] [INFO] [1794171559.430870596] [estado_kairo]: Meta cargada: {'x': 0.7, 'y': 0.7}; origen odom: {'frame_id': 'odom', 'x': -0.07820323739695492, 'y': -0.1102910530782483, 'yaw_rad': -0.006000000929824827}
+[estado-4] [INFO] [1794171559.490122861] [estado_kairo]: Esperando cinco rangos y odometría
+[estado-4] [INFO] [1794171559.650008568] [estado_kairo]: Publicando /estado_kairo: siete valores a 5 Hz
+[estado-4] [INFO] [1794171563.646878971] [estado_kairo]: Esperando escenario válido: [Errno 2] No such file or directory: '/mnt/c/ProyectoKairo/resultados/dqn/verificacion_reinicio_20261108_155753_Q94GXC/simulacion/escenario_actual.json'
+[estado-4] [INFO] [1794171563.733262841] [estado_kairo]: Esperando escenario válido: Episodio en transición o con error
+[estado-4] [INFO] [1794171570.651178145] [estado_kairo]: Meta cargada: {'x': 0.743, 'y': 0.789}; origen odom: {'frame_id': 'odom', 'x': -0.24867574445725216, 'y': 0.4984470883307144, 'yaw_rad': 2.7140767832530375}
+[estado-4] [INFO] [1794171570.741954409] [estado_kairo]: Esperando cinco rangos y odometría
+[estado-4] [INFO] [1794171570.846732055] [estado_kairo]: Publicando /estado_kairo: siete valores a 5 Hz
+[estado-4] [INFO] [1794171573.263048463] [estado_kairo]: Esperando escenario válido: Episodio en transición o con error
+[estado-4] [INFO] [1794171576.522787003] [estado_kairo]: Meta cargada: {'x': 0.7, 'y': 0.7}; origen odom: {'frame_id': 'odom', 'x': -0.11035617917976984, 'y': 0.17150262408557027, 'yaw_rad': -1.9776000024824185}
+[estado-4] [INFO] [1794171576.594542723] [estado_kairo]: Esperando cinco rangos y odometría
+[estado-4] [INFO] [1794171577.150781205] [estado_kairo]: Publicando /estado_kairo: siete valores a 5 Hz
+[estado-4] [INFO] [1794171582.625873662] [estado_kairo]: Esperando escenario válido: Episodio en transición o con error
+[estado-4] [INFO] [1794171599.320359416] [estado_kairo]: Meta cargada: {'x': 0.743, 'y': 0.789}; origen odom: {'frame_id': 'odom', 'x': -0.6351667813372078, 'y': 0.5598028578960135, 'yaw_rad': -1.6503499962442394}
+[estado-4] [INFO] [1794171599.397407630] [estado_kairo]: Esperando cinco rangos y odometría
+[estado-4] [INFO] [1794171599.497595984] [estado_kairo]: Publicando /estado_kairo: siete valores a 5 Hz
+[WARNING] [launch]: user interrupted with ctrl-c (SIGINT)
+[INFO] [estado-4]: sending signal 'SIGINT' to process[estado-4]
+[INFO] [emulador_sensores-3]: sending signal 'SIGINT' to process[emulador_sensores-3]
+[INFO] [parameter_bridge-2]: sending signal 'SIGINT' to process[parameter_bridge-2]
+[INFO] [gz-1]: sending signal 'SIGINT' to process[gz-1]
+[parameter_bridge-2] [INFO] [1794171602.122458616] [rclcpp]: signal_handler(signum=2)
+[emulador_sensores-3] Traceback (most recent call last):
+[estado-4] Traceback (most recent call last):
+[emulador_sensores-3]   File "/home/lyralin/kairo_ws/install/kairo_control/lib/kairo_control/emulador_sensores", line 33, in <module>
+[emulador_sensores-3]     sys.exit(load_entry_point('kairo-control==0.1.0', 'console_scripts', 'emulador_sensores')())
+[emulador_sensores-3]              ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+[emulador_sensores-3]   File "/mnt/c/ProyectoKairo/ros2_ws/src/kairo_control/kairo_control/emulador_sensores.py", line 129, in main
+[emulador_sensores-3]     node.destroy_node()
+[emulador_sensores-3]     ~~~~~~~~~~~~~~~~~^^
+[emulador_sensores-3]   File "/opt/ros/lyrical/lib/python3.14/site-packages/rclpy/node.py", line 2704, in destroy_node
+[emulador_sensores-3]     self.destroy_subscription(self._subscriptions[0])
+[emulador_sensores-3]     ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+[emulador_sensores-3]   File "/opt/ros/lyrical/lib/python3.14/site-packages/rclpy/node.py", line 2620, in destroy_subscription
+[emulador_sensores-3]     subscription.destroy()
+[emulador_sensores-3]     ~~~~~~~~~~~~~~~~~~~~^^
+[emulador_sensores-3]   File "/opt/ros/lyrical/lib/python3.14/site-packages/rclpy/subscription.py", line 160, in destroy
+[emulador_sensores-3]     self._destroy()
+[emulador_sensores-3]     ~~~~~~~~~~~~~^^
+[emulador_sensores-3]   File "/opt/ros/lyrical/lib/python3.14/site-packages/rclpy/subscription.py", line 345, in _destroy
+[emulador_sensores-3]     super()._destroy()
+[emulador_sensores-3]     ~~~~~~~~~~~~~~~~^^
+[emulador_sensores-3]   File "/opt/ros/lyrical/lib/python3.14/site-packages/rclpy/subscription.py", line 163, in _destroy
+[emulador_sensores-3]     self.handle.destroy_when_not_in_use()
+[emulador_sensores-3]     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+[emulador_sensores-3] KeyboardInterrupt
+[estado-4]   File "/home/lyralin/kairo_ws/install/kairo_control/lib/kairo_control/estado", line 33, in <module>
+[estado-4]     sys.exit(load_entry_point('kairo-control==0.1.0', 'console_scripts', 'estado')())
+[estado-4]              ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+[estado-4]   File "/mnt/c/ProyectoKairo/ros2_ws/src/kairo_control/kairo_control/estado.py", line 252, in main
+[estado-4]     node.destroy_node()
+[estado-4]     ~~~~~~~~~~~~~~~~~^^
+[estado-4]   File "/opt/ros/lyrical/lib/python3.14/site-packages/rclpy/node.py", line 2708, in destroy_node
+[estado-4]     self.destroy_service(self._services[0])
+[estado-4]     ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+[estado-4]   File "/opt/ros/lyrical/lib/python3.14/site-packages/rclpy/node.py", line 2642, in destroy_service
+[estado-4]     service.destroy()
+[estado-4]     ~~~~~~~~~~~~~~~^^
+[estado-4]   File "/opt/ros/lyrical/lib/python3.14/site-packages/rclpy/service.py", line 129, in destroy
+[estado-4]     self._destroy()
+[estado-4]     ~~~~~~~~~~~~~^^
+[estado-4]   File "/opt/ros/lyrical/lib/python3.14/site-packages/rclpy/service.py", line 132, in _destroy
+[estado-4]     self.handle.destroy_when_not_in_use()
+[estado-4]     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+[estado-4] KeyboardInterrupt
+[ERROR] [parameter_bridge-2]: process has died [pid 506, exit code -11, cmd '/opt/ros/lyrical/lib/ros_gz_bridge/parameter_bridge /world/arena_2x2/control@ros_gz_interfaces/srv/ControlWorld /world/arena_2x2/set_pose/blocking@ros_gz_interfaces/srv/SetEntityPose --ros-args -r __node:=kairo_bridge --params-file /tmp/launch_params_9b897z5c'].
+[ERROR] [estado-4]: process has died [pid 508, exit code -2, cmd '/home/lyralin/kairo_ws/install/kairo_control/lib/kairo_control/estado --ros-args --params-file /tmp/launch_params_c4wv3r7m'].
+[ERROR] [emulador_sensores-3]: process has died [pid 507, exit code -2, cmd '/home/lyralin/kairo_ws/install/kairo_control/lib/kairo_control/emulador_sensores --ros-args --params-file /tmp/launch_params_hw09hh30'].
+[INFO] [gz-1]: process has finished cleanly [pid 505]

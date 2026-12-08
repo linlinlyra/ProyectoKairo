@@ -1,0 +1,45 @@
+Starting >>> kairo_control
+Finished <<< kairo_control [3.72s]
+
+Summary: 1 package finished [4.28s]
+[INFO] [1794115663.387762894] [gestor_episodios]: Deteniendo Kairo y bloqueando el accionamiento
+[INFO] [1794115672.622948455] [gestor_episodios]: Episodio listo: /mnt/c/ProyectoKairo/resultados/dqn/telemetria_20261108_002737/simulacion/escenario_actual.json
+{
+  "resultado": "meta",
+  "pasos": 57,
+  "tiempo_simulado_s": 11.406,
+  "longitud_trayectoria_m": 1.3092167452657246,
+  "decisiones_con_tiempo": 55,
+  "tiempo_decision_medio_ms": 0.8301627090907779
+}
+{
+  "registros_por_tipo": {
+    "mundo": 1545,
+    "odom": 656,
+    "scan": 66,
+    "estado": 58,
+    "decision": 55
+  },
+  "decisiones": 55,
+  "decisiones_emparejadas": 55,
+  "edad_observacion_s": {
+    "n": 55,
+    "media": 0.6073272727272729,
+    "p95": 0.6003000000000001,
+    "max": 0.802
+  },
+  "error_odom_pos_m": {
+    "n": 37,
+    "media": 0.053294478480537526,
+    "p95": 0.1197816918969094,
+    "max": 0.13102381398759533
+  },
+  "error_absoluto_scan_pose_real_m": {
+    "n": 42,
+    "media": 0.003581455179847156,
+    "p95": 0.031208035568103223,
+    "max": 0.03888214862786854
+  },
+  "alcance": "Un episodio diagn\u00f3stico; no mide tasa de \u00e9xito. Pose real solo para an\u00e1lisis."
+}
+Telemetría: /mnt/c/ProyectoKairo/resultados/dqn/telemetria_20261108_002737

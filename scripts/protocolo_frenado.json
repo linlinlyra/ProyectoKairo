@@ -1,0 +1,13 @@
+{
+  "nota": "v=0.05 constante; w=0 es una orden diagnóstica, no una nueva acción del DQN.",
+  "ensayos": [
+    {"nombre":"frenado_izquierda_0p8","modo":"frenado","sentido":"izquierda","permanencia_s":0.8,"segmentos":[{"duracion_s":0.8,"v":0.05,"w":1.2},{"duracion_s":2.0,"v":0.05,"w":0.0}]},
+    {"nombre":"frenado_derecha_0p8","modo":"frenado","sentido":"derecha","permanencia_s":0.8,"segmentos":[{"duracion_s":0.8,"v":0.05,"w":-1.2},{"duracion_s":2.0,"v":0.05,"w":0.0}]},
+    {"nombre":"inversion_izquierda_0p8","modo":"inversion","sentido":"izquierda","permanencia_s":0.8,"segmentos":[{"duracion_s":0.8,"v":0.05,"w":1.2},{"duracion_s":2.0,"v":0.05,"w":-1.2}]},
+    {"nombre":"inversion_derecha_0p8","modo":"inversion","sentido":"derecha","permanencia_s":0.8,"segmentos":[{"duracion_s":0.8,"v":0.05,"w":-1.2},{"duracion_s":2.0,"v":0.05,"w":1.2}]},
+    {"nombre":"frenado_izquierda_2p0","modo":"frenado","sentido":"izquierda","permanencia_s":2.0,"segmentos":[{"duracion_s":2.0,"v":0.05,"w":1.2},{"duracion_s":2.0,"v":0.05,"w":0.0}]},
+    {"nombre":"frenado_derecha_2p0","modo":"frenado","sentido":"derecha","permanencia_s":2.0,"segmentos":[{"duracion_s":2.0,"v":0.05,"w":-1.2},{"duracion_s":2.0,"v":0.05,"w":0.0}]},
+    {"nombre":"inversion_izquierda_2p0","modo":"inversion","sentido":"izquierda","permanencia_s":2.0,"segmentos":[{"duracion_s":2.0,"v":0.05,"w":1.2},{"duracion_s":2.0,"v":0.05,"w":-1.2}]},
+    {"nombre":"inversion_derecha_2p0","modo":"inversion","sentido":"derecha","permanencia_s":2.0,"segmentos":[{"duracion_s":2.0,"v":0.05,"w":-1.2},{"duracion_s":2.0,"v":0.05,"w":1.2}]}
+  ]
+}

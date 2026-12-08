@@ -1,0 +1,32 @@
+[
+  {
+    "secuencia": 1,
+    "nombre": "nueva_izquierda",
+    "acciones": [
+      0,
+      2,
+      4,
+      0,
+      1,
+      3
+    ],
+    "muestras": 51,
+    "ejecucion_id": "c1513ef585104af78ced26253b1cac08",
+    "ultimo_tiempo_s": 3.9920000000000004
+  },
+  {
+    "secuencia": 2,
+    "nombre": "nueva_derecha",
+    "acciones": [
+      0,
+      4,
+      2,
+      0,
+      3,
+      1
+    ],
+    "muestras": 57,
+    "ejecucion_id": "f9af39008ba9464f9158db4981be8ba8",
+    "ultimo_tiempo_s": 3.967
+  }
+]

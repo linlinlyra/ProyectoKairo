@@ -1,0 +1,89 @@
+[INFO] [launch]: All log files can be found below /home/lyralin/.ros/log/2026-11-08-18-00-01-359075-DESKTOP-7BR5VU3-472
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [gz-1]: process started with pid [511]
+[INFO] [parameter_bridge-2]: process started with pid [512]
+[INFO] [emulador_sensores-3]: process started with pid [513]
+[INFO] [estado-4]: process started with pid [514]
+[INFO] [monitor_episodios-5]: process started with pid [515]
+[INFO] [python3-6]: process started with pid [516]
+[parameter_bridge-2] [INFO] [1794178802.255122663] [kairo_bridge]: Creating ROS->GZ service bridge [/world/arena_2x2/control (ros_gz_interfaces/srv/ControlWorld -> /)]
+[parameter_bridge-2] [INFO] [1794178802.302357107] [kairo_bridge]: Creating ROS->GZ service bridge [/world/arena_2x2/set_pose/blocking (ros_gz_interfaces/srv/SetEntityPose -> /)]
+[parameter_bridge-2] [INFO] [1794178803.283535892] [kairo_bridge]: Creating GZ->ROS Bridge: [/scan (gz.msgs.LaserScan) -> /scan (sensor_msgs/msg/LaserScan)] (Lazy 0)
+[parameter_bridge-2] [INFO] [1794178803.314203720] [kairo_bridge]: Creating GZ->ROS Bridge: [/odom (gz.msgs.Odometry) -> /odom (nav_msgs/msg/Odometry)] (Lazy 0)
+[parameter_bridge-2] [INFO] [1794178803.327383976] [kairo_bridge]: Creating ROS->GZ Bridge: [/cmd_vel (geometry_msgs/msg/Twist) -> /cmd_vel (gz.msgs.Twist)] (Lazy 0)
+[parameter_bridge-2] [INFO] [1794178803.337065815] [kairo_bridge]: Creating GZ->ROS Bridge: [/world/arena_2x2/clock (gz.msgs.Clock) -> /clock (rosgraph_msgs/msg/Clock)] (Lazy 0)
+[parameter_bridge-2] [INFO] [1794178803.347355047] [kairo_bridge]: Creating GZ->ROS Bridge: [/kairo/poses_mundo (gz.msgs.Pose_V) -> /kairo/poses_mundo (tf2_msgs/msg/TFMessage)] (Lazy 0)
+[parameter_bridge-2] [INFO] [1794178803.365765967] [kairo_bridge]: Creating ROS->GZ Bridge: [/model/Kairo/enable (std_msgs/msg/Bool) -> /model/Kairo/enable (gz.msgs.Boolean)] (Lazy 0)
+[gz-1] [1;33mWarning [Utils.cc:132][0m [/sdf/model[@name="turtlebot3_burger"]/link[@name="base_scan"]/sensor[@name="hls_lfcd_lds"]/gz_frame_id:/mnt/c/ProyectoKairo/modelos/kairo_burger_wsl/model.sdf:L133]: XML Element[gz_frame_id], child of element[sensor], not defined in SDF. Copying[gz_frame_id] as children of [sensor].
+[estado-4] [INFO] [1794178804.454640408] [estado_kairo]: Esperando escenario válido: [Errno 2] No such file or directory: '/mnt/c/ProyectoKairo/resultados/astar/piloto_4070_20261108_v2/perfecto/simulacion/escenario_actual.json'
+[estado-4] [INFO] [1794178804.475148961] [estado_kairo]: Estado a 5 Hz; escenario: /mnt/c/ProyectoKairo/resultados/astar/piloto_4070_20261108_v2/perfecto/simulacion/escenario_actual.json
+[emulador_sensores-3] [INFO] [1794178804.648537418] [emulador_sensores]: Cinco Range a 5 Hz; ángulos: +70, +35, 0, -35, -70 grados
+[monitor_episodios-5] [INFO] [1794178804.874019572] [monitor_episodios]: Monitor listo; esperando episodios en /mnt/c/ProyectoKairo/resultados/astar/piloto_4070_20261108_v2/perfecto/simulacion/escenario_actual.json
+[parameter_bridge-2] [INFO] [1794178804.993750141] [kairo_bridge]: Passing message from ROS std_msgs/msg/Bool to Gazebo gz.msgs.Boolean (showing msg only once per type)
+[parameter_bridge-2] [INFO] [1794178804.994866086] [kairo_bridge]: Passing message from ROS geometry_msgs/msg/Twist to Gazebo gz.msgs.Twist (showing msg only once per type)
+[estado-4] [INFO] [1794178805.386195375] [estado_kairo]: Esperando escenario válido: Episodio en transición o con error
+[gz-1] [1;33mWarning [Utils.cc:132][0m [/sdf/model[@name="turtlebot3_burger"]/link[@name="base_scan"]/sensor[@name="hls_lfcd_lds"]/gz_frame_id:/mnt/c/ProyectoKairo/modelos/kairo_burger_wsl/model.sdf:L133]: XML Element[gz_frame_id], child of element[sensor], not defined in SDF. Copying[gz_frame_id] as children of [sensor].
+[monitor_episodios-5] [INFO] [1794178814.065410378] [monitor_episodios]: Preparando evaluación: seed=4070, episodio=1, método=astar_perfecto
+[estado-4] [INFO] [1794178814.333076726] [estado_kairo]: Meta cargada: {'x': -0.115, 'y': -0.046}; origen odom: {'frame_id': 'odom', 'x': -0.757471307472671, 'y': -0.6527339016828314, 'yaw_rad': -0.5139800008862226}
+[estado-4] [INFO] [1794178814.454616837] [estado_kairo]: Esperando cinco rangos y odometría
+[monitor_episodios-5] [INFO] [1794178814.901878683] [monitor_episodios]: Episodio activo: 300 pasos de 0,2 s desde sensores disponibles
+[estado-4] [INFO] [1794178814.908578035] [estado_kairo]: Publicando /estado_kairo: siete valores a 5 Hz
+[monitor_episodios-5] [INFO] [1794179019.683379862] [monitor_episodios]: FIN: tiempo_agotado; resultado: /mnt/c/ProyectoKairo/resultados/astar/piloto_4070_20261108_v2/perfecto/simulacion/evaluaciones/astar_perfecto/3e549dbb0bd748e28b6cec9ad25ee34d/resultado.json
+[estado-4] [INFO] [1794179020.077946407] [estado_kairo]: Esperando escenario válido: Episodio en transición o con error
+[monitor_episodios-5] [INFO] [1794179023.825678189] [monitor_episodios]: Preparando evaluación: seed=4070, episodio=2, método=astar_perfecto
+[estado-4] [INFO] [1794179024.108894876] [estado_kairo]: Meta cargada: {'x': -0.064, 'y': 0.429}; origen odom: {'frame_id': 'odom', 'x': 0.9875775719937875, 'y': -0.5448835614434353, 'yaw_rad': 1.9469819223488802}
+[estado-4] [INFO] [1794179024.191369433] [estado_kairo]: Esperando cinco rangos y odometría
+[estado-4] [INFO] [1794179024.278513500] [estado_kairo]: Publicando /estado_kairo: siete valores a 5 Hz
+[monitor_episodios-5] [INFO] [1794179024.923434235] [monitor_episodios]: Episodio activo: 300 pasos de 0,2 s desde sensores disponibles
+[monitor_episodios-5] [INFO] [1794179220.498960052] [monitor_episodios]: FIN: tiempo_agotado; resultado: /mnt/c/ProyectoKairo/resultados/astar/piloto_4070_20261108_v2/perfecto/simulacion/evaluaciones/astar_perfecto/37e51aa463fa40b39937051369180889/resultado.json
+[estado-4] [INFO] [1794179220.852289519] [estado_kairo]: Esperando escenario válido: Episodio en transición o con error
+[monitor_episodios-5] [INFO] [1794179224.339123768] [monitor_episodios]: Preparando evaluación: seed=4070, episodio=3, método=astar_perfecto
+[estado-4] [INFO] [1794179224.608546330] [estado_kairo]: Meta cargada: {'x': 0.743, 'y': 0.789}; origen odom: {'frame_id': 'odom', 'x': -1.7856282625149609, 'y': 0.6732951695713878, 'yaw_rad': -0.7158229129956697}
+[estado-4] [INFO] [1794179224.712173226] [estado_kairo]: Esperando cinco rangos y odometría
+[estado-4] [INFO] [1794179225.057521551] [estado_kairo]: Publicando /estado_kairo: siete valores a 5 Hz
+[monitor_episodios-5] [INFO] [1794179225.063255464] [monitor_episodios]: Episodio activo: 300 pasos de 0,2 s desde sensores disponibles
+[monitor_episodios-5] [INFO] [1794179255.097072661] [monitor_episodios]: FIN: colision; resultado: /mnt/c/ProyectoKairo/resultados/astar/piloto_4070_20261108_v2/perfecto/simulacion/evaluaciones/astar_perfecto/eec8c1c9f8a341a19984958fdd6f960f/resultado.json
+[WARNING] [launch]: user interrupted with ctrl-c (SIGINT)
+[INFO] [python3-6]: sending signal 'SIGINT' to process[python3-6]
+[INFO] [monitor_episodios-5]: sending signal 'SIGINT' to process[monitor_episodios-5]
+[INFO] [estado-4]: sending signal 'SIGINT' to process[estado-4]
+[INFO] [emulador_sensores-3]: sending signal 'SIGINT' to process[emulador_sensores-3]
+[INFO] [parameter_bridge-2]: sending signal 'SIGINT' to process[parameter_bridge-2]
+[INFO] [gz-1]: sending signal 'SIGINT' to process[gz-1]
+[ERROR] [parameter_bridge-2]: process has died [pid 512, exit code -11, cmd '/opt/ros/lyrical/lib/ros_gz_bridge/parameter_bridge /world/arena_2x2/control@ros_gz_interfaces/srv/ControlWorld /world/arena_2x2/set_pose/blocking@ros_gz_interfaces/srv/SetEntityPose --ros-args -r __node:=kairo_bridge --params-file /tmp/launch_params_mtqlkd_1'].
+[parameter_bridge-2] [INFO] [1794179257.325339391] [rclcpp]: signal_handler(signum=2)
+[monitor_episodios-5] Traceback (most recent call last):
+[monitor_episodios-5]   File "/home/lyralin/kairo_ws/install/kairo_control/lib/kairo_control/monitor_episodios", line 33, in <module>
+[monitor_episodios-5]     sys.exit(load_entry_point('kairo-control==0.1.0', 'console_scripts', 'monitor_episodios')())
+[monitor_episodios-5]              ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+[monitor_episodios-5]   File "/mnt/c/ProyectoKairo/ros2_ws/src/kairo_control/kairo_control/monitor_episodios.py", line 403, in main
+[monitor_episodios-5]     node.destroy_node()
+[monitor_episodios-5]     ~~~~~~~~~~~~~~~~~^^
+[monitor_episodios-5]   File "/opt/ros/lyrical/lib/python3.14/site-packages/rclpy/node.py", line 2713, in destroy_node
+[monitor_episodios-5]     super().destroy_node()
+[monitor_episodios-5]     ~~~~~~~~~~~~~~~~~~~~^^
+[monitor_episodios-5]   File "/opt/ros/lyrical/lib/python3.14/site-packages/rclpy/node.py", line 2054, in destroy_node
+[monitor_episodios-5]     self.handle.destroy_when_not_in_use()
+[monitor_episodios-5]     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+[monitor_episodios-5] KeyboardInterrupt
+[ERROR] [emulador_sensores-3]: process has died [pid 513, exit code -2, cmd '/home/lyralin/kairo_ws/install/kairo_control/lib/kairo_control/emulador_sensores --ros-args --params-file /tmp/launch_params_btphcthn'].
+[ERROR] [estado-4]: process has died [pid 514, exit code -2, cmd '/home/lyralin/kairo_ws/install/kairo_control/lib/kairo_control/estado --ros-args --params-file /tmp/launch_params_3150r62k'].
+[python3-6] Traceback (most recent call last):
+[python3-6]   File "<frozen runpy>", line 198, in _run_module_as_main
+[python3-6]   File "<frozen runpy>", line 88, in _run_code
+[python3-6]   File "/mnt/c/ProyectoKairo/ros2_ws/src/kairo_control/kairo_control/agente_astar.py", line 156, in <module>
+[python3-6]     main()
+[python3-6]     ~~~~^^
+[python3-6]   File "/mnt/c/ProyectoKairo/ros2_ws/src/kairo_control/kairo_control/agente_astar.py", line 150, in main
+[python3-6]     node.destroy_node()
+[python3-6]     ~~~~~~~~~~~~~~~~~^^
+[python3-6]   File "/opt/ros/lyrical/lib/python3.14/site-packages/rclpy/node.py", line 2713, in destroy_node
+[python3-6]     super().destroy_node()
+[python3-6]     ~~~~~~~~~~~~~~~~~~~~^^
+[python3-6]   File "/opt/ros/lyrical/lib/python3.14/site-packages/rclpy/node.py", line 2054, in destroy_node
+[python3-6]     self.handle.destroy_when_not_in_use()
+[python3-6]     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+[python3-6] KeyboardInterrupt
+[ERROR] [monitor_episodios-5]: process has died [pid 515, exit code -2, cmd '/home/lyralin/kairo_ws/install/kairo_control/lib/kairo_control/monitor_episodios --ros-args --params-file /tmp/launch_params_29tgb421'].
+[ERROR] [python3-6]: process has died [pid 516, exit code -2, cmd 'python3 -m kairo_control.agente_astar --ros-args -p use_sim_time:=true -p escenario:=/mnt/c/ProyectoKairo/resultados/astar/piloto_4070_20261108_v2/perfecto/simulacion/escenario_actual.json -p intercambio:=/mnt/c/ProyectoKairo/resultados/astar/piloto_4070_20261108_v2 -p modo:=perfecto'].
+[INFO] [gz-1]: process has finished cleanly [pid 511]

@@ -1,0 +1,9 @@
+@echo off
+call "C:\gazebo\.pixi\envs\default\Scripts\activate.bat"
+call "C:\gazebo\gz-ws\install\setup.bat"
+
+set "GZ_SIM_RESOURCE_PATH=C:\ProyectoKairo\modelos;C:\ProyectoKairo\modelos\turtlebot3_simulations\turtlebot3_gazebo\models"
+
+gz sim -v 4 "C:\ProyectoKairo\mundos\arena_2x2.sdf"
+
+pause

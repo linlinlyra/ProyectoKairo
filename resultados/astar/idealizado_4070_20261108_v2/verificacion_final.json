@@ -1,0 +1,13 @@
+{
+  "comparacion_completa": true,
+  "metas_ruedas": 0,
+  "metas_idealizado": 2,
+  "pruebas_ros": 23,
+  "errores_servidor": false,
+  "archivos_incidencias": 0,
+  "matlab_cerrado": true,
+  "solicitudes_servidas": 185,
+  "grafico_inspeccionado": true,
+  "pose_predeterminada_cambiada": false,
+  "prueba_final": false
+}

@@ -1,0 +1,126 @@
+{
+  "modelo_fisico_sha256": "9cb2950ddf1c65791329d717f40ef16522e029f22cb2f4bb1ff5d3538b86d4ef",
+  "miembros": [
+    {
+      "ensayo": "frenado_izquierda_0p8",
+      "uuid": "8a3efe2a6ae947d8a934815056c795dd",
+      "parametros": {
+        "acceleration": 1.0,
+        "braking": 1.3,
+        "delay": 0.0
+      },
+      "rmse_ajuste_rad": 0.009828888754172115,
+      "limite_busqueda_alcanzado": false
+    },
+    {
+      "ensayo": "frenado_derecha_0p8",
+      "uuid": "0caad4c171be43deab2e9a4d955641bd",
+      "parametros": {
+        "acceleration": 1.0,
+        "braking": 1.0,
+        "delay": 0.0
+      },
+      "rmse_ajuste_rad": 0.011650490542739339,
+      "limite_busqueda_alcanzado": false
+    },
+    {
+      "ensayo": "inversion_izquierda_0p8",
+      "uuid": "c9ccec5e8d954a4abc6320d890b1d991",
+      "parametros": {
+        "acceleration": 1.0,
+        "braking": 1.2,
+        "delay": 0.1
+      },
+      "rmse_ajuste_rad": 0.01317382496493716,
+      "limite_busqueda_alcanzado": false
+    },
+    {
+      "ensayo": "inversion_derecha_0p8",
+      "uuid": "9714785b49dd4a1b8603cb1959ba3282",
+      "parametros": {
+        "acceleration": 1.2,
+        "braking": 1.4000000000000001,
+        "delay": 0.05
+      },
+      "rmse_ajuste_rad": 0.01818671347882089,
+      "limite_busqueda_alcanzado": false
+    },
+    {
+      "ensayo": "frenado_izquierda_2p0",
+      "uuid": "3f88f000857940d7b593f1944a0d4af5",
+      "parametros": {
+        "acceleration": 0.8,
+        "braking": 1.5000000000000002,
+        "delay": 0.0
+      },
+      "rmse_ajuste_rad": 0.06820916447048651,
+      "limite_busqueda_alcanzado": false
+    },
+    {
+      "ensayo": "frenado_derecha_2p0",
+      "uuid": "6f7c333a73f7492481abb6eda37fd5e5",
+      "parametros": {
+        "acceleration": 0.9000000000000001,
+        "braking": 0.4,
+        "delay": 0.05
+      },
+      "rmse_ajuste_rad": 0.036734637519340425,
+      "limite_busqueda_alcanzado": false
+    },
+    {
+      "ensayo": "inversion_izquierda_2p0",
+      "uuid": "d311ae18f8ed4a339a201cd55dc49c48",
+      "parametros": {
+        "acceleration": 0.7,
+        "braking": 1.2,
+        "delay": 0.0
+      },
+      "rmse_ajuste_rad": 0.035443429831532286,
+      "limite_busqueda_alcanzado": false
+    },
+    {
+      "ensayo": "inversion_derecha_2p0",
+      "uuid": "e8050f4696c148a3a32caa59fd09e6e8",
+      "parametros": {
+        "acceleration": 0.8,
+        "braking": 1.2,
+        "delay": 0.05
+      },
+      "rmse_ajuste_rad": 0.01572898994339112,
+      "limite_busqueda_alcanzado": false
+    },
+    {
+      "ensayo": "frenado_derecha_2p0_extendido",
+      "uuid": "4b61cea7a83a40e8a1f20204429db228",
+      "parametros": {
+        "acceleration": 1.1,
+        "braking": 1.3,
+        "delay": 0.05
+      },
+      "rmse_ajuste_rad": 0.019341465468544847,
+      "limite_busqueda_alcanzado": false
+    }
+  ],
+  "rangos_descriptivos": {
+    "acceleration": {
+      "min": 0.7,
+      "max": 1.2
+    },
+    "braking": {
+      "min": 0.4,
+      "max": 1.5000000000000002
+    },
+    "delay": {
+      "min": 0.0,
+      "max": 0.1
+    }
+  },
+  "muestreo_candidato": "Elegir uniformemente uno de los nueve tripletes al comenzar un episodio y mantenerlo; no combinar par\u00e1metros independientes.",
+  "probabilidades_calibradas": false,
+  "criterio_previo_validacion": {
+    "cobertura_min": 0.9,
+    "max_fuera_banda_rad": 0.15,
+    "rmse_mejor_miembro_fijo_max_rad": 0.15
+  },
+  "limite": "Conjunto emp\u00edrico de condiciones diferentes, no distribuci\u00f3n f\u00edsica identificada ni intervalo de confianza."
+}

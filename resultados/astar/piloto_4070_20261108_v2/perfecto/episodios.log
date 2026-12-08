@@ -1,0 +1,37 @@
+[INFO] [1794178804.990629419] [gestor_episodios]: Deteniendo Kairo y bloqueando el accionamiento
+[INFO] [1794178814.668158768] [gestor_episodios]: Episodio listo: /mnt/c/ProyectoKairo/resultados/astar/piloto_4070_20261108_v2/perfecto/simulacion/escenario_actual.json
+{"modo": "perfecto", "episodio": 1, "reloj_ns": 5567000000}
+{"modo": "perfecto", "episodio": 1, "reloj_ns": 9589000000}
+{"modo": "perfecto", "episodio": 1, "reloj_ns": 14091000000}
+{"modo": "perfecto", "episodio": 1, "reloj_ns": 19102000000}
+{"modo": "perfecto", "episodio": 1, "reloj_ns": 23909000000}
+{"modo": "perfecto", "episodio": 1, "reloj_ns": 28435000000}
+{"modo": "perfecto", "episodio": 1, "reloj_ns": 33374000000}
+{"modo": "perfecto", "episodio": 1, "reloj_ns": 38105000000}
+{"modo": "perfecto", "episodio": 1, "reloj_ns": 41973000000}
+{"modo": "perfecto", "episodio": 1, "reloj_ns": 45799000000}
+{"modo": "perfecto", "episodio": 1, "reloj_ns": 50126000000}
+{"modo": "perfecto", "episodio": 1, "reloj_ns": 53952000000}
+{"modo": "perfecto", "episodio": 1, "reloj_ns": 58291000000}
+{"episodio": 1, "ejecucion_id": "3e549dbb0bd748e28b6cec9ad25ee34d", "resultado": "tiempo_agotado", "tiempo_simulado_s": 60.0, "longitud_trayectoria_m": 0.88200906522335, "distancia_meta_m": 0.5960521084834884, "decisiones_con_tiempo": 299, "tiempo_decision_medio_ms": 1.5999408026755852, "tiempo_decision_max_ms": 76.6562, "resultado_path": "/mnt/c/ProyectoKairo/resultados/astar/piloto_4070_20261108_v2/perfecto/simulacion/evaluaciones/astar_perfecto/3e549dbb0bd748e28b6cec9ad25ee34d/resultado.json", "estado_plan": "ruta", "tiempo_planificacion_ms": 198.0917, "longitud_planificada_m": 1.3516847475063296, "episodio_mapa": 1}
+[INFO] [1794179020.017101939] [gestor_episodios]: Deteniendo Kairo y bloqueando el accionamiento
+[INFO] [1794179024.362439173] [gestor_episodios]: Episodio listo: /mnt/c/ProyectoKairo/resultados/astar/piloto_4070_20261108_v2/perfecto/simulacion/escenario_actual.json
+{"modo": "perfecto", "episodio": 2, "reloj_ns": 66998000000}
+{"modo": "perfecto", "episodio": 2, "reloj_ns": 71815000000}
+{"modo": "perfecto", "episodio": 2, "reloj_ns": 76403000000}
+{"modo": "perfecto", "episodio": 2, "reloj_ns": 81194000000}
+{"modo": "perfecto", "episodio": 2, "reloj_ns": 86149000000}
+{"modo": "perfecto", "episodio": 2, "reloj_ns": 90207000000}
+{"modo": "perfecto", "episodio": 2, "reloj_ns": 95400000000}
+{"modo": "perfecto", "episodio": 2, "reloj_ns": 100050000000}
+{"modo": "perfecto", "episodio": 2, "reloj_ns": 104466000000}
+{"modo": "perfecto", "episodio": 2, "reloj_ns": 108950000000}
+{"modo": "perfecto", "episodio": 2, "reloj_ns": 113725000000}
+{"modo": "perfecto", "episodio": 2, "reloj_ns": 117856000000}
+{"modo": "perfecto", "episodio": 2, "reloj_ns": 122165000000}
+{"episodio": 2, "ejecucion_id": "37e51aa463fa40b39937051369180889", "resultado": "tiempo_agotado", "tiempo_simulado_s": 60.0, "longitud_trayectoria_m": 1.2385774151026483, "distancia_meta_m": 1.0568484437806493, "decisiones_con_tiempo": 299, "tiempo_decision_medio_ms": 0.9319585284280936, "tiempo_decision_max_ms": 7.921799999999999, "resultado_path": "/mnt/c/ProyectoKairo/resultados/astar/piloto_4070_20261108_v2/perfecto/simulacion/evaluaciones/astar_perfecto/37e51aa463fa40b39937051369180889/resultado.json", "estado_plan": "ruta", "tiempo_planificacion_ms": 53.640800000000006, "longitud_planificada_m": 1.4309140726230178, "episodio_mapa": 2}
+[INFO] [1794179220.831552282] [gestor_episodios]: Deteniendo Kairo y bloqueando el accionamiento
+[INFO] [1794179224.871797358] [gestor_episodios]: Episodio listo: /mnt/c/ProyectoKairo/resultados/astar/piloto_4070_20261108_v2/perfecto/simulacion/escenario_actual.json
+{"modo": "perfecto", "episodio": 3, "reloj_ns": 128300000000}
+{"modo": "perfecto", "episodio": 3, "reloj_ns": 133214000000}
+{"episodio": 3, "ejecucion_id": "eec8c1c9f8a341a19984958fdd6f960f", "resultado": "colision", "tiempo_simulado_s": 9.603, "longitud_trayectoria_m": 1.0552226930581265, "distancia_meta_m": 0.43438399872280875, "decisiones_con_tiempo": 47, "tiempo_decision_medio_ms": 0.9304595744680851, "tiempo_decision_max_ms": 4.6572000000000005, "resultado_path": "/mnt/c/ProyectoKairo/resultados/astar/piloto_4070_20261108_v2/perfecto/simulacion/evaluaciones/astar_perfecto/eec8c1c9f8a341a19984958fdd6f960f/resultado.json", "estado_plan": "ruta", "tiempo_planificacion_ms": 28.1339, "longitud_planificada_m": 1.5900661850036146, "episodio_mapa": 3}

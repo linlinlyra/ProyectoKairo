@@ -1,0 +1,21 @@
+{
+  "modo": "perfecto",
+  "episodios": [
+    {
+      "episodio": 1,
+      "ejecucion_id": "f5e51f4644224a61aa32779547248def",
+      "resultado": "tiempo_agotado",
+      "tiempo_simulado_s": 60.0,
+      "longitud_trayectoria_m": 0.5978216220316349,
+      "distancia_meta_m": 0.4695200316179948,
+      "decisiones_con_tiempo": 26,
+      "tiempo_decision_medio_ms": 4.734934615384615,
+      "tiempo_decision_max_ms": 47.5465,
+      "resultado_path": "/mnt/c/ProyectoKairo/resultados/astar/piloto_4070_20261108/perfecto/simulacion/evaluaciones/astar_perfecto/f5e51f4644224a61aa32779547248def/resultado.json",
+      "estado_plan": "ruta",
+      "tiempo_planificacion_ms": 176.3729,
+      "longitud_planificada_m": 1.3516847475063296,
+      "episodio_mapa": 1
+    }
+  ]
+}

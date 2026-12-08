@@ -1,0 +1,84 @@
+{
+  "semilla": 4050,
+  "episodio": 1,
+  "mundo": "arena_2x2",
+  "resolucion_m": 0.05,
+  "robot": {
+    "nombre": "Kairo",
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.1,
+    "yaw_rad": 0.0
+  },
+  "meta": {
+    "x": 0.6,
+    "y": 0.5
+  },
+  "obstaculos": [
+    {
+      "nombre": "cilindro_01",
+      "x": -0.8,
+      "y": -0.8,
+      "z": 0.125
+    },
+    {
+      "nombre": "cilindro_02",
+      "x": -0.8,
+      "y": 0.0,
+      "z": 0.125
+    },
+    {
+      "nombre": "cilindro_03",
+      "x": -0.8,
+      "y": 0.8,
+      "z": 0.125
+    },
+    {
+      "nombre": "cilindro_04",
+      "x": 0.8,
+      "y": -0.8,
+      "z": 0.125
+    },
+    {
+      "nombre": "cilindro_05",
+      "x": 0.8,
+      "y": 0.0,
+      "z": 0.125
+    },
+    {
+      "nombre": "cilindro_06",
+      "x": 0.8,
+      "y": 0.8,
+      "z": 0.125
+    }
+  ],
+  "verificacion": "Escenario sintético para probar contrato Gym/ROS, no evaluar política",
+  "intentos": 1,
+  "estado": "listo",
+  "aplicado_en_gazebo": true,
+  "ejecucion_id": "a1b386395b77450b8d1c9ef9e39aa806",
+  "fecha_utc": "2026-11-08T15:31:35.596322+00:00",
+  "odom_en_mundo": {
+    "frame_id": "odom",
+    "x": -0.00017825746526123942,
+    "y": -1.636908663825075e-11,
+    "yaw_rad": -2.9966774801923083e-09
+  },
+  "robot_medido": {
+    "x": -0.00017825746525698997,
+    "y": -1.6369086638263485e-11,
+    "yaw_rad": -2.9971418811506628e-09
+  },
+  "odom_al_inicio": {
+    "x": 4.249461079762633e-15,
+    "y": 1.133370380397878e-27,
+    "yaw_rad": -4.644009583543627e-13
+  },
+  "velocidad_inicial": {
+    "v_m_s": 4.1881578889486576e-14,
+    "w_rad_s": -1.0598301395723017e-11
+  },
+  "inicio_sim_ns": 1187000000,
+  "publicar_desde_ns": 1187000000,
+  "sensores": "Sensores reiniciados; seed=42"
+}

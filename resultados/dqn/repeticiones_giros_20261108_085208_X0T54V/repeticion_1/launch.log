@@ -1,0 +1,54 @@
+[INFO] [launch]: All log files can be found below /home/lyralin/.ros/log/2026-11-08-08-52-16-562497-DESKTOP-7BR5VU3-1074
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [gz-1]: process started with pid [1094]
+[INFO] [parameter_bridge-2]: process started with pid [1095]
+[INFO] [emulador_sensores-3]: process started with pid [1096]
+[INFO] [estado-4]: process started with pid [1097]
+[parameter_bridge-2] [INFO] [1794145937.214526972] [kairo_bridge]: Creating ROS->GZ service bridge [/world/arena_2x2/control (ros_gz_interfaces/srv/ControlWorld -> /)]
+[parameter_bridge-2] [INFO] [1794145937.256215290] [kairo_bridge]: Creating ROS->GZ service bridge [/world/arena_2x2/set_pose/blocking (ros_gz_interfaces/srv/SetEntityPose -> /)]
+[parameter_bridge-2] [INFO] [1794145938.228701468] [kairo_bridge]: Creating GZ->ROS Bridge: [/scan (gz.msgs.LaserScan) -> /scan (sensor_msgs/msg/LaserScan)] (Lazy 0)
+[parameter_bridge-2] [INFO] [1794145938.246054685] [kairo_bridge]: Creating GZ->ROS Bridge: [/odom (gz.msgs.Odometry) -> /odom (nav_msgs/msg/Odometry)] (Lazy 0)
+[parameter_bridge-2] [INFO] [1794145938.258927993] [kairo_bridge]: Creating ROS->GZ Bridge: [/cmd_vel (geometry_msgs/msg/Twist) -> /cmd_vel (gz.msgs.Twist)] (Lazy 0)
+[parameter_bridge-2] [INFO] [1794145938.270728590] [kairo_bridge]: Creating GZ->ROS Bridge: [/world/arena_2x2/clock (gz.msgs.Clock) -> /clock (rosgraph_msgs/msg/Clock)] (Lazy 0)
+[parameter_bridge-2] [INFO] [1794145938.281276445] [kairo_bridge]: Creating GZ->ROS Bridge: [/kairo/poses_mundo (gz.msgs.Pose_V) -> /kairo/poses_mundo (tf2_msgs/msg/TFMessage)] (Lazy 0)
+[parameter_bridge-2] [INFO] [1794145938.294600000] [kairo_bridge]: Creating ROS->GZ Bridge: [/model/Kairo/enable (std_msgs/msg/Bool) -> /model/Kairo/enable (gz.msgs.Boolean)] (Lazy 0)
+[parameter_bridge-2] [INFO] [1794145938.304649043] [kairo_bridge]: Passing message from ROS std_msgs/msg/Bool to Gazebo gz.msgs.Boolean (showing msg only once per type)
+[parameter_bridge-2] [INFO] [1794145938.305936993] [kairo_bridge]: Passing message from ROS geometry_msgs/msg/Twist to Gazebo gz.msgs.Twist (showing msg only once per type)
+[gz-1] [1;33mWarning [Utils.cc:132][0m [/sdf/model[@name="turtlebot3_burger"]/link[@name="base_scan"]/sensor[@name="hls_lfcd_lds"]/gz_frame_id:/mnt/c/ProyectoKairo/modelos/kairo_burger_wsl/model.sdf:L133]: XML Element[gz_frame_id], child of element[sensor], not defined in SDF. Copying[gz_frame_id] as children of [sensor].
+[estado-4] [INFO] [1794145938.882781666] [estado_kairo]: Esperando escenario válido: [Errno 2] No such file or directory: '/mnt/c/ProyectoKairo/resultados/dqn/repeticiones_giros_20261108_085208_X0T54V/repeticion_1/simulacion/escenario_actual.json'
+[estado-4] [INFO] [1794145938.884470115] [estado_kairo]: Estado a 5 Hz; escenario: /mnt/c/ProyectoKairo/resultados/dqn/repeticiones_giros_20261108_085208_X0T54V/repeticion_1/simulacion/escenario_actual.json
+[emulador_sensores-3] [INFO] [1794145939.768558159] [emulador_sensores]: Cinco Range a 5 Hz; ángulos: +70, +35, 0, -35, -70 grados
+[gz-1] [1;33mWarning [Utils.cc:132][0m [/sdf/model[@name="turtlebot3_burger"]/link[@name="base_scan"]/sensor[@name="hls_lfcd_lds"]/gz_frame_id:/mnt/c/ProyectoKairo/modelos/kairo_burger_wsl/model.sdf:L133]: XML Element[gz_frame_id], child of element[sensor], not defined in SDF. Copying[gz_frame_id] as children of [sensor].
+[estado-4] [INFO] [1794145947.874843782] [estado_kairo]: Reloj reiniciado; esperando entradas nuevas
+[estado-4] [INFO] [1794145947.880455818] [estado_kairo]: Esperando escenario válido: [Errno 2] No such file or directory: '/mnt/c/ProyectoKairo/resultados/dqn/repeticiones_giros_20261108_085208_X0T54V/repeticion_1/simulacion/escenario_actual.json'
+[estado-4] [INFO] [1794145950.327886943] [estado_kairo]: Reloj reiniciado; esperando entradas nuevas
+[estado-4] [INFO] [1794145950.331509552] [estado_kairo]: Esperando escenario válido: [Errno 2] No such file or directory: '/mnt/c/ProyectoKairo/resultados/dqn/repeticiones_giros_20261108_085208_X0T54V/repeticion_1/simulacion/escenario_actual.json'
+[estado-4] [INFO] [1794145951.994976435] [estado_kairo]: Reloj reiniciado; esperando entradas nuevas
+[estado-4] [INFO] [1794145951.996986051] [estado_kairo]: Esperando escenario válido: [Errno 2] No such file or directory: '/mnt/c/ProyectoKairo/resultados/dqn/repeticiones_giros_20261108_085208_X0T54V/repeticion_1/simulacion/escenario_actual.json'
+[estado-4] [INFO] [1794145952.845233736] [estado_kairo]: Reloj reiniciado; esperando entradas nuevas
+[estado-4] [INFO] [1794145952.847269366] [estado_kairo]: Esperando escenario válido: [Errno 2] No such file or directory: '/mnt/c/ProyectoKairo/resultados/dqn/repeticiones_giros_20261108_085208_X0T54V/repeticion_1/simulacion/escenario_actual.json'
+[estado-4] [INFO] [1794145952.952296874] [estado_kairo]: Reloj reiniciado; esperando entradas nuevas
+[estado-4] [INFO] [1794145952.954194943] [estado_kairo]: Esperando escenario válido: [Errno 2] No such file or directory: '/mnt/c/ProyectoKairo/resultados/dqn/repeticiones_giros_20261108_085208_X0T54V/repeticion_1/simulacion/escenario_actual.json'
+[estado-4] [INFO] [1794145953.162524465] [estado_kairo]: Reloj reiniciado; esperando entradas nuevas
+[estado-4] [INFO] [1794145953.165267010] [estado_kairo]: Esperando escenario válido: [Errno 2] No such file or directory: '/mnt/c/ProyectoKairo/resultados/dqn/repeticiones_giros_20261108_085208_X0T54V/repeticion_1/simulacion/escenario_actual.json'
+[estado-4] [INFO] [1794145959.666941817] [estado_kairo]: Reloj reiniciado; esperando entradas nuevas
+[estado-4] [INFO] [1794145959.671536531] [estado_kairo]: Esperando escenario válido: [Errno 2] No such file or directory: '/mnt/c/ProyectoKairo/resultados/dqn/repeticiones_giros_20261108_085208_X0T54V/repeticion_1/simulacion/escenario_actual.json'
+[estado-4] [INFO] [1794145959.855686182] [estado_kairo]: Reloj reiniciado; esperando entradas nuevas
+[estado-4] [INFO] [1794145959.861939288] [estado_kairo]: Esperando escenario válido: [Errno 2] No such file or directory: '/mnt/c/ProyectoKairo/resultados/dqn/repeticiones_giros_20261108_085208_X0T54V/repeticion_1/simulacion/escenario_actual.json'
+[estado-4] [INFO] [1794145960.046767691] [estado_kairo]: Reloj reiniciado; esperando entradas nuevas
+[estado-4] [INFO] [1794145960.051144230] [estado_kairo]: Esperando escenario válido: [Errno 2] No such file or directory: '/mnt/c/ProyectoKairo/resultados/dqn/repeticiones_giros_20261108_085208_X0T54V/repeticion_1/simulacion/escenario_actual.json'
+[estado-4] [INFO] [1794145960.965698675] [estado_kairo]: Reloj reiniciado; esperando entradas nuevas
+[estado-4] [INFO] [1794145960.970521394] [estado_kairo]: Esperando escenario válido: [Errno 2] No such file or directory: '/mnt/c/ProyectoKairo/resultados/dqn/repeticiones_giros_20261108_085208_X0T54V/repeticion_1/simulacion/escenario_actual.json'
+[estado-4] [INFO] [1794145961.321437020] [estado_kairo]: Reloj reiniciado; esperando entradas nuevas
+[estado-4] [INFO] [1794145961.327751825] [estado_kairo]: Esperando escenario válido: [Errno 2] No such file or directory: '/mnt/c/ProyectoKairo/resultados/dqn/repeticiones_giros_20261108_085208_X0T54V/repeticion_1/simulacion/escenario_actual.json'
+[estado-4] [INFO] [1794145961.640375739] [estado_kairo]: Reloj reiniciado; esperando entradas nuevas
+[estado-4] [INFO] [1794145961.644727976] [estado_kairo]: Esperando escenario válido: [Errno 2] No such file or directory: '/mnt/c/ProyectoKairo/resultados/dqn/repeticiones_giros_20261108_085208_X0T54V/repeticion_1/simulacion/escenario_actual.json'
+[estado-4] [INFO] [1794145966.376836078] [estado_kairo]: Reloj reiniciado; esperando entradas nuevas
+[estado-4] [INFO] [1794145966.379104909] [estado_kairo]: Esperando escenario válido: [Errno 2] No such file or directory: '/mnt/c/ProyectoKairo/resultados/dqn/repeticiones_giros_20261108_085208_X0T54V/repeticion_1/simulacion/escenario_actual.json'
+[estado-4] [INFO] [1794145966.698601184] [estado_kairo]: Reloj reiniciado; esperando entradas nuevas
+[estado-4] [INFO] [1794145966.702946337] [estado_kairo]: Esperando escenario válido: [Errno 2] No such file or directory: '/mnt/c/ProyectoKairo/resultados/dqn/repeticiones_giros_20261108_085208_X0T54V/repeticion_1/simulacion/escenario_actual.json'
+[parameter_bridge-2] [INFO] [1794145967.956880731] [rclcpp]: signal_handler(signum=2)
+[ERROR] [parameter_bridge-2]: process has died [pid 1095, exit code -11, cmd '/opt/ros/lyrical/lib/ros_gz_bridge/parameter_bridge /world/arena_2x2/control@ros_gz_interfaces/srv/ControlWorld /world/arena_2x2/set_pose/blocking@ros_gz_interfaces/srv/SetEntityPose --ros-args -r __node:=kairo_bridge --params-file /tmp/launch_params_00yqsa4g'].
+[INFO] [gz-1]: process has finished cleanly [pid 1094]
+[INFO] [estado-4]: process has finished cleanly [pid 1097]
+[INFO] [emulador_sensores-3]: process has finished cleanly [pid 1096]

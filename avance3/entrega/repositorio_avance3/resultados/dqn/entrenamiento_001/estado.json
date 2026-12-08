@@ -1,0 +1,10 @@
+{
+  "estado": "completo",
+  "episodios_completados": 1500,
+  "pasos": 50644,
+  "epsilon_siguiente": 0.05,
+  "mejor_validacion": 0.9,
+  "prueba_gym_exito": 0.85,
+  "segundos_esta_sesion": 288.0994004250024,
+  "checkpoint": "/mnt/c/ProyectoKairo/resultados/dqn/entrenamiento_001/checkpoint_actual.pt"
+}

@@ -1,0 +1,33 @@
+[INFO] [1794174603.938591173] [gestor_episodios]: Deteniendo Kairo y bloqueando el accionamiento
+[INFO] [1794174612.257831587] [gestor_episodios]: Episodio listo: /mnt/c/ProyectoKairo/resultados/astar/piloto_4070_20261108/perfecto/simulacion/escenario_actual.json
+{"modo": "perfecto", "episodio": 1, "reloj_ns": 5438000000}
+{"modo": "perfecto", "episodio": 1, "reloj_ns": 10630000000}
+{"modo": "perfecto", "episodio": 1, "reloj_ns": 16167000000}
+{"modo": "perfecto", "episodio": 1, "reloj_ns": 21771000000}
+{"modo": "perfecto", "episodio": 1, "reloj_ns": 27009000000}
+{"modo": "perfecto", "episodio": 1, "reloj_ns": 32123000000}
+{"modo": "perfecto", "episodio": 1, "reloj_ns": 37124000000}
+{"modo": "perfecto", "episodio": 1, "reloj_ns": 42658000000}
+{"modo": "perfecto", "episodio": 1, "reloj_ns": 48245000000}
+{"modo": "perfecto", "episodio": 1, "reloj_ns": 53566000000}
+{"modo": "perfecto", "episodio": 1, "reloj_ns": 58712000000}
+{"episodio": 1, "ejecucion_id": "f5e51f4644224a61aa32779547248def", "resultado": "tiempo_agotado", "tiempo_simulado_s": 60.0, "longitud_trayectoria_m": 0.5978216220316349, "distancia_meta_m": 0.4695200316179948, "decisiones_con_tiempo": 26, "tiempo_decision_medio_ms": 4.734934615384615, "tiempo_decision_max_ms": 47.5465, "resultado_path": "/mnt/c/ProyectoKairo/resultados/astar/piloto_4070_20261108/perfecto/simulacion/evaluaciones/astar_perfecto/f5e51f4644224a61aa32779547248def/resultado.json", "estado_plan": "ruta", "tiempo_planificacion_ms": 176.3729, "longitud_planificada_m": 1.3516847475063296, "episodio_mapa": 1}
+[INFO] [1794174784.029190518] [gestor_episodios]: Deteniendo Kairo y bloqueando el accionamiento
+[INFO] [1794174787.526574287] [gestor_episodios]: Episodio listo: /mnt/c/ProyectoKairo/resultados/astar/piloto_4070_20261108/perfecto/simulacion/escenario_actual.json
+{"modo": "perfecto", "episodio": 2, "reloj_ns": 67629000000}
+{"modo": "perfecto", "episodio": 2, "reloj_ns": 73254000000}
+{"modo": "perfecto", "episodio": 2, "reloj_ns": 78907000000}
+{"modo": "perfecto", "episodio": 2, "reloj_ns": 84392000000}
+{"modo": "perfecto", "episodio": 2, "reloj_ns": 89451000000}
+{"modo": "perfecto", "episodio": 2, "reloj_ns": 95171000000}
+{"modo": "perfecto", "episodio": 2, "reloj_ns": 100961000000}
+{"modo": "perfecto", "episodio": 2, "reloj_ns": 106741000000}
+{"modo": "perfecto", "episodio": 2, "reloj_ns": 112479000000}
+{"modo": "perfecto", "episodio": 2, "reloj_ns": 118227000000}
+Traceback (most recent call last):
+  File "/mnt/c/ProyectoKairo/scripts/evaluar_astar.py", line 63, in <module>
+    main()
+    ~~~~^^
+  File "/mnt/c/ProyectoKairo/scripts/evaluar_astar.py", line 40, in main
+    raise RuntimeError('Episodio inválido o controlador sin decisiones; revisar infraestructura')
+RuntimeError: Episodio inválido o controlador sin decisiones; revisar infraestructura

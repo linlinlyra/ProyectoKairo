@@ -1,0 +1,113 @@
+{
+  "semilla": 2027,
+  "episodio": 18,
+  "ejecucion_id": "6ae54506c0b34d09ac4b8361b7b32006",
+  "metodo": "dqn",
+  "resultado": "colision",
+  "episodio_valido": true,
+  "exito": false,
+  "colision": true,
+  "pasos": 11,
+  "tiempo_simulado_s": 2.212,
+  "tiempo_deteccion_s": 2.212,
+  "longitud_trayectoria_m": 0.07887310940390774,
+  "distancia_meta_m": 0.7850862054334538,
+  "min_centro_m": 0.11363476249778463,
+  "min_scan_m": 0.12358343601226807,
+  "edad_scan_s": 0.019,
+  "muestras_evaluadas": 12,
+  "pasos_sin_registro": 0,
+  "inicio_preparacion_sim_ns": 153639000000,
+  "inicio_evaluacion_sim_ns": 153807000000,
+  "fecha_utc": "2026-11-08T05:00:21.449609+00:00",
+  "parada_solicitada": true,
+  "criterio_colision": "minimo de extremos de /scan completo respecto al centro < 0.13 m; no sensor de contacto",
+  "fuente_trayectoria": "/odom + odom_en_mundo",
+  "decisiones_con_tiempo": 9,
+  "tiempo_decision_medio_ms": 0.3875928888672004,
+  "tiempo_decision_max_ms": 1.1115919999156176,
+  "configuracion": {
+    "semilla": 2027,
+    "episodio": 18,
+    "mundo": "arena_2x2",
+    "resolucion_m": 0.05,
+    "robot": {
+      "nombre": "Kairo",
+      "x": 0.681,
+      "y": -0.802,
+      "z": 0.1,
+      "yaw_rad": -2.20463
+    },
+    "meta": {
+      "x": 0.663,
+      "y": -0.016
+    },
+    "obstaculos": [
+      {
+        "nombre": "cilindro_01",
+        "x": -0.01,
+        "y": 0.742,
+        "z": 0.125
+      },
+      {
+        "nombre": "cilindro_02",
+        "x": -0.884,
+        "y": -0.165,
+        "z": 0.125
+      },
+      {
+        "nombre": "cilindro_03",
+        "x": -0.676,
+        "y": 0.32,
+        "z": 0.125
+      },
+      {
+        "nombre": "cilindro_04",
+        "x": 0.02,
+        "y": -0.687,
+        "z": 0.125
+      },
+      {
+        "nombre": "cilindro_05",
+        "x": -0.35,
+        "y": -0.052,
+        "z": 0.125
+      },
+      {
+        "nombre": "cilindro_06",
+        "x": 0.046,
+        "y": 0.286,
+        "z": 0.125
+      }
+    ],
+    "verificacion": "Conectividad aproximada en rejilla 0.05 m, obstaculos inflados",
+    "intentos": 1,
+    "estado": "listo",
+    "aplicado_en_gazebo": true,
+    "ejecucion_id": "6ae54506c0b34d09ac4b8361b7b32006",
+    "fecha_utc": "2026-11-08T05:00:12.759210+00:00",
+    "odom_en_mundo": {
+      "frame_id": "odom",
+      "x": 3.919099901287912,
+      "y": -0.9891951926668283,
+      "yaw_rad": -1.5806166204291483
+    },
+    "robot_medido": {
+      "x": 0.6809112966673865,
+      "y": -0.8021431566751549,
+      "yaw_rad": -2.2046313132285382
+    },
+    "odom_al_inicio": {
+      "x": -0.15524356476517406,
+      "y": -3.239869339782371,
+      "yaw_rad": -0.6240146927993899
+    },
+    "velocidad_inicial": {
+      "v_m_s": 0.0,
+      "w_rad_s": 0.0
+    },
+    "inicio_sim_ns": 153639000000,
+    "publicar_desde_ns": 153639000000,
+    "sensores": "Sensores reiniciados; seed=42"
+  }
+}

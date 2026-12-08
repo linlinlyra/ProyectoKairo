@@ -1,0 +1,30 @@
+[INFO] [1794171479.686392151] [gestor_episodios]: Deteniendo Kairo y bloqueando el accionamiento
+[INFO] [1794171490.041084125] [gestor_episodios]: Episodio listo: /mnt/c/ProyectoKairo/resultados/dqn/verificacion_reinicio_20261108_155753_Q94GXC/simulacion/escenario_actual.json
+[INFO] [1794171496.102735062] [gestor_episodios]: Deteniendo Kairo y bloqueando el accionamiento
+[INFO] [1794171499.746726464] [gestor_episodios]: Episodio listo: /mnt/c/ProyectoKairo/resultados/dqn/verificacion_reinicio_20261108_155753_Q94GXC/simulacion/escenario_actual.json
+{"ensayo": 1, "condicion_previa": "reposo", "ejecucion_id": "bbf7a0dfca1d4ce58e7254c577228fde"}
+[INFO] [1794171502.337652270] [gestor_episodios]: Deteniendo Kairo y bloqueando el accionamiento
+[INFO] [1794171506.456724479] [gestor_episodios]: Episodio listo: /mnt/c/ProyectoKairo/resultados/dqn/verificacion_reinicio_20261108_155753_Q94GXC/simulacion/escenario_actual.json
+[INFO] [1794171511.647073041] [gestor_episodios]: Deteniendo Kairo y bloqueando el accionamiento
+[INFO] [1794171518.340233300] [gestor_episodios]: Episodio listo: /mnt/c/ProyectoKairo/resultados/dqn/verificacion_reinicio_20261108_155753_Q94GXC/simulacion/escenario_actual.json
+{"ensayo": 2, "condicion_previa": "giro_izquierda", "ejecucion_id": "64e781bb07774225adc1070a743b3dd9"}
+[INFO] [1794171520.587322149] [gestor_episodios]: Deteniendo Kairo y bloqueando el accionamiento
+[INFO] [1794171524.120544588] [gestor_episodios]: Episodio listo: /mnt/c/ProyectoKairo/resultados/dqn/verificacion_reinicio_20261108_155753_Q94GXC/simulacion/escenario_actual.json
+[INFO] [1794171528.942148299] [gestor_episodios]: Deteniendo Kairo y bloqueando el accionamiento
+[INFO] [1794171541.628950024] [gestor_episodios]: Episodio listo: /mnt/c/ProyectoKairo/resultados/dqn/verificacion_reinicio_20261108_155753_Q94GXC/simulacion/escenario_actual.json
+{"ensayo": 3, "condicion_previa": "giro_derecha", "ejecucion_id": "c54d75a4b26d482e847a9873f47434ff"}
+[INFO] [1794171543.870070686] [gestor_episodios]: Deteniendo Kairo y bloqueando el accionamiento
+[INFO] [1794171547.292286231] [gestor_episodios]: Episodio listo: /mnt/c/ProyectoKairo/resultados/dqn/verificacion_reinicio_20261108_155753_Q94GXC/simulacion/escenario_actual.json
+[INFO] [1794171551.091744916] [gestor_episodios]: Deteniendo Kairo y bloqueando el accionamiento
+[INFO] [1794171554.257061687] [gestor_episodios]: Episodio listo: /mnt/c/ProyectoKairo/resultados/dqn/verificacion_reinicio_20261108_155753_Q94GXC/simulacion/escenario_actual.json
+{"ensayo": 4, "condicion_previa": "reposo", "ejecucion_id": "eb062e724af14076b7234496ba106aad"}
+[INFO] [1794171556.602639878] [gestor_episodios]: Deteniendo Kairo y bloqueando el accionamiento
+[INFO] [1794171559.701087844] [gestor_episodios]: Episodio listo: /mnt/c/ProyectoKairo/resultados/dqn/verificacion_reinicio_20261108_155753_Q94GXC/simulacion/escenario_actual.json
+[INFO] [1794171563.649326401] [gestor_episodios]: Deteniendo Kairo y bloqueando el accionamiento
+[INFO] [1794171570.876277874] [gestor_episodios]: Episodio listo: /mnt/c/ProyectoKairo/resultados/dqn/verificacion_reinicio_20261108_155753_Q94GXC/simulacion/escenario_actual.json
+{"ensayo": 5, "condicion_previa": "giro_izquierda", "ejecucion_id": "172f4d8f9af64c33b7ecd31bb4705c3c"}
+[INFO] [1794171573.259908845] [gestor_episodios]: Deteniendo Kairo y bloqueando el accionamiento
+[INFO] [1794171576.847293709] [gestor_episodios]: Episodio listo: /mnt/c/ProyectoKairo/resultados/dqn/verificacion_reinicio_20261108_155753_Q94GXC/simulacion/escenario_actual.json
+[INFO] [1794171582.649420778] [gestor_episodios]: Deteniendo Kairo y bloqueando el accionamiento
+[INFO] [1794171599.623747261] [gestor_episodios]: Episodio listo: /mnt/c/ProyectoKairo/resultados/dqn/verificacion_reinicio_20261108_155753_Q94GXC/simulacion/escenario_actual.json
+{"ensayo": 6, "condicion_previa": "giro_derecha", "ejecucion_id": "80181f6df40742a982ea3cc82e2a9896"}

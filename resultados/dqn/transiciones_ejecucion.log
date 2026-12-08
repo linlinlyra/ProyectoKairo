@@ -1,0 +1,8 @@
+Lote: /mnt/c/ProyectoKairo/resultados/dqn/transiciones_20261108_092639_cKs4vZ
+[INFO] [1794148003.603190207] [gestor_episodios]: Deteniendo Kairo y bloqueando el accionamiento
+[INFO] [1794148012.271344593] [gestor_episodios]: Episodio listo: /mnt/c/ProyectoKairo/resultados/dqn/transiciones_20261108_092639_cKs4vZ/secuencia_1/escenario_actual.json
+{"secuencia": 1, "acciones": [0, 2, 4, 1, 3], "muestras": 55, "ejecucion_id": "f63ba81e9aee4d6395b0e03d14411727", "ultimo_tiempo_s": 3.9690000000000003}
+[INFO] [1794148022.528790670] [gestor_episodios]: Deteniendo Kairo y bloqueando el accionamiento
+[INFO] [1794148025.414239371] [gestor_episodios]: Episodio listo: /mnt/c/ProyectoKairo/resultados/dqn/transiciones_20261108_092639_cKs4vZ/secuencia_2/escenario_actual.json
+{"secuencia": 2, "acciones": [0, 4, 2, 3, 1], "muestras": 59, "ejecucion_id": "462068594a584adcb3390c216123622f", "ultimo_tiempo_s": 3.982}
+/home/lyralin/kairo_gym_venv/bin/python: can't open file '/mnt/c/ProyectoKairo/scripts/validar_transiciones.py': [Errno 2] No such file or directory

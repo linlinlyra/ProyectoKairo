@@ -1,0 +1,30 @@
+[
+  {
+    "ensayo": "cerrado_izquierda",
+    "v_orden_m_s": 0.05,
+    "w_orden_rad_s": 1.2,
+    "duracion_orden_s": 3.0,
+    "muestras": 35,
+    "error_pos_final_m": 0.032173890040460444,
+    "error_yaw_final_rad": -1.223935401199942,
+    "real_v_proyectada_m_s": 0.012443831352975209,
+    "real_rapidez_trayectoria_m_s": 0.0315654029886277,
+    "real_w_rad_s": 0.942079132615368,
+    "odom_w_rad_s": 1.1978598818694217,
+    "odom_v_media_m_s": 0.0500000000021518
+  },
+  {
+    "ensayo": "cerrado_derecha",
+    "v_orden_m_s": 0.05,
+    "w_orden_rad_s": -1.2,
+    "duracion_orden_s": 3.0050000000000003,
+    "muestras": 34,
+    "error_pos_final_m": 0.12550214659801237,
+    "error_yaw_final_rad": 0.9938421106690234,
+    "real_v_proyectada_m_s": 0.018095457093977012,
+    "real_rapidez_trayectoria_m_s": 0.06337671105386518,
+    "real_w_rad_s": -1.090156447926353,
+    "odom_w_rad_s": -1.1991082940669906,
+    "odom_v_media_m_s": 0.05000000000129157
+  }
+]

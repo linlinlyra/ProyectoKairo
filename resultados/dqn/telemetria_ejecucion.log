@@ -1,0 +1,15 @@
+Starting >>> kairo_control
+Finished <<< kairo_control [3.44s]
+
+Summary: 1 package finished [4.19s]
+[INFO] [1794114838.991020424] [gestor_episodios]: Deteniendo Kairo y bloqueando el accionamiento
+[INFO] [1794114848.219768747] [gestor_episodios]: Episodio listo: /mnt/c/ProyectoKairo/resultados/dqn/telemetria_20261108_001354/simulacion/escenario_actual.json
+{
+  "resultado": "meta",
+  "pasos": 54,
+  "tiempo_simulado_s": 10.802000000000001,
+  "longitud_trayectoria_m": 1.2637673140011834,
+  "decisiones_con_tiempo": 52,
+  "tiempo_decision_medio_ms": 0.5250219999999819
+}
+Telemetría: /mnt/c/ProyectoKairo/resultados/dqn/telemetria_20261108_001354

@@ -1,0 +1,19 @@
+{
+  "motivo": "El caso con obst\u00e1culo frontal agot\u00f3 60 s con estancamiento en v1.",
+  "cambios_reglas": [
+    {
+      "regla": 2,
+      "omega_antes": 1,
+      "omega_despues": 5
+    },
+    {
+      "regla": 11,
+      "omega_antes": 1,
+      "omega_despues": 5
+    }
+  ],
+  "memoria": "Hasta 8 s de las mismas tres entradas y salida angular.",
+  "borde": "Tras oscilaci\u00f3n/estancamiento, fijar lado y seguir diferencia lateral hasta salida o 20 s.",
+  "usa_distancia_meta_para_decidir": false,
+  "supervisor_lee_pose_real_adicional": false
+}

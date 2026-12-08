@@ -1,0 +1,10 @@
+{
+  "ros2_ws/src/kairo_control/kairo_control/estado.py": "c788f7389f12bddfd7e7203e31567418562fc08d3af45ac02369c460c107d778",
+  "ros2_ws/src/kairo_control/kairo_control/gestor_episodios.py": "02fb60f5fa5298a0b26b64c14103e55fb66cebc0bbd1be42d4b81889e93296c5",
+  "ros2_ws/src/kairo_control/kairo_control/monitor_episodios.py": "577aed943a3022447be98b7ab41a93dfa7469b4d8226aa8052143e50e8ebd3fb",
+  "ros2_ws/src/kairo_control/launch/kairo.launch.py": "ac06974a255a0ec7ff9c3fea85e1cff6ac50e4946b47c800741ae8a7f2844884",
+  "scripts/evaluar_astar.py": "cbdfc713007d4a2cc90642c5a3f583c3840d8d850b6dabbed2ec60da2199d6e7",
+  "scripts/preparar_astar.py": "b071a3fb1356718890800012c4a1cf59bc0477396beda304ba283126fd53039b",
+  "scripts/informe_astar.py": "61f74be96c140ed0d232784ab25a615933d1f588379e8691c3f9ad231b00497a",
+  "scripts/kairo_bridge.yaml": "727ca150707eae4f806b3761ddd4a73bbda142edf093fdd264dff88c19b8e806"
+}

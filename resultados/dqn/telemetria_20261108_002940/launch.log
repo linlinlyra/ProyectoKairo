@@ -1,0 +1,37 @@
+[INFO] [launch]: All log files can be found below /home/lyralin/.ros/log/2026-11-08-00-29-42-689177-DESKTOP-7BR5VU3-462
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [gz-1]: process started with pid [523]
+[INFO] [parameter_bridge-2]: process started with pid [524]
+[INFO] [emulador_sensores-3]: process started with pid [525]
+[INFO] [estado-4]: process started with pid [526]
+[INFO] [monitor_episodios-5]: process started with pid [527]
+[INFO] [agente_dqn-6]: process started with pid [528]
+[parameter_bridge-2] [INFO] [1794115783.464102384] [kairo_bridge]: Creating ROS->GZ service bridge [/world/arena_2x2/control (ros_gz_interfaces/srv/ControlWorld -> /)]
+[parameter_bridge-2] [INFO] [1794115783.511307079] [kairo_bridge]: Creating ROS->GZ service bridge [/world/arena_2x2/set_pose/blocking (ros_gz_interfaces/srv/SetEntityPose -> /)]
+[parameter_bridge-2] [INFO] [1794115784.473124655] [kairo_bridge]: Creating GZ->ROS Bridge: [/scan (gz.msgs.LaserScan) -> /scan (sensor_msgs/msg/LaserScan)] (Lazy 0)
+[parameter_bridge-2] [INFO] [1794115784.503291432] [kairo_bridge]: Creating GZ->ROS Bridge: [/odom (gz.msgs.Odometry) -> /odom (nav_msgs/msg/Odometry)] (Lazy 0)
+[parameter_bridge-2] [INFO] [1794115784.518886353] [kairo_bridge]: Creating ROS->GZ Bridge: [/cmd_vel (geometry_msgs/msg/Twist) -> /cmd_vel (gz.msgs.Twist)] (Lazy 0)
+[parameter_bridge-2] [INFO] [1794115784.528997994] [kairo_bridge]: Creating GZ->ROS Bridge: [/world/arena_2x2/clock (gz.msgs.Clock) -> /clock (rosgraph_msgs/msg/Clock)] (Lazy 0)
+[parameter_bridge-2] [INFO] [1794115784.540298496] [kairo_bridge]: Creating GZ->ROS Bridge: [/kairo/poses_mundo (gz.msgs.Pose_V) -> /kairo/poses_mundo (tf2_msgs/msg/TFMessage)] (Lazy 0)
+[parameter_bridge-2] [INFO] [1794115784.562276215] [kairo_bridge]: Creating ROS->GZ Bridge: [/model/Kairo/enable (std_msgs/msg/Bool) -> /model/Kairo/enable (gz.msgs.Boolean)] (Lazy 0)
+[gz-1] [1;33mWarning [Utils.cc:132][0m [/sdf/model[@name="turtlebot3_burger"]/link[@name="base_scan"]/sensor[@name="hls_lfcd_lds"]/gz_frame_id:/mnt/c/ProyectoKairo/modelos/kairo_burger_wsl/model.sdf:L133]: XML Element[gz_frame_id], child of element[sensor], not defined in SDF. Copying[gz_frame_id] as children of [sensor].
+[agente_dqn-6] [INFO] [1794115785.178181107] [agente_dqn]: Política cargada: /mnt/c/ProyectoKairo/modelos/dqn/politica.npz; episodio de entrenamiento 1000
+[estado-4] [INFO] [1794115785.248737045] [estado_kairo]: Esperando escenario válido: [Errno 2] No such file or directory: '/mnt/c/ProyectoKairo/resultados/dqn/telemetria_20261108_002940/simulacion/escenario_actual.json'
+[estado-4] [INFO] [1794115785.250136522] [estado_kairo]: Estado a 5 Hz; escenario: /mnt/c/ProyectoKairo/resultados/dqn/telemetria_20261108_002940/simulacion/escenario_actual.json
+[emulador_sensores-3] [INFO] [1794115785.816314157] [emulador_sensores]: Cinco Range a 5 Hz; ángulos: +70, +35, 0, -35, -70 grados
+[parameter_bridge-2] [INFO] [1794115786.196566097] [kairo_bridge]: Passing message from ROS std_msgs/msg/Bool to Gazebo gz.msgs.Boolean (showing msg only once per type)
+[parameter_bridge-2] [INFO] [1794115786.198109865] [kairo_bridge]: Passing message from ROS geometry_msgs/msg/Twist to Gazebo gz.msgs.Twist (showing msg only once per type)
+[monitor_episodios-5] [INFO] [1794115786.291765407] [monitor_episodios]: Monitor listo; esperando episodios en /mnt/c/ProyectoKairo/resultados/dqn/telemetria_20261108_002940/simulacion/escenario_actual.json
+[estado-4] [INFO] [1794115786.789729813] [estado_kairo]: Esperando escenario válido: Episodio en transición o con error
+[gz-1] [1;33mWarning [Utils.cc:132][0m [/sdf/model[@name="turtlebot3_burger"]/link[@name="base_scan"]/sensor[@name="hls_lfcd_lds"]/gz_frame_id:/mnt/c/ProyectoKairo/modelos/kairo_burger_wsl/model.sdf:L133]: XML Element[gz_frame_id], child of element[sensor], not defined in SDF. Copying[gz_frame_id] as children of [sensor].
+[monitor_episodios-5] [INFO] [1794115795.377157716] [monitor_episodios]: Preparando evaluación: seed=3031, episodio=1, método=dqn_prueba
+[estado-4] [INFO] [1794115796.288418995] [estado_kairo]: Meta cargada: {'x': 0.573, 'y': -0.386}; origen odom: {'frame_id': 'odom', 'x': -0.6286820715309015, 'y': -0.16704567318974084, 'yaw_rad': 2.998909999361868}
+[estado-4] [INFO] [1794115796.289406239] [estado_kairo]: Esperando cinco rangos y odometría
+[monitor_episodios-5] [INFO] [1794115796.316403841] [monitor_episodios]: Episodio activo: 300 pasos de 0,2 s desde sensores disponibles
+[estado-4] [INFO] [1794115797.519595178] [estado_kairo]: Publicando /estado_kairo: siete valores a 5 Hz
+[monitor_episodios-5] [INFO] [1794115835.699868690] [monitor_episodios]: FIN: meta; resultado: /mnt/c/ProyectoKairo/resultados/dqn/telemetria_20261108_002940/simulacion/evaluaciones/dqn_prueba/b9a7881e93a14c5196a3e9734e417d64/resultado.json
+[parameter_bridge-2] [INFO] [1794115837.610179683] [rclcpp]: signal_handler(signum=2)
+[ERROR] [parameter_bridge-2]: process has died [pid 524, exit code -11, cmd '/opt/ros/lyrical/lib/ros_gz_bridge/parameter_bridge /world/arena_2x2/control@ros_gz_interfaces/srv/ControlWorld /world/arena_2x2/set_pose/blocking@ros_gz_interfaces/srv/SetEntityPose --ros-args -r __node:=kairo_bridge --params-file /tmp/launch_params_ejhjkd9i'].
+[INFO] [gz-1]: process has finished cleanly [pid 523]
+[INFO] [estado-4]: process has finished cleanly [pid 526]
+[INFO] [emulador_sensores-3]: process has finished cleanly [pid 525]

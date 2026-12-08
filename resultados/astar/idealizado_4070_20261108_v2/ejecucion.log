@@ -1,0 +1,17 @@
+{
+  "resumen": {
+    "perfecto": {
+      "metas": 2,
+      "colisiones": 1,
+      "tiempos_agotados": 0,
+      "sin_ruta": 0,
+      "longitud_media_real_m": 1.4429533817348184,
+      "planificacion_media_ms": 73.86536666666667
+    }
+  },
+  "uuid_unicos": 3,
+  "escenarios_pareados": true,
+  "hashes_intactos": true,
+  "fuente_pose": "mundo_idealizado",
+  "piloto_no_prueba_final": true
+}

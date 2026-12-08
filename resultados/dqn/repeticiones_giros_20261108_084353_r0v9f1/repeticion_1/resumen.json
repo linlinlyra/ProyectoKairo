@@ -1,0 +1,16 @@
+[
+  {
+    "ensayo": "cerrado_izquierda",
+    "v_orden_m_s": 0.05,
+    "w_orden_rad_s": 1.2,
+    "duracion_orden_s": 3.0,
+    "muestras": 37,
+    "error_pos_final_m": 0.026667324681505063,
+    "error_yaw_final_rad": -0.9800644486669505,
+    "real_v_proyectada_m_s": 0.010019700148379326,
+    "real_rapidez_trayectoria_m_s": 0.03374425517926184,
+    "real_w_rad_s": 1.0092462632505081,
+    "odom_w_rad_s": 1.1988560080994428,
+    "odom_v_media_m_s": 0.049999999993570604
+  }
+]

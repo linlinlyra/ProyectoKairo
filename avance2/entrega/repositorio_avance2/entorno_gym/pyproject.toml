@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "kairo-gym"
+version = "0.1.0"
+description = "Entorno Gymnasium 2D de navegación del proyecto Kairo"
+requires-python = ">=3.10"
+dependencies = ["gymnasium>=1.2,<2", "numpy>=1.24,<3"]
+
+[project.optional-dependencies]
+dqn = ["torch>=2.7,<3", "matplotlib>=3.7", "filelock>=3.13"]
+
+[project.scripts]
+kairo-gym-demo = "kairo_gym.demo:main"
+kairo-dqn-train = "kairo_gym.train:main"
+kairo-dqn-evaluate = "kairo_gym.evaluate:main"
+
+[tool.setuptools.packages.find]
+include = ["kairo_gym*"]

@@ -1,0 +1,197 @@
+{
+  "semilla": 4080,
+  "episodios_por_politica": 20,
+  "epsilon": 0.0,
+  "resumen": {
+    "original": {
+      "episodios_validos": 20,
+      "episodios_solicitados": 20,
+      "muestra_completa": true,
+      "exitos": 6,
+      "colisiones": 11,
+      "tiempos_agotados": 3,
+      "tasa_exito": 0.3,
+      "tiempo_medio_s": 14.30655,
+      "longitud_media_m": 1.285176908220153,
+      "tiempo_medio_exitos_s": 6.010666666666667,
+      "longitud_media_exitos_m": 0.781166793983172,
+      "decisiones_con_tiempo": 1436,
+      "tiempo_decision_medio_ms": 0.26780467966441523,
+      "tiempo_decision_max_ms": 1.39955900010591,
+      "cumple_umbral_70_pct": false
+    },
+    "candidata": {
+      "episodios_validos": 20,
+      "episodios_solicitados": 20,
+      "muestra_completa": true,
+      "exitos": 1,
+      "colisiones": 15,
+      "tiempos_agotados": 4,
+      "tasa_exito": 0.05,
+      "tiempo_medio_s": 20.94405,
+      "longitud_media_m": 1.535955428365692,
+      "tiempo_medio_exitos_s": 7.007000000000001,
+      "longitud_media_exitos_m": 0.9558440323744429,
+      "decisiones_con_tiempo": 2096,
+      "tiempo_decision_medio_ms": 0.2842112418872836,
+      "tiempo_decision_max_ms": 4.122373999962292,
+      "cumple_umbral_70_pct": false
+    }
+  },
+  "diferencia_exito_candidata_puntos": -25.0,
+  "pareados": {
+    "ambas_meta": 1,
+    "solo_original_meta": 5,
+    "solo_candidata_meta": 0,
+    "ninguna_meta": 14
+  },
+  "episodios": [
+    {
+      "episodio": 1,
+      "original": "colision",
+      "candidata": "tiempo_agotado",
+      "tiempo_original_s": 2.406,
+      "tiempo_candidata_s": 60.0
+    },
+    {
+      "episodio": 2,
+      "original": "colision",
+      "candidata": "colision",
+      "tiempo_original_s": 10.223,
+      "tiempo_candidata_s": 7.6000000000000005
+    },
+    {
+      "episodio": 3,
+      "original": "meta",
+      "candidata": "tiempo_agotado",
+      "tiempo_original_s": 6.010000000000001,
+      "tiempo_candidata_s": 60.0
+    },
+    {
+      "episodio": 4,
+      "original": "colision",
+      "candidata": "colision",
+      "tiempo_original_s": 3.205,
+      "tiempo_candidata_s": 5.003
+    },
+    {
+      "episodio": 5,
+      "original": "colision",
+      "candidata": "colision",
+      "tiempo_original_s": 0.6020000000000001,
+      "tiempo_candidata_s": 0.6000000000000001
+    },
+    {
+      "episodio": 6,
+      "original": "tiempo_agotado",
+      "candidata": "colision",
+      "tiempo_original_s": 60.0,
+      "tiempo_candidata_s": 11.805000000000001
+    },
+    {
+      "episodio": 7,
+      "original": "colision",
+      "candidata": "colision",
+      "tiempo_original_s": 3.0,
+      "tiempo_candidata_s": 4.2010000000000005
+    },
+    {
+      "episodio": 8,
+      "original": "meta",
+      "candidata": "colision",
+      "tiempo_original_s": 4.8020000000000005,
+      "tiempo_candidata_s": 7.008
+    },
+    {
+      "episodio": 9,
+      "original": "colision",
+      "candidata": "tiempo_agotado",
+      "tiempo_original_s": 6.011,
+      "tiempo_candidata_s": 60.0
+    },
+    {
+      "episodio": 10,
+      "original": "meta",
+      "candidata": "colision",
+      "tiempo_original_s": 6.4110000000000005,
+      "tiempo_candidata_s": 7.405
+    },
+    {
+      "episodio": 11,
+      "original": "colision",
+      "candidata": "colision",
+      "tiempo_original_s": 10.003,
+      "tiempo_candidata_s": 14.011000000000001
+    },
+    {
+      "episodio": 12,
+      "original": "colision",
+      "candidata": "colision",
+      "tiempo_original_s": 8.603,
+      "tiempo_candidata_s": 4.602
+    },
+    {
+      "episodio": 13,
+      "original": "colision",
+      "candidata": "colision",
+      "tiempo_original_s": 8.402000000000001,
+      "tiempo_candidata_s": 15.208
+    },
+    {
+      "episodio": 14,
+      "original": "colision",
+      "candidata": "colision",
+      "tiempo_original_s": 13.406,
+      "tiempo_candidata_s": 2.2070000000000003
+    },
+    {
+      "episodio": 15,
+      "original": "tiempo_agotado",
+      "candidata": "colision",
+      "tiempo_original_s": 60.0,
+      "tiempo_candidata_s": 2.0130000000000003
+    },
+    {
+      "episodio": 16,
+      "original": "colision",
+      "candidata": "colision",
+      "tiempo_original_s": 4.206,
+      "tiempo_candidata_s": 39.407000000000004
+    },
+    {
+      "episodio": 17,
+      "original": "meta",
+      "candidata": "meta",
+      "tiempo_original_s": 6.615,
+      "tiempo_candidata_s": 7.007000000000001
+    },
+    {
+      "episodio": 18,
+      "original": "meta",
+      "candidata": "colision",
+      "tiempo_original_s": 5.622000000000001,
+      "tiempo_candidata_s": 36.800000000000004
+    },
+    {
+      "episodio": 19,
+      "original": "meta",
+      "candidata": "tiempo_agotado",
+      "tiempo_original_s": 6.604,
+      "tiempo_candidata_s": 60.0
+    },
+    {
+      "episodio": 20,
+      "original": "tiempo_agotado",
+      "candidata": "colision",
+      "tiempo_original_s": 60.0,
+      "tiempo_candidata_s": 14.004000000000001
+    }
+  ],
+  "incidencias_infraestructura": {
+    "original": [],
+    "candidata": []
+  },
+  "escenarios_iguales": true,
+  "fuente_pose_real_verificada": true,
+  "politica_publicada_reemplazada": false
+}

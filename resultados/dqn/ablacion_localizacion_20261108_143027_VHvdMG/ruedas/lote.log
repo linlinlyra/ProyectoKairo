@@ -1,0 +1,11 @@
+Traceback (most recent call last):
+  File "/mnt/c/ProyectoKairo/scripts/evaluar_dqn_gazebo.py", line 158, in <module>
+    main()
+    ~~~~^^
+  File "/mnt/c/ProyectoKairo/scripts/evaluar_dqn_gazebo.py", line 151, in main
+    summary = evaluate_batch(args.salida, args.pesos, args.seed, args.episodios, timeout=args.espera)
+  File "/mnt/c/ProyectoKairo/scripts/evaluar_dqn_gazebo.py", line 81, in evaluate_batch
+    applied = node.aplicar(crear_escenario(seed, episode), scene_root)
+  File "/mnt/c/ProyectoKairo/ros2_ws/src/kairo_control/kairo_control/gestor_episodios.py", line 201, in aplicar
+    raise RuntimeError('Detén teleoperación/controladores antes de cambiar el episodio')
+RuntimeError: Detén teleoperación/controladores antes de cambiar el episodio

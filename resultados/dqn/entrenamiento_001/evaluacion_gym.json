@@ -1,0 +1,342 @@
+{
+  "dqn": {
+    "semilla": 2027,
+    "episodios": [
+      {
+        "episodio": 1,
+        "resultado": "meta",
+        "recompensa": 109.4936857238536,
+        "pasos": 31,
+        "tiempo_simulado_s": 6.2,
+        "longitud_m": 0.7100000000000004
+      },
+      {
+        "episodio": 2,
+        "resultado": "meta",
+        "recompensa": 122.31726032392905,
+        "pasos": 41,
+        "tiempo_simulado_s": 8.200000000000001,
+        "longitud_m": 1.2300000000000009
+      },
+      {
+        "episodio": 3,
+        "resultado": "meta",
+        "recompensa": 112.92486067419762,
+        "pasos": 25,
+        "tiempo_simulado_s": 5.0,
+        "longitud_m": 0.7300000000000004
+      },
+      {
+        "episodio": 4,
+        "resultado": "meta",
+        "recompensa": 116.16068883797901,
+        "pasos": 35,
+        "tiempo_simulado_s": 7.0,
+        "longitud_m": 0.9900000000000007
+      },
+      {
+        "episodio": 5,
+        "resultado": "meta",
+        "recompensa": 116.17909430793917,
+        "pasos": 48,
+        "tiempo_simulado_s": 9.600000000000001,
+        "longitud_m": 1.0400000000000007
+      },
+      {
+        "episodio": 6,
+        "resultado": "meta",
+        "recompensa": 109.89660660800507,
+        "pasos": 22,
+        "tiempo_simulado_s": 4.4,
+        "longitud_m": 0.5800000000000003
+      },
+      {
+        "episodio": 7,
+        "resultado": "colision",
+        "recompensa": -134.71123295109737,
+        "pasos": 35,
+        "tiempo_simulado_s": 7.0,
+        "longitud_m": 0.9900000000000007
+      },
+      {
+        "episodio": 8,
+        "resultado": "meta",
+        "recompensa": 111.89718144860866,
+        "pasos": 30,
+        "tiempo_simulado_s": 6.0,
+        "longitud_m": 0.7600000000000005
+      },
+      {
+        "episodio": 9,
+        "resultado": "meta",
+        "recompensa": 120.34471480287115,
+        "pasos": 44,
+        "tiempo_simulado_s": 8.8,
+        "longitud_m": 1.2000000000000008
+      },
+      {
+        "episodio": 10,
+        "resultado": "colision",
+        "recompensa": -141.85536207834033,
+        "pasos": 39,
+        "tiempo_simulado_s": 7.800000000000001,
+        "longitud_m": 0.7100000000000004
+      },
+      {
+        "episodio": 11,
+        "resultado": "meta",
+        "recompensa": 108.38313837463487,
+        "pasos": 19,
+        "tiempo_simulado_s": 3.8000000000000003,
+        "longitud_m": 0.5100000000000002
+      },
+      {
+        "episodio": 12,
+        "resultado": "meta",
+        "recompensa": 124.19807849537204,
+        "pasos": 57,
+        "tiempo_simulado_s": 11.4,
+        "longitud_m": 1.5100000000000011
+      },
+      {
+        "episodio": 13,
+        "resultado": "meta",
+        "recompensa": 118.39982620071028,
+        "pasos": 53,
+        "tiempo_simulado_s": 10.600000000000001,
+        "longitud_m": 1.1300000000000008
+      },
+      {
+        "episodio": 14,
+        "resultado": "colision",
+        "recompensa": -148.4680376500822,
+        "pasos": 14,
+        "tiempo_simulado_s": 2.8000000000000003,
+        "longitud_m": 0.32000000000000006
+      },
+      {
+        "episodio": 15,
+        "resultado": "meta",
+        "recompensa": 112.39171868326318,
+        "pasos": 30,
+        "tiempo_simulado_s": 6.0,
+        "longitud_m": 0.7600000000000005
+      },
+      {
+        "episodio": 16,
+        "resultado": "meta",
+        "recompensa": 110.87806220403638,
+        "pasos": 34,
+        "tiempo_simulado_s": 6.800000000000001,
+        "longitud_m": 0.7800000000000005
+      },
+      {
+        "episodio": 17,
+        "resultado": "meta",
+        "recompensa": 129.34168176506836,
+        "pasos": 57,
+        "tiempo_simulado_s": 11.4,
+        "longitud_m": 1.6500000000000012
+      },
+      {
+        "episodio": 18,
+        "resultado": "meta",
+        "recompensa": 111.73093886755449,
+        "pasos": 31,
+        "tiempo_simulado_s": 6.2,
+        "longitud_m": 0.7900000000000005
+      },
+      {
+        "episodio": 19,
+        "resultado": "meta",
+        "recompensa": 110.93978907046036,
+        "pasos": 33,
+        "tiempo_simulado_s": 6.6000000000000005,
+        "longitud_m": 0.7700000000000005
+      },
+      {
+        "episodio": 20,
+        "resultado": "meta",
+        "recompensa": 122.98899408983705,
+        "pasos": 45,
+        "tiempo_simulado_s": 9.0,
+        "longitud_m": 1.290000000000001
+      }
+    ],
+    "tasa_exito": 0.85,
+    "colisiones": 3,
+    "tiempos_agotados": 0,
+    "recompensa_media": 77.17158438994002
+  },
+  "aleatorio": {
+    "semilla": 2027,
+    "episodios": [
+      {
+        "episodio": 1,
+        "resultado": "colision",
+        "recompensa": -160.93384103752626,
+        "pasos": 20,
+        "tiempo_simulado_s": 4.0,
+        "longitud_m": 0.4800000000000002
+      },
+      {
+        "episodio": 2,
+        "resultado": "colision",
+        "recompensa": -147.6916577123003,
+        "pasos": 18,
+        "tiempo_simulado_s": 3.6,
+        "longitud_m": 0.40000000000000013
+      },
+      {
+        "episodio": 3,
+        "resultado": "colision",
+        "recompensa": -150.86905507353094,
+        "pasos": 9,
+        "tiempo_simulado_s": 1.8,
+        "longitud_m": 0.17
+      },
+      {
+        "episodio": 4,
+        "resultado": "colision",
+        "recompensa": -158.82071400646888,
+        "pasos": 19,
+        "tiempo_simulado_s": 3.8000000000000003,
+        "longitud_m": 0.4700000000000002
+      },
+      {
+        "episodio": 5,
+        "resultado": "colision",
+        "recompensa": -158.91579229486916,
+        "pasos": 17,
+        "tiempo_simulado_s": 3.4000000000000004,
+        "longitud_m": 0.4500000000000002
+      },
+      {
+        "episodio": 6,
+        "resultado": "colision",
+        "recompensa": -159.1878546621451,
+        "pasos": 31,
+        "tiempo_simulado_s": 6.2,
+        "longitud_m": 0.7300000000000004
+      },
+      {
+        "episodio": 7,
+        "resultado": "colision",
+        "recompensa": -151.98606644588733,
+        "pasos": 28,
+        "tiempo_simulado_s": 5.6000000000000005,
+        "longitud_m": 0.6200000000000003
+      },
+      {
+        "episodio": 8,
+        "resultado": "colision",
+        "recompensa": -153.10102365735997,
+        "pasos": 5,
+        "tiempo_simulado_s": 1.0,
+        "longitud_m": 0.15
+      },
+      {
+        "episodio": 9,
+        "resultado": "colision",
+        "recompensa": -158.87079538747494,
+        "pasos": 19,
+        "tiempo_simulado_s": 3.8000000000000003,
+        "longitud_m": 0.43000000000000016
+      },
+      {
+        "episodio": 10,
+        "resultado": "colision",
+        "recompensa": -152.58958132342025,
+        "pasos": 4,
+        "tiempo_simulado_s": 0.8,
+        "longitud_m": 0.08
+      },
+      {
+        "episodio": 11,
+        "resultado": "colision",
+        "recompensa": -159.0079960770222,
+        "pasos": 31,
+        "tiempo_simulado_s": 6.2,
+        "longitud_m": 0.7100000000000004
+      },
+      {
+        "episodio": 12,
+        "resultado": "colision",
+        "recompensa": -153.19287441496093,
+        "pasos": 10,
+        "tiempo_simulado_s": 2.0,
+        "longitud_m": 0.26
+      },
+      {
+        "episodio": 13,
+        "resultado": "colision",
+        "recompensa": -154.00934829087717,
+        "pasos": 15,
+        "tiempo_simulado_s": 3.0,
+        "longitud_m": 0.31000000000000005
+      },
+      {
+        "episodio": 14,
+        "resultado": "colision",
+        "recompensa": -160.87677692213228,
+        "pasos": 26,
+        "tiempo_simulado_s": 5.2,
+        "longitud_m": 0.5800000000000003
+      },
+      {
+        "episodio": 15,
+        "resultado": "colision",
+        "recompensa": -153.1323120010305,
+        "pasos": 9,
+        "tiempo_simulado_s": 1.8,
+        "longitud_m": 0.21000000000000002
+      },
+      {
+        "episodio": 16,
+        "resultado": "colision",
+        "recompensa": -166.8165192940678,
+        "pasos": 44,
+        "tiempo_simulado_s": 8.8,
+        "longitud_m": 0.9600000000000006
+      },
+      {
+        "episodio": 17,
+        "resultado": "colision",
+        "recompensa": -143.06236242203397,
+        "pasos": 19,
+        "tiempo_simulado_s": 3.8000000000000003,
+        "longitud_m": 0.43000000000000016
+      },
+      {
+        "episodio": 18,
+        "resultado": "colision",
+        "recompensa": -152.65172144396885,
+        "pasos": 5,
+        "tiempo_simulado_s": 1.0,
+        "longitud_m": 0.13
+      },
+      {
+        "episodio": 19,
+        "resultado": "colision",
+        "recompensa": -158.2203144249786,
+        "pasos": 19,
+        "tiempo_simulado_s": 3.8000000000000003,
+        "longitud_m": 0.3700000000000001
+      },
+      {
+        "episodio": 20,
+        "resultado": "colision",
+        "recompensa": -148.81472325159604,
+        "pasos": 8,
+        "tiempo_simulado_s": 1.6,
+        "longitud_m": 0.2
+      }
+    ],
+    "tasa_exito": 0.0,
+    "colisiones": 20,
+    "tiempos_agotados": 0,
+    "recompensa_media": -155.13756650718258
+  },
+  "politica_elegida_episodio": 1000,
+  "criterio_seleccion": "tasa de \u00e9xito y recompensa en validaci\u00f3n semilla 2026; prueba semilla 2027 separada"
+}

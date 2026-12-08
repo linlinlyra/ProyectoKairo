@@ -1,0 +1,13 @@
+{
+  "id": "e3823ec20ee245efaf734e81ef9d0425",
+  "ejecucion_id": "3e549dbb0bd748e28b6cec9ad25ee34d",
+  "modo": "perfecto",
+  "episodio": 1,
+  "pose": [
+    -0.6502117915816216,
+    -0.6336776014240189,
+    0.8049236232509935
+  ],
+  "fuente_pose": "ruedas",
+  "scan_ns": 2600000000
+}

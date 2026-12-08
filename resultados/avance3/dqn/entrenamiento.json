@@ -1,0 +1,167 @@
+{
+  "parametros": 4997,
+  "episodios": 1500,
+  "configuracion": {
+    "dqn": {
+      "seed": 42,
+      "gamma": 0.99,
+      "learning_rate": 0.001,
+      "batch_size": 64,
+      "replay_capacity": 20000,
+      "target_interval": 500,
+      "epsilon_decay": 0.995,
+      "epsilon_min": 0.05,
+      "gradient_clip": 10.0
+    },
+    "episodios_objetivo": 1500,
+    "noise": {
+      "sigma_dist": 0.01,
+      "sigma_pos": 0.005,
+      "sigma_yaw": 0.01
+    },
+    "arquitectura": [
+      7,
+      64,
+      64,
+      5
+    ],
+    "parametros": 4997,
+    "validacion_semilla": 2026,
+    "prueba_semilla": 2027,
+    "validacion_episodios": 20,
+    "dispositivo": "cpu",
+    "python": "3.14.4",
+    "torch": "2.15.0+cpu",
+    "numpy": "2.3.5",
+    "fecha_utc": "2026-11-08T04:18:25.477059+00:00",
+    "reanudar_desde": null
+  },
+  "politica_desplegada": {
+    "format_version": 1,
+    "architecture": [
+      7,
+      64,
+      64,
+      5
+    ],
+    "parameters": 4997,
+    "state_order": [
+      "r0/2",
+      "r1/2",
+      "r2/2",
+      "r3/2",
+      "r4/2",
+      "d_meta/2.83",
+      "angulo_meta/pi"
+    ],
+    "actions": [
+      [
+        0.15,
+        0.0
+      ],
+      [
+        0.15,
+        0.5
+      ],
+      [
+        0.05,
+        1.2
+      ],
+      [
+        0.15,
+        -0.5
+      ],
+      [
+        0.05,
+        -1.2
+      ]
+    ],
+    "dt": 0.2,
+    "episode": 1000,
+    "training_seed": 42,
+    "noise": {
+      "sigma_dist": 0.01,
+      "sigma_pos": 0.005,
+      "sigma_yaw": 0.01
+    },
+    "validation_seed": 2026,
+    "validation_success": 0.9
+  },
+  "exito_entrenamiento_por_bloque": [
+    {
+      "desde": 1,
+      "hasta": 100,
+      "tasa_exito": 0.15
+    },
+    {
+      "desde": 101,
+      "hasta": 200,
+      "tasa_exito": 0.49
+    },
+    {
+      "desde": 201,
+      "hasta": 300,
+      "tasa_exito": 0.58
+    },
+    {
+      "desde": 301,
+      "hasta": 400,
+      "tasa_exito": 0.69
+    },
+    {
+      "desde": 401,
+      "hasta": 500,
+      "tasa_exito": 0.72
+    },
+    {
+      "desde": 501,
+      "hasta": 600,
+      "tasa_exito": 0.78
+    },
+    {
+      "desde": 601,
+      "hasta": 700,
+      "tasa_exito": 0.7
+    },
+    {
+      "desde": 701,
+      "hasta": 800,
+      "tasa_exito": 0.85
+    },
+    {
+      "desde": 801,
+      "hasta": 900,
+      "tasa_exito": 0.79
+    },
+    {
+      "desde": 901,
+      "hasta": 1000,
+      "tasa_exito": 0.64
+    },
+    {
+      "desde": 1001,
+      "hasta": 1100,
+      "tasa_exito": 0.8
+    },
+    {
+      "desde": 1101,
+      "hasta": 1200,
+      "tasa_exito": 0.64
+    },
+    {
+      "desde": 1201,
+      "hasta": 1300,
+      "tasa_exito": 0.59
+    },
+    {
+      "desde": 1301,
+      "hasta": 1400,
+      "tasa_exito": 0.66
+    },
+    {
+      "desde": 1401,
+      "hasta": 1500,
+      "tasa_exito": 0.68
+    }
+  ]
+}

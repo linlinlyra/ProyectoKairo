@@ -1,0 +1,77 @@
+[INFO] [1794159110.094247368] [gestor_episodios]: Deteniendo Kairo y bloqueando el accionamiento
+[INFO] [1794159118.009158068] [gestor_episodios]: Episodio listo: /mnt/c/ProyectoKairo/resultados/dqn/comparacion_politicas_4080_20261108_123136_J9goVe/original/simulacion/escenario_actual.json
+{"episodio": 1, "resultado": "colision", "pasos": 12, "tiempo_s": 2.406, "completados": 1, "exitos": 0}
+[INFO] [1794159127.682895511] [gestor_episodios]: Deteniendo Kairo y bloqueando el accionamiento
+[INFO] [1794159131.344616506] [gestor_episodios]: Episodio listo: /mnt/c/ProyectoKairo/resultados/dqn/comparacion_politicas_4080_20261108_123136_J9goVe/original/simulacion/escenario_actual.json
+{"episodio": 2, "resultado": "colision", "pasos": 51, "tiempo_s": 10.223, "completados": 2, "exitos": 0}
+[INFO] [1794159164.498075125] [gestor_episodios]: Deteniendo Kairo y bloqueando el accionamiento
+[INFO] [1794159168.010767358] [gestor_episodios]: Episodio listo: /mnt/c/ProyectoKairo/resultados/dqn/comparacion_politicas_4080_20261108_123136_J9goVe/original/simulacion/escenario_actual.json
+{"episodio": 3, "resultado": "meta", "pasos": 30, "tiempo_s": 6.010000000000001, "completados": 3, "exitos": 1}
+[INFO] [1794159185.968387960] [gestor_episodios]: Deteniendo Kairo y bloqueando el accionamiento
+[INFO] [1794159189.706660121] [gestor_episodios]: Episodio listo: /mnt/c/ProyectoKairo/resultados/dqn/comparacion_politicas_4080_20261108_123136_J9goVe/original/simulacion/escenario_actual.json
+{"episodio": 4, "resultado": "colision", "pasos": 16, "tiempo_s": 3.205, "completados": 4, "exitos": 1}
+[INFO] [1794159201.746706882] [gestor_episodios]: Deteniendo Kairo y bloqueando el accionamiento
+[INFO] [1794159205.142315027] [gestor_episodios]: Episodio listo: /mnt/c/ProyectoKairo/resultados/dqn/comparacion_politicas_4080_20261108_123136_J9goVe/original/simulacion/escenario_actual.json
+{"episodio": 5, "resultado": "colision", "pasos": 3, "tiempo_s": 0.6020000000000001, "completados": 5, "exitos": 1}
+[INFO] [1794159209.785173643] [gestor_episodios]: Deteniendo Kairo y bloqueando el accionamiento
+[INFO] [1794159212.928252446] [gestor_episodios]: Episodio listo: /mnt/c/ProyectoKairo/resultados/dqn/comparacion_politicas_4080_20261108_123136_J9goVe/original/simulacion/escenario_actual.json
+{"episodio": 6, "resultado": "tiempo_agotado", "pasos": 300, "tiempo_s": 60.0, "completados": 6, "exitos": 1}
+[INFO] [1794159383.213282453] [gestor_episodios]: Deteniendo Kairo y bloqueando el accionamiento
+[INFO] [1794159386.424588164] [gestor_episodios]: Episodio listo: /mnt/c/ProyectoKairo/resultados/dqn/comparacion_politicas_4080_20261108_123136_J9goVe/original/simulacion/escenario_actual.json
+{"episodio": 7, "resultado": "colision", "pasos": 15, "tiempo_s": 3.0, "completados": 7, "exitos": 1}
+[INFO] [1794159397.679348686] [gestor_episodios]: Deteniendo Kairo y bloqueando el accionamiento
+[INFO] [1794159401.295287872] [gestor_episodios]: Episodio listo: /mnt/c/ProyectoKairo/resultados/dqn/comparacion_politicas_4080_20261108_123136_J9goVe/original/simulacion/escenario_actual.json
+{"episodio": 8, "resultado": "meta", "pasos": 24, "tiempo_s": 4.8020000000000005, "completados": 8, "exitos": 2}
+[INFO] [1794159416.069162962] [gestor_episodios]: Deteniendo Kairo y bloqueando el accionamiento
+[INFO] [1794159419.656220964] [gestor_episodios]: Episodio listo: /mnt/c/ProyectoKairo/resultados/dqn/comparacion_politicas_4080_20261108_123136_J9goVe/original/simulacion/escenario_actual.json
+{"episodio": 9, "resultado": "colision", "pasos": 30, "tiempo_s": 6.011, "completados": 9, "exitos": 2}
+[INFO] [1794159437.196116253] [gestor_episodios]: Deteniendo Kairo y bloqueando el accionamiento
+[INFO] [1794159440.788279426] [gestor_episodios]: Episodio listo: /mnt/c/ProyectoKairo/resultados/dqn/comparacion_politicas_4080_20261108_123136_J9goVe/original/simulacion/escenario_actual.json
+{"episodio": 10, "resultado": "meta", "pasos": 32, "tiempo_s": 6.4110000000000005, "completados": 10, "exitos": 3}
+[INFO] [1794159460.802341828] [gestor_episodios]: Deteniendo Kairo y bloqueando el accionamiento
+[INFO] [1794159464.322142517] [gestor_episodios]: Episodio listo: /mnt/c/ProyectoKairo/resultados/dqn/comparacion_politicas_4080_20261108_123136_J9goVe/original/simulacion/escenario_actual.json
+{"episodio": 11, "resultado": "colision", "pasos": 50, "tiempo_s": 10.003, "completados": 11, "exitos": 3}
+[INFO] [1794159500.634670566] [gestor_episodios]: Deteniendo Kairo y bloqueando el accionamiento
+[INFO] [1794159504.388503985] [gestor_episodios]: Episodio listo: /mnt/c/ProyectoKairo/resultados/dqn/comparacion_politicas_4080_20261108_123136_J9goVe/original/simulacion/escenario_actual.json
+{"episodio": 12, "resultado": "colision", "pasos": 43, "tiempo_s": 8.603, "completados": 12, "exitos": 3}
+[INFO] [1794159533.551736105] [gestor_episodios]: Deteniendo Kairo y bloqueando el accionamiento
+[INFO] [1794159537.024925515] [gestor_episodios]: Episodio listo: /mnt/c/ProyectoKairo/resultados/dqn/comparacion_politicas_4080_20261108_123136_J9goVe/original/simulacion/escenario_actual.json
+{"episodio": 13, "resultado": "colision", "pasos": 42, "tiempo_s": 8.402000000000001, "completados": 13, "exitos": 3}
+[INFO] [1794159560.683742854] [gestor_episodios]: Deteniendo Kairo y bloqueando el accionamiento
+[INFO] [1794159564.228438820] [gestor_episodios]: Episodio listo: /mnt/c/ProyectoKairo/resultados/dqn/comparacion_politicas_4080_20261108_123136_J9goVe/original/simulacion/escenario_actual.json
+{"episodio": 14, "resultado": "colision", "pasos": 67, "tiempo_s": 13.406, "completados": 14, "exitos": 3}
+[INFO] [1794159604.923573416] [gestor_episodios]: Deteniendo Kairo y bloqueando el accionamiento
+[INFO] [1794159608.178788766] [gestor_episodios]: Episodio listo: /mnt/c/ProyectoKairo/resultados/dqn/comparacion_politicas_4080_20261108_123136_J9goVe/original/simulacion/escenario_actual.json
+{"episodio": 15, "resultado": "tiempo_agotado", "pasos": 300, "tiempo_s": 60.0, "completados": 15, "exitos": 3}
+[INFO] [1794159777.958102584] [gestor_episodios]: Deteniendo Kairo y bloqueando el accionamiento
+[INFO] [1794159781.989360709] [gestor_episodios]: Episodio listo: /mnt/c/ProyectoKairo/resultados/dqn/comparacion_politicas_4080_20261108_123136_J9goVe/original/simulacion/escenario_actual.json
+{"episodio": 16, "resultado": "colision", "pasos": 21, "tiempo_s": 4.206, "completados": 16, "exitos": 3}
+[INFO] [1794159796.591292095] [gestor_episodios]: Deteniendo Kairo y bloqueando el accionamiento
+[INFO] [1794159800.564114433] [gestor_episodios]: Episodio listo: /mnt/c/ProyectoKairo/resultados/dqn/comparacion_politicas_4080_20261108_123136_J9goVe/original/simulacion/escenario_actual.json
+{"episodio": 17, "resultado": "meta", "pasos": 33, "tiempo_s": 6.615, "completados": 17, "exitos": 4}
+[INFO] [1794159820.960201639] [gestor_episodios]: Deteniendo Kairo y bloqueando el accionamiento
+[INFO] [1794159824.401702968] [gestor_episodios]: Episodio listo: /mnt/c/ProyectoKairo/resultados/dqn/comparacion_politicas_4080_20261108_123136_J9goVe/original/simulacion/escenario_actual.json
+{"episodio": 18, "resultado": "meta", "pasos": 28, "tiempo_s": 5.622000000000001, "completados": 18, "exitos": 5}
+[INFO] [1794159840.812576947] [gestor_episodios]: Deteniendo Kairo y bloqueando el accionamiento
+[INFO] [1794159844.276842908] [gestor_episodios]: Episodio listo: /mnt/c/ProyectoKairo/resultados/dqn/comparacion_politicas_4080_20261108_123136_J9goVe/original/simulacion/escenario_actual.json
+{"episodio": 19, "resultado": "meta", "pasos": 33, "tiempo_s": 6.604, "completados": 19, "exitos": 6}
+[INFO] [1794159863.507971409] [gestor_episodios]: Deteniendo Kairo y bloqueando el accionamiento
+[INFO] [1794159866.831499773] [gestor_episodios]: Episodio listo: /mnt/c/ProyectoKairo/resultados/dqn/comparacion_politicas_4080_20261108_123136_J9goVe/original/simulacion/escenario_actual.json
+{"episodio": 20, "resultado": "tiempo_agotado", "pasos": 300, "tiempo_s": 60.0, "completados": 20, "exitos": 6}
+{
+  "episodios_validos": 20,
+  "episodios_solicitados": 20,
+  "muestra_completa": true,
+  "exitos": 6,
+  "colisiones": 11,
+  "tiempos_agotados": 3,
+  "tasa_exito": 0.3,
+  "tiempo_medio_s": 14.30655,
+  "longitud_media_m": 1.285176908220153,
+  "tiempo_medio_exitos_s": 6.010666666666667,
+  "longitud_media_exitos_m": 0.781166793983172,
+  "decisiones_con_tiempo": 1436,
+  "tiempo_decision_medio_ms": 0.26780467966441523,
+  "tiempo_decision_max_ms": 1.39955900010591,
+  "cumple_umbral_70_pct": false
+}

@@ -1,0 +1,177 @@
+{
+  "modelo_sha256": "9cb2950ddf1c65791329d717f40ef16522e029f22cb2f4bb1ff5d3538b86d4ef",
+  "metodo": "Pendiente local de yaw continuo: ventana +/-0.15 s, ampliable a +/-0.25 s si hay menos de 3 muestras.",
+  "criterio_frenado": "|w real| <=0.1 rad/s durante al menos 0.2 s",
+  "criterio_inversion": "w real en nuevo sentido con magnitud >=0.1 rad/s durante al menos 0.2 s",
+  "ensayos": [
+    {
+      "ensayo": "frenado_izquierda_0p8",
+      "modo": "frenado",
+      "sentido_inicial": "izquierda",
+      "permanencia_s": 0.8,
+      "cambio_real_orden_s": 0.8,
+      "w_previa_real_rad_s": 0.4996006469018309,
+      "intervalo_estimacion_previa_s": [
+        -0.49100000000000005,
+        -0.041000000000000036
+      ],
+      "latencia_umbral_s": 0.5589999999999999,
+      "umbral_no_observado": false,
+      "observacion_post_cambio_s": 1.9590000000000003,
+      "giro_post_cambio_rad": 0.2547778195098249,
+      "w_final_estimada_rad_s": -7.945314849751385e-15,
+      "tiempo_estimacion_final_s": 2.7590000000000003,
+      "muestras_velocidad_validas": 33,
+      "muestras": 33,
+      "max_intervalo_muestras_s": 0.25
+    },
+    {
+      "ensayo": "frenado_derecha_0p8",
+      "modo": "frenado",
+      "sentido_inicial": "derecha",
+      "permanencia_s": 0.8,
+      "cambio_real_orden_s": 0.8,
+      "w_previa_real_rad_s": -0.6676257412278791,
+      "intervalo_estimacion_previa_s": [
+        -0.29500000000000004,
+        -0.09499999999999997
+      ],
+      "latencia_umbral_s": 0.7050000000000001,
+      "umbral_no_observado": false,
+      "observacion_post_cambio_s": 1.9550000000000003,
+      "giro_post_cambio_rad": -0.2938067044116657,
+      "w_final_estimada_rad_s": 2.2827107420404112e-09,
+      "tiempo_estimacion_final_s": 2.7550000000000003,
+      "muestras_velocidad_validas": 47,
+      "muestras": 47,
+      "max_intervalo_muestras_s": 0.10000000000000031
+    },
+    {
+      "ensayo": "inversion_izquierda_0p8",
+      "modo": "inversion",
+      "sentido_inicial": "izquierda",
+      "permanencia_s": 0.8,
+      "cambio_real_orden_s": 0.8,
+      "w_previa_real_rad_s": 0.4852180316246773,
+      "intervalo_estimacion_previa_s": [
+        -0.34900000000000003,
+        -0.09899999999999998
+      ],
+      "latencia_umbral_s": 0.901,
+      "umbral_no_observado": false,
+      "observacion_post_cambio_s": 1.901,
+      "giro_post_cambio_rad": -0.31954263009319583,
+      "w_final_estimada_rad_s": -1.040332723116082,
+      "tiempo_estimacion_final_s": 2.701,
+      "muestras_velocidad_validas": 42,
+      "muestras": 42,
+      "max_intervalo_muestras_s": 0.15000000000000013
+    },
+    {
+      "ensayo": "inversion_derecha_0p8",
+      "modo": "inversion",
+      "sentido_inicial": "derecha",
+      "permanencia_s": 0.8,
+      "cambio_real_orden_s": 0.8,
+      "w_previa_real_rad_s": -0.7103024635820165,
+      "intervalo_estimacion_previa_s": [
+        -0.311,
+        -0.06099999999999994
+      ],
+      "latencia_umbral_s": 0.7890000000000001,
+      "umbral_no_observado": false,
+      "observacion_post_cambio_s": 1.989,
+      "giro_post_cambio_rad": 0.5179178564791266,
+      "w_final_estimada_rad_s": 1.1009430632708317,
+      "tiempo_estimacion_final_s": 2.789,
+      "muestras_velocidad_validas": 43,
+      "muestras": 43,
+      "max_intervalo_muestras_s": 0.20000000000000018
+    },
+    {
+      "ensayo": "frenado_izquierda_2p0",
+      "modo": "frenado",
+      "sentido_inicial": "izquierda",
+      "permanencia_s": 2.0,
+      "cambio_real_orden_s": 2.0,
+      "w_previa_real_rad_s": 0.959655838290678,
+      "intervalo_estimacion_previa_s": [
+        -0.34599999999999986,
+        -0.1459999999999999
+      ],
+      "latencia_umbral_s": 1.3040000000000003,
+      "umbral_no_observado": false,
+      "observacion_post_cambio_s": 1.9540000000000002,
+      "giro_post_cambio_rad": 0.5436989085404009,
+      "w_final_estimada_rad_s": 1.69993182557827e-08,
+      "tiempo_estimacion_final_s": 3.954,
+      "muestras_velocidad_validas": 47,
+      "muestras": 48,
+      "max_intervalo_muestras_s": 0.25000000000000044
+    },
+    {
+      "ensayo": "frenado_derecha_2p0",
+      "modo": "frenado",
+      "sentido_inicial": "derecha",
+      "permanencia_s": 2.0,
+      "cambio_real_orden_s": 2.0,
+      "w_previa_real_rad_s": -1.1303652529211368,
+      "intervalo_estimacion_previa_s": [
+        -0.2889999999999999,
+        -0.08899999999999997
+      ],
+      "latencia_umbral_s": null,
+      "umbral_no_observado": true,
+      "observacion_post_cambio_s": 1.9610000000000003,
+      "giro_post_cambio_rad": -1.6272206506203901,
+      "w_final_estimada_rad_s": -0.34297391161052393,
+      "tiempo_estimacion_final_s": 3.9610000000000003,
+      "muestras_velocidad_validas": 58,
+      "muestras": 58,
+      "max_intervalo_muestras_s": 0.25
+    },
+    {
+      "ensayo": "inversion_izquierda_2p0",
+      "modo": "inversion",
+      "sentido_inicial": "izquierda",
+      "permanencia_s": 2.0,
+      "cambio_real_orden_s": 2.0,
+      "w_previa_real_rad_s": 1.0605927858423674,
+      "intervalo_estimacion_previa_s": [
+        -0.32599999999999985,
+        -0.07599999999999985
+      ],
+      "latencia_umbral_s": 1.1740000000000004,
+      "umbral_no_observado": false,
+      "observacion_post_cambio_s": 1.9740000000000002,
+      "giro_post_cambio_rad": 0.26272194868187393,
+      "w_final_estimada_rad_s": -0.8761480411102557,
+      "tiempo_estimacion_final_s": 3.974,
+      "muestras_velocidad_validas": 54,
+      "muestras": 54,
+      "max_intervalo_muestras_s": 0.2999999999999998
+    },
+    {
+      "ensayo": "inversion_derecha_2p0",
+      "modo": "inversion",
+      "sentido_inicial": "derecha",
+      "permanencia_s": 2.0,
+      "cambio_real_orden_s": 2.0,
+      "w_previa_real_rad_s": -1.1930208390272006,
+      "intervalo_estimacion_previa_s": [
+        -0.30899999999999994,
+        -0.1589999999999998
+      ],
+      "latencia_umbral_s": 1.2910000000000004,
+      "umbral_no_observado": false,
+      "observacion_post_cambio_s": 1.991,
+      "giro_post_cambio_rad": -0.24814746988458114,
+      "w_final_estimada_rad_s": 0.8852319884088732,
+      "tiempo_estimacion_final_s": 3.991,
+      "muestras_velocidad_validas": 59,
+      "muestras": 59,
+      "max_intervalo_muestras_s": 0.15000000000000036
+    }
+  ],
+  "limite": "Una ejecuci\u00f3n por condici\u00f3n; estimaci\u00f3n suavizada, no latencia exacta del actuador."
+}

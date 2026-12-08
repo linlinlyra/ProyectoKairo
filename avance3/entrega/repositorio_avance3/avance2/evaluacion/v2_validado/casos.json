@@ -1,0 +1,1482 @@
+{
+  "semilla": 4200,
+  "fuente_pose": "mundo_idealizado",
+  "dt": 0.2,
+  "max_pasos": 300,
+  "casos": [
+    {
+      "nombre": "sin_obstaculos",
+      "tipo": "canonico",
+      "escenario": {
+        "semilla": 4200,
+        "episodio": 1001,
+        "mundo": "arena_2x2",
+        "resolucion_m": 0.05,
+        "robot": {
+          "nombre": "Kairo",
+          "x": -0.7,
+          "y": 0.0,
+          "z": 0.1,
+          "yaw_rad": 0.0
+        },
+        "meta": {
+          "x": 0.7,
+          "y": 0.0
+        },
+        "obstaculos": [
+          {
+            "nombre": "cilindro_01",
+            "x": 3.0,
+            "y": 3.0,
+            "z": 0.125
+          },
+          {
+            "nombre": "cilindro_02",
+            "x": 3.25,
+            "y": 3.0,
+            "z": 0.125
+          },
+          {
+            "nombre": "cilindro_03",
+            "x": 3.5,
+            "y": 3.0,
+            "z": 0.125
+          },
+          {
+            "nombre": "cilindro_04",
+            "x": 3.75,
+            "y": 3.0,
+            "z": 0.125
+          },
+          {
+            "nombre": "cilindro_05",
+            "x": 4.0,
+            "y": 3.0,
+            "z": 0.125
+          },
+          {
+            "nombre": "cilindro_06",
+            "x": 4.25,
+            "y": 3.0,
+            "z": 0.125
+          }
+        ],
+        "verificacion": "Caso can\u00f3nico Avance 2; cilindros no usados retirados fuera de la arena",
+        "intentos": 1,
+        "caso": "sin_obstaculos"
+      }
+    },
+    {
+      "nombre": "obstaculo_frontal",
+      "tipo": "canonico",
+      "escenario": {
+        "semilla": 4200,
+        "episodio": 1002,
+        "mundo": "arena_2x2",
+        "resolucion_m": 0.05,
+        "robot": {
+          "nombre": "Kairo",
+          "x": -0.7,
+          "y": 0.0,
+          "z": 0.1,
+          "yaw_rad": 0.0
+        },
+        "meta": {
+          "x": 0.7,
+          "y": 0.0
+        },
+        "obstaculos": [
+          {
+            "nombre": "cilindro_01",
+            "x": 0,
+            "y": 0,
+            "z": 0.125
+          },
+          {
+            "nombre": "cilindro_02",
+            "x": 3.25,
+            "y": 3.0,
+            "z": 0.125
+          },
+          {
+            "nombre": "cilindro_03",
+            "x": 3.5,
+            "y": 3.0,
+            "z": 0.125
+          },
+          {
+            "nombre": "cilindro_04",
+            "x": 3.75,
+            "y": 3.0,
+            "z": 0.125
+          },
+          {
+            "nombre": "cilindro_05",
+            "x": 4.0,
+            "y": 3.0,
+            "z": 0.125
+          },
+          {
+            "nombre": "cilindro_06",
+            "x": 4.25,
+            "y": 3.0,
+            "z": 0.125
+          }
+        ],
+        "verificacion": "Caso can\u00f3nico Avance 2; cilindros no usados retirados fuera de la arena",
+        "intentos": 2,
+        "caso": "obstaculo_frontal"
+      }
+    },
+    {
+      "nombre": "pasillo",
+      "tipo": "canonico",
+      "escenario": {
+        "semilla": 4200,
+        "episodio": 1003,
+        "mundo": "arena_2x2",
+        "resolucion_m": 0.05,
+        "robot": {
+          "nombre": "Kairo",
+          "x": -0.7,
+          "y": 0.0,
+          "z": 0.1,
+          "yaw_rad": 0.0
+        },
+        "meta": {
+          "x": 0.7,
+          "y": 0.0
+        },
+        "obstaculos": [
+          {
+            "nombre": "cilindro_01",
+            "x": -0.35,
+            "y": -0.28,
+            "z": 0.125
+          },
+          {
+            "nombre": "cilindro_02",
+            "x": -0.35,
+            "y": 0.28,
+            "z": 0.125
+          },
+          {
+            "nombre": "cilindro_03",
+            "x": 0,
+            "y": -0.28,
+            "z": 0.125
+          },
+          {
+            "nombre": "cilindro_04",
+            "x": 0,
+            "y": 0.28,
+            "z": 0.125
+          },
+          {
+            "nombre": "cilindro_05",
+            "x": 0.35,
+            "y": -0.28,
+            "z": 0.125
+          },
+          {
+            "nombre": "cilindro_06",
+            "x": 0.35,
+            "y": 0.28,
+            "z": 0.125
+          }
+        ],
+        "verificacion": "Caso can\u00f3nico Avance 2; cilindros no usados retirados fuera de la arena",
+        "intentos": 2,
+        "caso": "pasillo"
+      }
+    },
+    {
+      "nombre": "obstaculos_U",
+      "tipo": "canonico",
+      "escenario": {
+        "semilla": 4200,
+        "episodio": 1004,
+        "mundo": "arena_2x2",
+        "resolucion_m": 0.05,
+        "robot": {
+          "nombre": "Kairo",
+          "x": -0.1,
+          "y": 0.0,
+          "z": 0.1,
+          "yaw_rad": 0.0
+        },
+        "meta": {
+          "x": 0.7,
+          "y": 0.0
+        },
+        "obstaculos": [
+          {
+            "nombre": "cilindro_01",
+            "x": 0.25,
+            "y": -0.2,
+            "z": 0.125
+          },
+          {
+            "nombre": "cilindro_02",
+            "x": 0.25,
+            "y": 0,
+            "z": 0.125
+          },
+          {
+            "nombre": "cilindro_03",
+            "x": 0.25,
+            "y": 0.2,
+            "z": 0.125
+          },
+          {
+            "nombre": "cilindro_04",
+            "x": -0.05,
+            "y": 0.3,
+            "z": 0.125
+          },
+          {
+            "nombre": "cilindro_05",
+            "x": -0.35,
+            "y": 0.3,
+            "z": 0.125
+          },
+          {
+            "nombre": "cilindro_06",
+            "x": -0.15,
+            "y": -0.3,
+            "z": 0.125
+          }
+        ],
+        "verificacion": "Caso can\u00f3nico Avance 2; cilindros no usados retirados fuera de la arena",
+        "intentos": 2,
+        "caso": "obstaculos_U"
+      }
+    },
+    {
+      "nombre": "aleatorio_01",
+      "tipo": "aleatorio",
+      "escenario": {
+        "semilla": 4200,
+        "episodio": 1,
+        "mundo": "arena_2x2",
+        "resolucion_m": 0.05,
+        "robot": {
+          "nombre": "Kairo",
+          "x": -0.778,
+          "y": 0.066,
+          "z": 0.1,
+          "yaw_rad": -0.0083
+        },
+        "meta": {
+          "x": -0.305,
+          "y": -0.751
+        },
+        "obstaculos": [
+          {
+            "nombre": "cilindro_01",
+            "x": -0.106,
+            "y": -0.409,
+            "z": 0.125
+          },
+          {
+            "nombre": "cilindro_02",
+            "x": -0.165,
+            "y": 0.179,
+            "z": 0.125
+          },
+          {
+            "nombre": "cilindro_03",
+            "x": -0.884,
+            "y": -0.328,
+            "z": 0.125
+          },
+          {
+            "nombre": "cilindro_04",
+            "x": 0.655,
+            "y": 0.163,
+            "z": 0.125
+          },
+          {
+            "nombre": "cilindro_05",
+            "x": 0.356,
+            "y": -0.36,
+            "z": 0.125
+          },
+          {
+            "nombre": "cilindro_06",
+            "x": 0.013,
+            "y": 0.516,
+            "z": 0.125
+          }
+        ],
+        "verificacion": "Conectividad aproximada en rejilla 0.05 m, obstaculos inflados",
+        "intentos": 1
+      }
+    },
+    {
+      "nombre": "aleatorio_02",
+      "tipo": "aleatorio",
+      "escenario": {
+        "semilla": 4200,
+        "episodio": 2,
+        "mundo": "arena_2x2",
+        "resolucion_m": 0.05,
+        "robot": {
+          "nombre": "Kairo",
+          "x": 0.074,
+          "y": -0.686,
+          "z": 0.1,
+          "yaw_rad": 2.12134
+        },
+        "meta": {
+          "x": -0.485,
+          "y": -0.01
+        },
+        "obstaculos": [
+          {
+            "nombre": "cilindro_01",
+            "x": -0.372,
+            "y": -0.318,
+            "z": 0.125
+          },
+          {
+            "nombre": "cilindro_02",
+            "x": -0.516,
+            "y": 0.372,
+            "z": 0.125
+          },
+          {
+            "nombre": "cilindro_03",
+            "x": 0.75,
+            "y": 0.658,
+            "z": 0.125
+          },
+          {
+            "nombre": "cilindro_04",
+            "x": -0.746,
+            "y": -0.331,
+            "z": 0.125
+          },
+          {
+            "nombre": "cilindro_05",
+            "x": 0.664,
+            "y": -0.234,
+            "z": 0.125
+          },
+          {
+            "nombre": "cilindro_06",
+            "x": 0.443,
+            "y": 0.29,
+            "z": 0.125
+          }
+        ],
+        "verificacion": "Conectividad aproximada en rejilla 0.05 m, obstaculos inflados",
+        "intentos": 1
+      }
+    },
+    {
+      "nombre": "aleatorio_03",
+      "tipo": "aleatorio",
+      "escenario": {
+        "semilla": 4200,
+        "episodio": 3,
+        "mundo": "arena_2x2",
+        "resolucion_m": 0.05,
+        "robot": {
+          "nombre": "Kairo",
+          "x": -0.718,
+          "y": 0.302,
+          "z": 0.1,
+          "yaw_rad": 2.28509
+        },
+        "meta": {
+          "x": 0.25,
+          "y": 0.612
+        },
+        "obstaculos": [
+          {
+            "nombre": "cilindro_01",
+            "x": 0.584,
+            "y": -0.88,
+            "z": 0.125
+          },
+          {
+            "nombre": "cilindro_02",
+            "x": 0.018,
+            "y": -0.811,
+            "z": 0.125
+          },
+          {
+            "nombre": "cilindro_03",
+            "x": -0.431,
+            "y": 0.836,
+            "z": 0.125
+          },
+          {
+            "nombre": "cilindro_04",
+            "x": -0.637,
+            "y": 0.61,
+            "z": 0.125
+          },
+          {
+            "nombre": "cilindro_05",
+            "x": 0.868,
+            "y": -0.331,
+            "z": 0.125
+          },
+          {
+            "nombre": "cilindro_06",
+            "x": -0.633,
+            "y": -0.71,
+            "z": 0.125
+          }
+        ],
+        "verificacion": "Conectividad aproximada en rejilla 0.05 m, obstaculos inflados",
+        "intentos": 1
+      }
+    },
+    {
+      "nombre": "aleatorio_04",
+      "tipo": "aleatorio",
+      "escenario": {
+        "semilla": 4200,
+        "episodio": 4,
+        "mundo": "arena_2x2",
+        "resolucion_m": 0.05,
+        "robot": {
+          "nombre": "Kairo",
+          "x": -0.799,
+          "y": -0.142,
+          "z": 0.1,
+          "yaw_rad": 0.6967
+        },
+        "meta": {
+          "x": 0.274,
+          "y": 0.572
+        },
+        "obstaculos": [
+          {
+            "nombre": "cilindro_01",
+            "x": -0.628,
+            "y": -0.403,
+            "z": 0.125
+          },
+          {
+            "nombre": "cilindro_02",
+            "x": 0.586,
+            "y": -0.053,
+            "z": 0.125
+          },
+          {
+            "nombre": "cilindro_03",
+            "x": -0.253,
+            "y": -0.025,
+            "z": 0.125
+          },
+          {
+            "nombre": "cilindro_04",
+            "x": 0.063,
+            "y": -0.42,
+            "z": 0.125
+          },
+          {
+            "nombre": "cilindro_05",
+            "x": -0.71,
+            "y": 0.753,
+            "z": 0.125
+          },
+          {
+            "nombre": "cilindro_06",
+            "x": -0.603,
+            "y": 0.239,
+            "z": 0.125
+          }
+        ],
+        "verificacion": "Conectividad aproximada en rejilla 0.05 m, obstaculos inflados",
+        "intentos": 1
+      }
+    },
+    {
+      "nombre": "aleatorio_05",
+      "tipo": "aleatorio",
+      "escenario": {
+        "semilla": 4200,
+        "episodio": 5,
+        "mundo": "arena_2x2",
+        "resolucion_m": 0.05,
+        "robot": {
+          "nombre": "Kairo",
+          "x": -0.139,
+          "y": 0.432,
+          "z": 0.1,
+          "yaw_rad": 2.15834
+        },
+        "meta": {
+          "x": 0.249,
+          "y": -0.273
+        },
+        "obstaculos": [
+          {
+            "nombre": "cilindro_01",
+            "x": -0.048,
+            "y": -0.407,
+            "z": 0.125
+          },
+          {
+            "nombre": "cilindro_02",
+            "x": 0.887,
+            "y": 0.648,
+            "z": 0.125
+          },
+          {
+            "nombre": "cilindro_03",
+            "x": 0.58,
+            "y": 0.449,
+            "z": 0.125
+          },
+          {
+            "nombre": "cilindro_04",
+            "x": -0.385,
+            "y": 0.807,
+            "z": 0.125
+          },
+          {
+            "nombre": "cilindro_05",
+            "x": -0.781,
+            "y": -0.306,
+            "z": 0.125
+          },
+          {
+            "nombre": "cilindro_06",
+            "x": -0.361,
+            "y": -0.751,
+            "z": 0.125
+          }
+        ],
+        "verificacion": "Conectividad aproximada en rejilla 0.05 m, obstaculos inflados",
+        "intentos": 1
+      }
+    },
+    {
+      "nombre": "aleatorio_06",
+      "tipo": "aleatorio",
+      "escenario": {
+        "semilla": 4200,
+        "episodio": 6,
+        "mundo": "arena_2x2",
+        "resolucion_m": 0.05,
+        "robot": {
+          "nombre": "Kairo",
+          "x": -0.535,
+          "y": 0.79,
+          "z": 0.1,
+          "yaw_rad": 0.29502
+        },
+        "meta": {
+          "x": 0.481,
+          "y": -0.058
+        },
+        "obstaculos": [
+          {
+            "nombre": "cilindro_01",
+            "x": 0.322,
+            "y": -0.446,
+            "z": 0.125
+          },
+          {
+            "nombre": "cilindro_02",
+            "x": -0.243,
+            "y": 0.364,
+            "z": 0.125
+          },
+          {
+            "nombre": "cilindro_03",
+            "x": -0.555,
+            "y": 0.511,
+            "z": 0.125
+          },
+          {
+            "nombre": "cilindro_04",
+            "x": 0.821,
+            "y": -0.83,
+            "z": 0.125
+          },
+          {
+            "nombre": "cilindro_05",
+            "x": 0.807,
+            "y": 0.434,
+            "z": 0.125
+          },
+          {
+            "nombre": "cilindro_06",
+            "x": -0.37,
+            "y": -0.218,
+            "z": 0.125
+          }
+        ],
+        "verificacion": "Conectividad aproximada en rejilla 0.05 m, obstaculos inflados",
+        "intentos": 1
+      }
+    },
+    {
+      "nombre": "aleatorio_07",
+      "tipo": "aleatorio",
+      "escenario": {
+        "semilla": 4200,
+        "episodio": 7,
+        "mundo": "arena_2x2",
+        "resolucion_m": 0.05,
+        "robot": {
+          "nombre": "Kairo",
+          "x": 0.207,
+          "y": -0.211,
+          "z": 0.1,
+          "yaw_rad": -0.96894
+        },
+        "meta": {
+          "x": -0.609,
+          "y": -0.33
+        },
+        "obstaculos": [
+          {
+            "nombre": "cilindro_01",
+            "x": 0.488,
+            "y": -0.784,
+            "z": 0.125
+          },
+          {
+            "nombre": "cilindro_02",
+            "x": 0.141,
+            "y": -0.866,
+            "z": 0.125
+          },
+          {
+            "nombre": "cilindro_03",
+            "x": 0.805,
+            "y": -0.683,
+            "z": 0.125
+          },
+          {
+            "nombre": "cilindro_04",
+            "x": -0.413,
+            "y": 0.436,
+            "z": 0.125
+          },
+          {
+            "nombre": "cilindro_05",
+            "x": -0.29,
+            "y": -0.061,
+            "z": 0.125
+          },
+          {
+            "nombre": "cilindro_06",
+            "x": 0.113,
+            "y": 0.674,
+            "z": 0.125
+          }
+        ],
+        "verificacion": "Conectividad aproximada en rejilla 0.05 m, obstaculos inflados",
+        "intentos": 1
+      }
+    },
+    {
+      "nombre": "aleatorio_08",
+      "tipo": "aleatorio",
+      "escenario": {
+        "semilla": 4200,
+        "episodio": 8,
+        "mundo": "arena_2x2",
+        "resolucion_m": 0.05,
+        "robot": {
+          "nombre": "Kairo",
+          "x": -0.221,
+          "y": 0.682,
+          "z": 0.1,
+          "yaw_rad": 2.47854
+        },
+        "meta": {
+          "x": -0.387,
+          "y": -0.368
+        },
+        "obstaculos": [
+          {
+            "nombre": "cilindro_01",
+            "x": -0.797,
+            "y": 0.497,
+            "z": 0.125
+          },
+          {
+            "nombre": "cilindro_02",
+            "x": -0.012,
+            "y": 0.168,
+            "z": 0.125
+          },
+          {
+            "nombre": "cilindro_03",
+            "x": -0.285,
+            "y": 0.242,
+            "z": 0.125
+          },
+          {
+            "nombre": "cilindro_04",
+            "x": -0.886,
+            "y": 0.81,
+            "z": 0.125
+          },
+          {
+            "nombre": "cilindro_05",
+            "x": -0.893,
+            "y": -0.163,
+            "z": 0.125
+          },
+          {
+            "nombre": "cilindro_06",
+            "x": 0.55,
+            "y": -0.371,
+            "z": 0.125
+          }
+        ],
+        "verificacion": "Conectividad aproximada en rejilla 0.05 m, obstaculos inflados",
+        "intentos": 1
+      }
+    },
+    {
+      "nombre": "aleatorio_09",
+      "tipo": "aleatorio",
+      "escenario": {
+        "semilla": 4200,
+        "episodio": 9,
+        "mundo": "arena_2x2",
+        "resolucion_m": 0.05,
+        "robot": {
+          "nombre": "Kairo",
+          "x": 0.701,
+          "y": 0.833,
+          "z": 0.1,
+          "yaw_rad": -0.62919
+        },
+        "meta": {
+          "x": 0.014,
+          "y": -0.491
+        },
+        "obstaculos": [
+          {
+            "nombre": "cilindro_01",
+            "x": -0.101,
+            "y": 0.066,
+            "z": 0.125
+          },
+          {
+            "nombre": "cilindro_02",
+            "x": -0.683,
+            "y": -0.421,
+            "z": 0.125
+          },
+          {
+            "nombre": "cilindro_03",
+            "x": -0.471,
+            "y": 0.486,
+            "z": 0.125
+          },
+          {
+            "nombre": "cilindro_04",
+            "x": 0.345,
+            "y": -0.814,
+            "z": 0.125
+          },
+          {
+            "nombre": "cilindro_05",
+            "x": 0.293,
+            "y": 0.009,
+            "z": 0.125
+          },
+          {
+            "nombre": "cilindro_06",
+            "x": 0.625,
+            "y": -0.882,
+            "z": 0.125
+          }
+        ],
+        "verificacion": "Conectividad aproximada en rejilla 0.05 m, obstaculos inflados",
+        "intentos": 1
+      }
+    },
+    {
+      "nombre": "aleatorio_10",
+      "tipo": "aleatorio",
+      "escenario": {
+        "semilla": 4200,
+        "episodio": 10,
+        "mundo": "arena_2x2",
+        "resolucion_m": 0.05,
+        "robot": {
+          "nombre": "Kairo",
+          "x": 0.116,
+          "y": -0.541,
+          "z": 0.1,
+          "yaw_rad": -1.63503
+        },
+        "meta": {
+          "x": -0.46,
+          "y": 0.243
+        },
+        "obstaculos": [
+          {
+            "nombre": "cilindro_01",
+            "x": 0.764,
+            "y": -0.429,
+            "z": 0.125
+          },
+          {
+            "nombre": "cilindro_02",
+            "x": 0.114,
+            "y": -0.152,
+            "z": 0.125
+          },
+          {
+            "nombre": "cilindro_03",
+            "x": -0.562,
+            "y": -0.139,
+            "z": 0.125
+          },
+          {
+            "nombre": "cilindro_04",
+            "x": 0.514,
+            "y": -0.531,
+            "z": 0.125
+          },
+          {
+            "nombre": "cilindro_05",
+            "x": -0.822,
+            "y": 0.153,
+            "z": 0.125
+          },
+          {
+            "nombre": "cilindro_06",
+            "x": 0.387,
+            "y": 0.23,
+            "z": 0.125
+          }
+        ],
+        "verificacion": "Conectividad aproximada en rejilla 0.05 m, obstaculos inflados",
+        "intentos": 1
+      }
+    },
+    {
+      "nombre": "aleatorio_11",
+      "tipo": "aleatorio",
+      "escenario": {
+        "semilla": 4200,
+        "episodio": 11,
+        "mundo": "arena_2x2",
+        "resolucion_m": 0.05,
+        "robot": {
+          "nombre": "Kairo",
+          "x": -0.541,
+          "y": -0.296,
+          "z": 0.1,
+          "yaw_rad": 1.44853
+        },
+        "meta": {
+          "x": 0.078,
+          "y": -0.005
+        },
+        "obstaculos": [
+          {
+            "nombre": "cilindro_01",
+            "x": -0.506,
+            "y": 0.485,
+            "z": 0.125
+          },
+          {
+            "nombre": "cilindro_02",
+            "x": 0.888,
+            "y": 0.776,
+            "z": 0.125
+          },
+          {
+            "nombre": "cilindro_03",
+            "x": -0.0,
+            "y": -0.446,
+            "z": 0.125
+          },
+          {
+            "nombre": "cilindro_04",
+            "x": -0.118,
+            "y": -0.734,
+            "z": 0.125
+          },
+          {
+            "nombre": "cilindro_05",
+            "x": 0.251,
+            "y": 0.357,
+            "z": 0.125
+          },
+          {
+            "nombre": "cilindro_06",
+            "x": -0.835,
+            "y": 0.648,
+            "z": 0.125
+          }
+        ],
+        "verificacion": "Conectividad aproximada en rejilla 0.05 m, obstaculos inflados",
+        "intentos": 2
+      }
+    },
+    {
+      "nombre": "aleatorio_12",
+      "tipo": "aleatorio",
+      "escenario": {
+        "semilla": 4200,
+        "episodio": 12,
+        "mundo": "arena_2x2",
+        "resolucion_m": 0.05,
+        "robot": {
+          "nombre": "Kairo",
+          "x": 0.839,
+          "y": -0.362,
+          "z": 0.1,
+          "yaw_rad": 1.22031
+        },
+        "meta": {
+          "x": 0.422,
+          "y": 0.62
+        },
+        "obstaculos": [
+          {
+            "nombre": "cilindro_01",
+            "x": 0.088,
+            "y": -0.285,
+            "z": 0.125
+          },
+          {
+            "nombre": "cilindro_02",
+            "x": -0.571,
+            "y": -0.643,
+            "z": 0.125
+          },
+          {
+            "nombre": "cilindro_03",
+            "x": -0.546,
+            "y": 0.129,
+            "z": 0.125
+          },
+          {
+            "nombre": "cilindro_04",
+            "x": 0.702,
+            "y": 0.033,
+            "z": 0.125
+          },
+          {
+            "nombre": "cilindro_05",
+            "x": -0.727,
+            "y": 0.498,
+            "z": 0.125
+          },
+          {
+            "nombre": "cilindro_06",
+            "x": 0.208,
+            "y": 0.853,
+            "z": 0.125
+          }
+        ],
+        "verificacion": "Conectividad aproximada en rejilla 0.05 m, obstaculos inflados",
+        "intentos": 4
+      }
+    },
+    {
+      "nombre": "aleatorio_13",
+      "tipo": "aleatorio",
+      "escenario": {
+        "semilla": 4200,
+        "episodio": 13,
+        "mundo": "arena_2x2",
+        "resolucion_m": 0.05,
+        "robot": {
+          "nombre": "Kairo",
+          "x": 0.083,
+          "y": 0.216,
+          "z": 0.1,
+          "yaw_rad": 2.06506
+        },
+        "meta": {
+          "x": -0.564,
+          "y": 0.288
+        },
+        "obstaculos": [
+          {
+            "nombre": "cilindro_01",
+            "x": 0.415,
+            "y": -0.875,
+            "z": 0.125
+          },
+          {
+            "nombre": "cilindro_02",
+            "x": 0.738,
+            "y": 0.414,
+            "z": 0.125
+          },
+          {
+            "nombre": "cilindro_03",
+            "x": 0.526,
+            "y": -0.511,
+            "z": 0.125
+          },
+          {
+            "nombre": "cilindro_04",
+            "x": -0.264,
+            "y": 0.369,
+            "z": 0.125
+          },
+          {
+            "nombre": "cilindro_05",
+            "x": -0.003,
+            "y": -0.679,
+            "z": 0.125
+          },
+          {
+            "nombre": "cilindro_06",
+            "x": 0.342,
+            "y": 0.389,
+            "z": 0.125
+          }
+        ],
+        "verificacion": "Conectividad aproximada en rejilla 0.05 m, obstaculos inflados",
+        "intentos": 3
+      }
+    },
+    {
+      "nombre": "aleatorio_14",
+      "tipo": "aleatorio",
+      "escenario": {
+        "semilla": 4200,
+        "episodio": 14,
+        "mundo": "arena_2x2",
+        "resolucion_m": 0.05,
+        "robot": {
+          "nombre": "Kairo",
+          "x": 0.478,
+          "y": 0.71,
+          "z": 0.1,
+          "yaw_rad": -1.7397
+        },
+        "meta": {
+          "x": 0.377,
+          "y": 0.064
+        },
+        "obstaculos": [
+          {
+            "nombre": "cilindro_01",
+            "x": -0.715,
+            "y": -0.716,
+            "z": 0.125
+          },
+          {
+            "nombre": "cilindro_02",
+            "x": -0.357,
+            "y": 0.124,
+            "z": 0.125
+          },
+          {
+            "nombre": "cilindro_03",
+            "x": 0.433,
+            "y": 0.397,
+            "z": 0.125
+          },
+          {
+            "nombre": "cilindro_04",
+            "x": -0.4,
+            "y": 0.5,
+            "z": 0.125
+          },
+          {
+            "nombre": "cilindro_05",
+            "x": 0.343,
+            "y": -0.337,
+            "z": 0.125
+          },
+          {
+            "nombre": "cilindro_06",
+            "x": 0.742,
+            "y": -0.094,
+            "z": 0.125
+          }
+        ],
+        "verificacion": "Conectividad aproximada en rejilla 0.05 m, obstaculos inflados",
+        "intentos": 1
+      }
+    },
+    {
+      "nombre": "aleatorio_15",
+      "tipo": "aleatorio",
+      "escenario": {
+        "semilla": 4200,
+        "episodio": 15,
+        "mundo": "arena_2x2",
+        "resolucion_m": 0.05,
+        "robot": {
+          "nombre": "Kairo",
+          "x": -0.347,
+          "y": 0.268,
+          "z": 0.1,
+          "yaw_rad": 2.24372
+        },
+        "meta": {
+          "x": -0.501,
+          "y": -0.611
+        },
+        "obstaculos": [
+          {
+            "nombre": "cilindro_01",
+            "x": 0.789,
+            "y": -0.402,
+            "z": 0.125
+          },
+          {
+            "nombre": "cilindro_02",
+            "x": -0.508,
+            "y": 0.882,
+            "z": 0.125
+          },
+          {
+            "nombre": "cilindro_03",
+            "x": -0.327,
+            "y": -0.251,
+            "z": 0.125
+          },
+          {
+            "nombre": "cilindro_04",
+            "x": 0.687,
+            "y": 0.854,
+            "z": 0.125
+          },
+          {
+            "nombre": "cilindro_05",
+            "x": -0.596,
+            "y": 0.403,
+            "z": 0.125
+          },
+          {
+            "nombre": "cilindro_06",
+            "x": 0.343,
+            "y": 0.639,
+            "z": 0.125
+          }
+        ],
+        "verificacion": "Conectividad aproximada en rejilla 0.05 m, obstaculos inflados",
+        "intentos": 1
+      }
+    },
+    {
+      "nombre": "aleatorio_16",
+      "tipo": "aleatorio",
+      "escenario": {
+        "semilla": 4200,
+        "episodio": 16,
+        "mundo": "arena_2x2",
+        "resolucion_m": 0.05,
+        "robot": {
+          "nombre": "Kairo",
+          "x": 0.31,
+          "y": -0.468,
+          "z": 0.1,
+          "yaw_rad": 2.25314
+        },
+        "meta": {
+          "x": 0.027,
+          "y": 0.606
+        },
+        "obstaculos": [
+          {
+            "nombre": "cilindro_01",
+            "x": -0.074,
+            "y": 0.364,
+            "z": 0.125
+          },
+          {
+            "nombre": "cilindro_02",
+            "x": -0.713,
+            "y": -0.196,
+            "z": 0.125
+          },
+          {
+            "nombre": "cilindro_03",
+            "x": -0.663,
+            "y": 0.866,
+            "z": 0.125
+          },
+          {
+            "nombre": "cilindro_04",
+            "x": 0.261,
+            "y": 0.097,
+            "z": 0.125
+          },
+          {
+            "nombre": "cilindro_05",
+            "x": 0.513,
+            "y": 0.624,
+            "z": 0.125
+          },
+          {
+            "nombre": "cilindro_06",
+            "x": -0.614,
+            "y": 0.593,
+            "z": 0.125
+          }
+        ],
+        "verificacion": "Conectividad aproximada en rejilla 0.05 m, obstaculos inflados",
+        "intentos": 1
+      }
+    },
+    {
+      "nombre": "aleatorio_17",
+      "tipo": "aleatorio",
+      "escenario": {
+        "semilla": 4200,
+        "episodio": 17,
+        "mundo": "arena_2x2",
+        "resolucion_m": 0.05,
+        "robot": {
+          "nombre": "Kairo",
+          "x": 0.77,
+          "y": 0.377,
+          "z": 0.1,
+          "yaw_rad": -1.74287
+        },
+        "meta": {
+          "x": -0.245,
+          "y": -0.014
+        },
+        "obstaculos": [
+          {
+            "nombre": "cilindro_01",
+            "x": 0.617,
+            "y": -0.866,
+            "z": 0.125
+          },
+          {
+            "nombre": "cilindro_02",
+            "x": 0.156,
+            "y": -0.78,
+            "z": 0.125
+          },
+          {
+            "nombre": "cilindro_03",
+            "x": -0.766,
+            "y": 0.018,
+            "z": 0.125
+          },
+          {
+            "nombre": "cilindro_04",
+            "x": 0.583,
+            "y": 0.723,
+            "z": 0.125
+          },
+          {
+            "nombre": "cilindro_05",
+            "x": 0.477,
+            "y": -0.117,
+            "z": 0.125
+          },
+          {
+            "nombre": "cilindro_06",
+            "x": 0.489,
+            "y": -0.387,
+            "z": 0.125
+          }
+        ],
+        "verificacion": "Conectividad aproximada en rejilla 0.05 m, obstaculos inflados",
+        "intentos": 1
+      }
+    },
+    {
+      "nombre": "aleatorio_18",
+      "tipo": "aleatorio",
+      "escenario": {
+        "semilla": 4200,
+        "episodio": 18,
+        "mundo": "arena_2x2",
+        "resolucion_m": 0.05,
+        "robot": {
+          "nombre": "Kairo",
+          "x": 0.212,
+          "y": 0.344,
+          "z": 0.1,
+          "yaw_rad": -0.59055
+        },
+        "meta": {
+          "x": -0.468,
+          "y": -0.268
+        },
+        "obstaculos": [
+          {
+            "nombre": "cilindro_01",
+            "x": -0.076,
+            "y": -0.554,
+            "z": 0.125
+          },
+          {
+            "nombre": "cilindro_02",
+            "x": 0.582,
+            "y": -0.495,
+            "z": 0.125
+          },
+          {
+            "nombre": "cilindro_03",
+            "x": 0.844,
+            "y": -0.065,
+            "z": 0.125
+          },
+          {
+            "nombre": "cilindro_04",
+            "x": -0.536,
+            "y": 0.019,
+            "z": 0.125
+          },
+          {
+            "nombre": "cilindro_05",
+            "x": 0.487,
+            "y": 0.421,
+            "z": 0.125
+          },
+          {
+            "nombre": "cilindro_06",
+            "x": -0.6,
+            "y": -0.838,
+            "z": 0.125
+          }
+        ],
+        "verificacion": "Conectividad aproximada en rejilla 0.05 m, obstaculos inflados",
+        "intentos": 1
+      }
+    },
+    {
+      "nombre": "aleatorio_19",
+      "tipo": "aleatorio",
+      "escenario": {
+        "semilla": 4200,
+        "episodio": 19,
+        "mundo": "arena_2x2",
+        "resolucion_m": 0.05,
+        "robot": {
+          "nombre": "Kairo",
+          "x": -0.358,
+          "y": 0.35,
+          "z": 0.1,
+          "yaw_rad": 1.35212
+        },
+        "meta": {
+          "x": 0.437,
+          "y": 0.811
+        },
+        "obstaculos": [
+          {
+            "nombre": "cilindro_01",
+            "x": -0.479,
+            "y": -0.852,
+            "z": 0.125
+          },
+          {
+            "nombre": "cilindro_02",
+            "x": -0.035,
+            "y": -0.469,
+            "z": 0.125
+          },
+          {
+            "nombre": "cilindro_03",
+            "x": -0.87,
+            "y": -0.381,
+            "z": 0.125
+          },
+          {
+            "nombre": "cilindro_04",
+            "x": 0.87,
+            "y": -0.642,
+            "z": 0.125
+          },
+          {
+            "nombre": "cilindro_05",
+            "x": 0.119,
+            "y": -0.824,
+            "z": 0.125
+          },
+          {
+            "nombre": "cilindro_06",
+            "x": -0.498,
+            "y": -0.436,
+            "z": 0.125
+          }
+        ],
+        "verificacion": "Conectividad aproximada en rejilla 0.05 m, obstaculos inflados",
+        "intentos": 1
+      }
+    },
+    {
+      "nombre": "aleatorio_20",
+      "tipo": "aleatorio",
+      "escenario": {
+        "semilla": 4200,
+        "episodio": 20,
+        "mundo": "arena_2x2",
+        "resolucion_m": 0.05,
+        "robot": {
+          "nombre": "Kairo",
+          "x": -0.162,
+          "y": 0.569,
+          "z": 0.1,
+          "yaw_rad": 1.29349
+        },
+        "meta": {
+          "x": -0.064,
+          "y": -0.835
+        },
+        "obstaculos": [
+          {
+            "nombre": "cilindro_01",
+            "x": 0.593,
+            "y": 0.733,
+            "z": 0.125
+          },
+          {
+            "nombre": "cilindro_02",
+            "x": 0.773,
+            "y": -0.054,
+            "z": 0.125
+          },
+          {
+            "nombre": "cilindro_03",
+            "x": -0.61,
+            "y": 0.606,
+            "z": 0.125
+          },
+          {
+            "nombre": "cilindro_04",
+            "x": 0.26,
+            "y": 0.497,
+            "z": 0.125
+          },
+          {
+            "nombre": "cilindro_05",
+            "x": -0.817,
+            "y": -0.138,
+            "z": 0.125
+          },
+          {
+            "nombre": "cilindro_06",
+            "x": -0.546,
+            "y": -0.642,
+            "z": 0.125
+          }
+        ],
+        "verificacion": "Conectividad aproximada en rejilla 0.05 m, obstaculos inflados",
+        "intentos": 2
+      }
+    }
+  ],
+  "atrapamiento": {
+    "ventana_s": 6,
+    "mejora_minima_m": 0.03,
+    "excursion_max_m": 0.3
+  },
+  "alcance": "24 escenarios pareados antes/despu\u00e9s; desarrollo Avance 2, no prueba final DQN"
+}

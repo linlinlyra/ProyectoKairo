@@ -1,0 +1,302 @@
+[
+  {
+    "episodio": 1,
+    "resultado_gazebo": "meta",
+    "resultado_replay_gym": "meta",
+    "muestras_geometria": 37,
+    "objeto_cercano_segun_odom": "pared",
+    "holgura_final_segun_odom_m": 0.2874067899199034,
+    "error_mediano_scan_m": -0.00017656086805256654,
+    "error_absoluto_p95_scan_m": 0.18061103046818305,
+    "pose_final_gazebo": [
+      -0.21443719442363193,
+      0.7125932100800966,
+      -3.0803200006399396
+    ]
+  },
+  {
+    "episodio": 2,
+    "resultado_gazebo": "meta",
+    "resultado_replay_gym": "meta",
+    "muestras_geometria": 45,
+    "objeto_cercano_segun_odom": "pared",
+    "holgura_final_segun_odom_m": 0.30233365354248454,
+    "error_mediano_scan_m": 0.00010934101489379344,
+    "error_absoluto_p95_scan_m": 0.02686505610422818,
+    "pose_final_gazebo": [
+      0.0036202010058201672,
+      0.6976663464575155,
+      2.143209995323519
+    ]
+  },
+  {
+    "episodio": 3,
+    "resultado_gazebo": "meta",
+    "resultado_replay_gym": "meta",
+    "muestras_geometria": 31,
+    "objeto_cercano_segun_odom": "cilindro_04",
+    "holgura_final_segun_odom_m": 0.42371818088139906,
+    "error_mediano_scan_m": 0.009798783227577768,
+    "error_absoluto_p95_scan_m": 0.11433410095166363,
+    "pose_final_gazebo": [
+      0.1790717716144138,
+      -0.23661625987898705,
+      1.0741499994036916
+    ]
+  },
+  {
+    "episodio": 4,
+    "resultado_gazebo": "colision",
+    "resultado_replay_gym": "meta",
+    "muestras_geometria": 21,
+    "objeto_cercano_segun_odom": "cilindro_01",
+    "holgura_final_segun_odom_m": 0.11290339443975757,
+    "error_mediano_scan_m": 0.01484490554276692,
+    "error_absoluto_p95_scan_m": 0.04690304926058153,
+    "pose_final_gazebo": [
+      0.19572642309882005,
+      0.23160178460955338,
+      1.8414705392409199
+    ]
+  },
+  {
+    "episodio": 5,
+    "resultado_gazebo": "meta",
+    "resultado_replay_gym": "meta",
+    "muestras_geometria": 48,
+    "objeto_cercano_segun_odom": "cilindro_01",
+    "holgura_final_segun_odom_m": 0.35648142886898065,
+    "error_mediano_scan_m": 0.0016876107624907433,
+    "error_absoluto_p95_scan_m": 0.09706020478828756,
+    "pose_final_gazebo": [
+      0.3698926143201577,
+      0.28739101884524887,
+      1.0599099988282366
+    ]
+  },
+  {
+    "episodio": 6,
+    "resultado_gazebo": "meta",
+    "resultado_replay_gym": "meta",
+    "muestras_geometria": 26,
+    "objeto_cercano_segun_odom": "cilindro_02",
+    "holgura_final_segun_odom_m": 0.3317970420217118,
+    "error_mediano_scan_m": -0.030497694887608992,
+    "error_absoluto_p95_scan_m": 0.05555915597309451,
+    "pose_final_gazebo": [
+      0.0061121567464295645,
+      0.039351808881846306,
+      -0.45304000104897313
+    ]
+  },
+  {
+    "episodio": 7,
+    "resultado_gazebo": "colision",
+    "resultado_replay_gym": "colision",
+    "muestras_geometria": 47,
+    "objeto_cercano_segun_odom": "cilindro_02",
+    "holgura_final_segun_odom_m": 0.032996188466097975,
+    "error_mediano_scan_m": 0.015566058280310657,
+    "error_absoluto_p95_scan_m": 0.08793374499863765,
+    "pose_final_gazebo": [
+      0.22103667760660706,
+      0.21053948917259652,
+      2.24540103996961
+    ]
+  },
+  {
+    "episodio": 8,
+    "resultado_gazebo": "meta",
+    "resultado_replay_gym": "meta",
+    "muestras_geometria": 35,
+    "objeto_cercano_segun_odom": "cilindro_02",
+    "holgura_final_segun_odom_m": 0.47694742718036626,
+    "error_mediano_scan_m": -0.0884732698589884,
+    "error_absoluto_p95_scan_m": 0.1944136026746023,
+    "pose_final_gazebo": [
+      -0.09110361389960109,
+      -0.25527465596100507,
+      -1.4540800014598194
+    ]
+  },
+  {
+    "episodio": 9,
+    "resultado_gazebo": "colision",
+    "resultado_replay_gym": "meta",
+    "muestras_geometria": 38,
+    "objeto_cercano_segun_odom": "pared",
+    "holgura_final_segun_odom_m": 0.32571359698954905,
+    "error_mediano_scan_m": -0.031138753938848546,
+    "error_absoluto_p95_scan_m": 0.1662933283812337,
+    "pose_final_gazebo": [
+      -0.11307886582199278,
+      0.674286403010451,
+      2.8550553075847436
+    ]
+  },
+  {
+    "episodio": 10,
+    "resultado_gazebo": "colision",
+    "resultado_replay_gym": "colision",
+    "muestras_geometria": 11,
+    "objeto_cercano_segun_odom": "pared",
+    "holgura_final_segun_odom_m": 0.20209121544912634,
+    "error_mediano_scan_m": -0.018841640350706318,
+    "error_absoluto_p95_scan_m": 0.06928696322943421,
+    "pose_final_gazebo": [
+      0.5300739168758863,
+      0.7979087845508737,
+      -1.30935999992997
+    ]
+  },
+  {
+    "episodio": 11,
+    "resultado_gazebo": "meta",
+    "resultado_replay_gym": "meta",
+    "muestras_geometria": 24,
+    "objeto_cercano_segun_odom": "cilindro_01",
+    "holgura_final_segun_odom_m": 0.2026699892501163,
+    "error_mediano_scan_m": 0.00023201820150897667,
+    "error_absoluto_p95_scan_m": 0.09402928455673207,
+    "pose_final_gazebo": [
+      0.19926806511164852,
+      0.3823638323624874,
+      0.9240798220249421
+    ]
+  },
+  {
+    "episodio": 12,
+    "resultado_gazebo": "colision",
+    "resultado_replay_gym": "meta",
+    "muestras_geometria": 42,
+    "objeto_cercano_segun_odom": "cilindro_02",
+    "holgura_final_segun_odom_m": 0.06138838975807061,
+    "error_mediano_scan_m": 0.06442698043840091,
+    "error_absoluto_p95_scan_m": 0.29187979981361567,
+    "pose_final_gazebo": [
+      0.08412104472999582,
+      0.06253545794986182,
+      1.6313842978074617
+    ]
+  },
+  {
+    "episodio": 13,
+    "resultado_gazebo": "meta",
+    "resultado_replay_gym": "meta",
+    "muestras_geometria": 49,
+    "objeto_cercano_segun_odom": "pared",
+    "holgura_final_segun_odom_m": 0.256904157837091,
+    "error_mediano_scan_m": 0.016084598092422492,
+    "error_absoluto_p95_scan_m": 0.1527647359692914,
+    "pose_final_gazebo": [
+      -0.1341890981524554,
+      -0.743095842162909,
+      -2.7653704487237523
+    ]
+  },
+  {
+    "episodio": 14,
+    "resultado_gazebo": "colision",
+    "resultado_replay_gym": "colision",
+    "muestras_geometria": 15,
+    "objeto_cercano_segun_odom": "cilindro_03",
+    "holgura_final_segun_odom_m": 0.07928054861973662,
+    "error_mediano_scan_m": -0.005943271673505335,
+    "error_absoluto_p95_scan_m": 0.033826853522113,
+    "pose_final_gazebo": [
+      -0.1596611046310612,
+      -0.32388536384746214,
+      0.34972999822051043
+    ]
+  },
+  {
+    "episodio": 15,
+    "resultado_gazebo": "meta",
+    "resultado_replay_gym": "meta",
+    "muestras_geometria": 38,
+    "objeto_cercano_segun_odom": "cilindro_03",
+    "holgura_final_segun_odom_m": 0.4124120025673621,
+    "error_mediano_scan_m": 0.025805502871281444,
+    "error_absoluto_p95_scan_m": 0.2289721159533713,
+    "pose_final_gazebo": [
+      -0.5353260391150021,
+      0.0692803926741683,
+      -1.976285307560815
+    ]
+  },
+  {
+    "episodio": 16,
+    "resultado_gazebo": "meta",
+    "resultado_replay_gym": "meta",
+    "muestras_geometria": 39,
+    "objeto_cercano_segun_odom": "pared",
+    "holgura_final_segun_odom_m": 0.44094758811879076,
+    "error_mediano_scan_m": -0.014493439592142804,
+    "error_absoluto_p95_scan_m": 0.20143549576609798,
+    "pose_final_gazebo": [
+      -0.15382136854988393,
+      0.5590524118812092,
+      1.8799250982836344
+    ]
+  },
+  {
+    "episodio": 17,
+    "resultado_gazebo": "colision",
+    "resultado_replay_gym": "meta",
+    "muestras_geometria": 54,
+    "objeto_cercano_segun_odom": "cilindro_02",
+    "holgura_final_segun_odom_m": 0.3807107317745246,
+    "error_mediano_scan_m": 0.0179900478069544,
+    "error_absoluto_p95_scan_m": 0.3622063681374055,
+    "pose_final_gazebo": [
+      0.3994927673859543,
+      0.554632636401573,
+      0.7761799999339555
+    ]
+  },
+  {
+    "episodio": 18,
+    "resultado_gazebo": "colision",
+    "resultado_replay_gym": "meta",
+    "muestras_geometria": 11,
+    "objeto_cercano_segun_odom": "pared",
+    "holgura_final_segun_odom_m": 0.20048515180967064,
+    "error_mediano_scan_m": -0.018365529632372313,
+    "error_absoluto_p95_scan_m": 0.07352492278277376,
+    "pose_final_gazebo": [
+      0.613352919248114,
+      -0.7995148481903294,
+      2.1561539958374385
+    ]
+  },
+  {
+    "episodio": 19,
+    "resultado_gazebo": "colision",
+    "resultado_replay_gym": "meta",
+    "muestras_geometria": 32,
+    "objeto_cercano_segun_odom": "cilindro_02",
+    "holgura_final_segun_odom_m": 0.06823344301811297,
+    "error_mediano_scan_m": -0.010682766503221641,
+    "error_absoluto_p95_scan_m": 0.17580972847797327,
+    "pose_final_gazebo": [
+      -0.11941546103812173,
+      0.28339845572609423,
+      1.245259998285782
+    ]
+  },
+  {
+    "episodio": 20,
+    "resultado_gazebo": "colision",
+    "resultado_replay_gym": "meta",
+    "muestras_geometria": 36,
+    "objeto_cercano_segun_odom": "cilindro_01",
+    "holgura_final_segun_odom_m": 0.23832376163135188,
+    "error_mediano_scan_m": 0.001440604375314708,
+    "error_absoluto_p95_scan_m": 0.12469819203291166,
+    "pose_final_gazebo": [
+      -0.06255862593591122,
+      0.31191439010855215,
+      1.3487000012565795
+    ]
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "secuencia": 1,
+    "nombre": "rangos_izquierda",
+    "acciones": [
+      0,
+      1,
+      2,
+      4,
+      3,
+      0
+    ],
+    "muestras": 61,
+    "ejecucion_id": "9362221b546d4d81a383b6d827653c9d",
+    "ultimo_tiempo_s": 4.343
+  },
+  {
+    "secuencia": 2,
+    "nombre": "rangos_derecha",
+    "acciones": [
+      0,
+      3,
+      4,
+      2,
+      1,
+      0
+    ],
+    "muestras": 66,
+    "ejecucion_id": "38e86d3b8e8a46df8efe43646c24cde9",
+    "ultimo_tiempo_s": 4.388
+  }
+]

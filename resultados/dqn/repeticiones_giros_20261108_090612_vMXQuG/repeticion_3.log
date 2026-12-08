@@ -1,0 +1,13 @@
+ROS_DOMAIN_ID=153 GZ_PARTITION=kairo_movimientos_371
+[INFO] [1794147165.139360742] [gestor_episodios]: Deteniendo Kairo y bloqueando el accionamiento
+[INFO] [1794147174.471459740] [gestor_episodios]: Episodio listo: /mnt/c/ProyectoKairo/resultados/dqn/repeticiones_giros_20261108_090612_vMXQuG/repeticion_3/cerrado_izquierda/escenario_actual.json
+{"ensayo": "cerrado_izquierda", "v_orden_m_s": 0.05, "w_orden_rad_s": 1.2, "duracion_orden_s": 3.0, "muestras": 42, "error_pos_final_m": 0.04346912234839787, "error_yaw_final_rad": -1.5059902242694287, "real_v_proyectada_m_s": 0.015069461453404624, "real_rapidez_trayectoria_m_s": 0.034125013312656785, "real_w_rad_s": 0.8214817708001421, "odom_w_rad_s": 1.2012895127987913, "odom_v_media_m_s": 0.05000000000240483}
+[INFO] [1794147182.320143366] [gestor_episodios]: Deteniendo Kairo y bloqueando el accionamiento
+[INFO] [1794147189.375364811] [gestor_episodios]: Episodio listo: /mnt/c/ProyectoKairo/resultados/dqn/repeticiones_giros_20261108_090612_vMXQuG/repeticion_3/cerrado_derecha/escenario_actual.json
+Traceback (most recent call last):
+  File "/mnt/c/ProyectoKairo/scripts/medir_movimientos.py", line 122, in <module>
+    main()
+    ~~~~^^
+  File "/mnt/c/ProyectoKairo/scripts/medir_movimientos.py", line 87, in main
+    raise RuntimeError(f'Muestras insuficientes en {name}')
+RuntimeError: Muestras insuficientes en cerrado_derecha

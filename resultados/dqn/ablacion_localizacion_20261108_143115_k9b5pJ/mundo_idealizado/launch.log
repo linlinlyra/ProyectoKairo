@@ -1,0 +1,85 @@
+[INFO] [launch]: All log files can be found below /home/lyralin/.ros/log/2026-11-08-14-36-03-825226-DESKTOP-7BR5VU3-714
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [gz-1]: process started with pid [745]
+[INFO] [parameter_bridge-2]: process started with pid [746]
+[INFO] [emulador_sensores-3]: process started with pid [747]
+[INFO] [estado-4]: process started with pid [748]
+[INFO] [monitor_episodios-5]: process started with pid [749]
+[INFO] [agente_dqn-6]: process started with pid [750]
+[parameter_bridge-2] [INFO] [1794166564.392056043] [kairo_bridge]: Creating ROS->GZ service bridge [/world/arena_2x2/control (ros_gz_interfaces/srv/ControlWorld -> /)]
+[parameter_bridge-2] [INFO] [1794166564.413100423] [kairo_bridge]: Creating ROS->GZ service bridge [/world/arena_2x2/set_pose/blocking (ros_gz_interfaces/srv/SetEntityPose -> /)]
+[parameter_bridge-2] [INFO] [1794166565.399602664] [kairo_bridge]: Creating GZ->ROS Bridge: [/scan (gz.msgs.LaserScan) -> /scan (sensor_msgs/msg/LaserScan)] (Lazy 0)
+[parameter_bridge-2] [INFO] [1794166565.407220739] [kairo_bridge]: Creating GZ->ROS Bridge: [/odom (gz.msgs.Odometry) -> /odom (nav_msgs/msg/Odometry)] (Lazy 0)
+[gz-1] [1;33mWarning [Utils.cc:132][0m [/sdf/model[@name="turtlebot3_burger"]/link[@name="base_scan"]/sensor[@name="hls_lfcd_lds"]/gz_frame_id:/mnt/c/ProyectoKairo/modelos/kairo_burger_wsl/model.sdf:L133]: XML Element[gz_frame_id], child of element[sensor], not defined in SDF. Copying[gz_frame_id] as children of [sensor].
+[parameter_bridge-2] [INFO] [1794166565.416374158] [kairo_bridge]: Creating ROS->GZ Bridge: [/cmd_vel (geometry_msgs/msg/Twist) -> /cmd_vel (gz.msgs.Twist)] (Lazy 0)
+[parameter_bridge-2] [INFO] [1794166565.420886922] [kairo_bridge]: Creating GZ->ROS Bridge: [/world/arena_2x2/clock (gz.msgs.Clock) -> /clock (rosgraph_msgs/msg/Clock)] (Lazy 0)
+[parameter_bridge-2] [INFO] [1794166565.426221250] [kairo_bridge]: Creating GZ->ROS Bridge: [/kairo/poses_mundo (gz.msgs.Pose_V) -> /kairo/poses_mundo (tf2_msgs/msg/TFMessage)] (Lazy 0)
+[parameter_bridge-2] [INFO] [1794166565.434271584] [kairo_bridge]: Creating ROS->GZ Bridge: [/model/Kairo/enable (std_msgs/msg/Bool) -> /model/Kairo/enable (gz.msgs.Boolean)] (Lazy 0)
+[monitor_episodios-5] [INFO] [1794166567.185841487] [monitor_episodios]: Monitor listo; esperando episodios en /mnt/c/ProyectoKairo/resultados/dqn/ablacion_localizacion_20261108_143115_k9b5pJ/mundo_idealizado/simulacion/escenario_actual.json
+[estado-4] [INFO] [1794166567.191045739] [estado_kairo]: Esperando escenario válido: [Errno 2] No such file or directory: '/mnt/c/ProyectoKairo/resultados/dqn/ablacion_localizacion_20261108_143115_k9b5pJ/mundo_idealizado/simulacion/escenario_actual.json'
+[monitor_episodios-5] [INFO] [1794166567.229564142] [monitor_episodios]: Esperando escenario válido: [Errno 2] No such file or directory: '/mnt/c/ProyectoKairo/resultados/dqn/ablacion_localizacion_20261108_143115_k9b5pJ/mundo_idealizado/simulacion/escenario_actual.json'
+[estado-4] [INFO] [1794166567.232395198] [estado_kairo]: Estado a 5 Hz; escenario: /mnt/c/ProyectoKairo/resultados/dqn/ablacion_localizacion_20261108_143115_k9b5pJ/mundo_idealizado/simulacion/escenario_actual.json
+[gz-1] [1;33mWarning [Utils.cc:132][0m [/sdf/model[@name="turtlebot3_burger"]/link[@name="base_scan"]/sensor[@name="hls_lfcd_lds"]/gz_frame_id:/mnt/c/ProyectoKairo/modelos/kairo_burger_wsl/model.sdf:L133]: XML Element[gz_frame_id], child of element[sensor], not defined in SDF. Copying[gz_frame_id] as children of [sensor].
+[emulador_sensores-3] [INFO] [1794166567.367366922] [emulador_sensores]: Cinco Range a 5 Hz; ángulos: +70, +35, 0, -35, -70 grados
+[agente_dqn-6] [INFO] [1794166567.368684350] [agente_dqn]: Política cargada: /mnt/c/ProyectoKairo/resultados/dqn/ablacion_localizacion_20261108_143115_k9b5pJ/mundo_idealizado/politica_evaluada.npz; episodio de entrenamiento 1000
+[parameter_bridge-2] [INFO] [1794166568.125130592] [kairo_bridge]: Passing message from ROS std_msgs/msg/Bool to Gazebo gz.msgs.Boolean (showing msg only once per type)
+[parameter_bridge-2] [INFO] [1794166568.125528006] [kairo_bridge]: Passing message from ROS geometry_msgs/msg/Twist to Gazebo gz.msgs.Twist (showing msg only once per type)
+[estado-4] [INFO] [1794166571.470920985] [estado_kairo]: Esperando escenario válido: Episodio en transición o con error
+[monitor_episodios-5] [INFO] [1794166574.133559152] [monitor_episodios]: Preparando evaluación: seed=4070, episodio=1, método=dqn
+[estado-4] [INFO] [1794166574.417348068] [estado_kairo]: Meta cargada: {'x': -0.115, 'y': -0.046}; origen odom: {'frame_id': 'odom', 'x': -0.7571478498179506, 'y': -0.652916524712217, 'yaw_rad': -0.5139800004043353}
+[estado-4] [INFO] [1794166574.481735565] [estado_kairo]: Esperando cinco rangos y odometría
+[estado-4] [INFO] [1794166574.709446819] [estado_kairo]: Publicando /estado_kairo: siete valores a 5 Hz
+[monitor_episodios-5] [INFO] [1794166574.725651253] [monitor_episodios]: Episodio activo: 300 pasos de 0,2 s desde sensores disponibles
+[monitor_episodios-5] [INFO] [1794166594.300320760] [monitor_episodios]: FIN: meta; resultado: /mnt/c/ProyectoKairo/resultados/dqn/ablacion_localizacion_20261108_143115_k9b5pJ/mundo_idealizado/simulacion/evaluaciones/dqn/1af181f5b98b4f9a9267a9c2832c482a/resultado.json
+[estado-4] [INFO] [1794166596.511703987] [estado_kairo]: Esperando escenario válido: Episodio en transición o con error
+[monitor_episodios-5] [INFO] [1794166599.493583346] [monitor_episodios]: Preparando evaluación: seed=4070, episodio=2, método=dqn
+[estado-4] [INFO] [1794166599.748177376] [estado_kairo]: Meta cargada: {'x': -0.064, 'y': 0.429}; origen odom: {'frame_id': 'odom', 'x': 0.9477312976890766, 'y': -0.7253035851433678, 'yaw_rad': 1.6080699995861951}
+[estado-4] [INFO] [1794166599.827021275] [estado_kairo]: Esperando cinco rangos y odometría
+[estado-4] [INFO] [1794166600.200186584] [estado_kairo]: Publicando /estado_kairo: siete valores a 5 Hz
+[monitor_episodios-5] [INFO] [1794166600.202462983] [monitor_episodios]: Episodio activo: 300 pasos de 0,2 s desde sensores disponibles
+[monitor_episodios-5] [INFO] [1794166629.564966055] [monitor_episodios]: FIN: meta; resultado: /mnt/c/ProyectoKairo/resultados/dqn/ablacion_localizacion_20261108_143115_k9b5pJ/mundo_idealizado/simulacion/evaluaciones/dqn/802e970a342c4675b9dedf4a7257f80b/resultado.json
+[estado-4] [INFO] [1794166632.121554564] [estado_kairo]: Esperando escenario válido: Episodio en transición o con error
+[monitor_episodios-5] [INFO] [1794166635.189348865] [monitor_episodios]: Preparando evaluación: seed=4070, episodio=3, método=dqn
+[estado-4] [INFO] [1794166635.410357870] [estado_kairo]: Meta cargada: {'x': 0.743, 'y': 0.789}; origen odom: {'frame_id': 'odom', 'x': -1.015826779901551, 'y': 1.9384026321979566, 'yaw_rad': -2.50445001018938}
+[estado-4] [INFO] [1794166635.484185255] [estado_kairo]: Esperando cinco rangos y odometría
+[monitor_episodios-5] [INFO] [1794166635.554565653] [monitor_episodios]: Episodio activo: 300 pasos de 0,2 s desde sensores disponibles
+[estado-4] [INFO] [1794166635.570772758] [estado_kairo]: Publicando /estado_kairo: siete valores a 5 Hz
+[monitor_episodios-5] [INFO] [1794166653.618043036] [monitor_episodios]: FIN: colision; resultado: /mnt/c/ProyectoKairo/resultados/dqn/ablacion_localizacion_20261108_143115_k9b5pJ/mundo_idealizado/simulacion/evaluaciones/dqn/f07d661d1d9b462489f4e1608a6e860c/resultado.json
+[WARNING] [launch]: user interrupted with ctrl-c (SIGINT)
+[parameter_bridge-2] [INFO] [1794166658.183324778] [rclcpp]: signal_handler(signum=2)
+[INFO] [agente_dqn-6]: sending signal 'SIGINT' to process[agente_dqn-6]
+[INFO] [monitor_episodios-5]: sending signal 'SIGINT' to process[monitor_episodios-5]
+[ERROR] [parameter_bridge-2]: process has died [pid 746, exit code -11, cmd '/opt/ros/lyrical/lib/ros_gz_bridge/parameter_bridge /world/arena_2x2/control@ros_gz_interfaces/srv/ControlWorld /world/arena_2x2/set_pose/blocking@ros_gz_interfaces/srv/SetEntityPose --ros-args -r __node:=kairo_bridge --params-file /tmp/launch_params_6o7gfz9k'].
+[INFO] [estado-4]: sending signal 'SIGINT' to process[estado-4]
+[INFO] [emulador_sensores-3]: sending signal 'SIGINT' to process[emulador_sensores-3]
+[INFO] [gz-1]: sending signal 'SIGINT' to process[gz-1]
+[agente_dqn-6] Traceback (most recent call last):
+[agente_dqn-6]   File "/home/lyralin/kairo_ws/install/kairo_control/lib/kairo_control/agente_dqn", line 33, in <module>
+[agente_dqn-6]     sys.exit(load_entry_point('kairo-control==0.1.0', 'console_scripts', 'agente_dqn')())
+[agente_dqn-6]              ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+[agente_dqn-6]   File "/mnt/c/ProyectoKairo/ros2_ws/src/kairo_control/kairo_control/agente_dqn.py", line 132, in main
+[agente_dqn-6]     node.close()
+[agente_dqn-6]     ~~~~~~~~~~^^
+[agente_dqn-6]   File "/mnt/c/ProyectoKairo/ros2_ws/src/kairo_control/kairo_control/agente_dqn.py", line 118, in close
+[agente_dqn-6]     time.sleep(.02)
+[agente_dqn-6]     ~~~~~~~~~~^^^^^
+[agente_dqn-6] KeyboardInterrupt
+[monitor_episodios-5] Traceback (most recent call last):
+[monitor_episodios-5]   File "/home/lyralin/kairo_ws/install/kairo_control/lib/kairo_control/monitor_episodios", line 33, in <module>
+[monitor_episodios-5]     sys.exit(load_entry_point('kairo-control==0.1.0', 'console_scripts', 'monitor_episodios')())
+[monitor_episodios-5]              ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+[monitor_episodios-5]   File "/mnt/c/ProyectoKairo/ros2_ws/src/kairo_control/kairo_control/monitor_episodios.py", line 403, in main
+[monitor_episodios-5]     node.destroy_node()
+[monitor_episodios-5]     ~~~~~~~~~~~~~~~~~^^
+[monitor_episodios-5]   File "/opt/ros/lyrical/lib/python3.14/site-packages/rclpy/node.py", line 2713, in destroy_node
+[monitor_episodios-5]     super().destroy_node()
+[monitor_episodios-5]     ~~~~~~~~~~~~~~~~~~~~^^
+[monitor_episodios-5]   File "/opt/ros/lyrical/lib/python3.14/site-packages/rclpy/node.py", line 2054, in destroy_node
+[monitor_episodios-5]     self.handle.destroy_when_not_in_use()
+[monitor_episodios-5]     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+[monitor_episodios-5] KeyboardInterrupt
+[ERROR] [estado-4]: process has died [pid 748, exit code -2, cmd '/home/lyralin/kairo_ws/install/kairo_control/lib/kairo_control/estado --ros-args --params-file /tmp/launch_params_j4qb9vom'].
+[ERROR] [emulador_sensores-3]: process has died [pid 747, exit code -2, cmd '/home/lyralin/kairo_ws/install/kairo_control/lib/kairo_control/emulador_sensores --ros-args --params-file /tmp/launch_params_k41u2ib2'].
+[ERROR] [agente_dqn-6]: process has died [pid 750, exit code -2, cmd '/home/lyralin/kairo_ws/install/kairo_control/lib/kairo_control/agente_dqn --ros-args --params-file /tmp/launch_params_sncsc8wv'].
+[ERROR] [monitor_episodios-5]: process has died [pid 749, exit code -2, cmd '/home/lyralin/kairo_ws/install/kairo_control/lib/kairo_control/monitor_episodios --ros-args --params-file /tmp/launch_params_03vhtu2m'].
+[INFO] [gz-1]: process has finished cleanly [pid 745]

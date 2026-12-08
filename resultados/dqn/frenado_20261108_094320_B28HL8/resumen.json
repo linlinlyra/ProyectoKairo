@@ -1,0 +1,13 @@
+[
+  {
+    "secuencia": 1,
+    "nombre": "frenado_derecha_2p0_extendido",
+    "acciones": [
+      -1,
+      -1
+    ],
+    "muestras": 79,
+    "ejecucion_id": "4b61cea7a83a40e8a1f20204429db228",
+    "ultimo_tiempo_s": 5.853000000000001
+  }
+]

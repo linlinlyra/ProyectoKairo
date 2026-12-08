@@ -1,0 +1,90 @@
+[
+  {
+    "secuencia": 1,
+    "nombre": "frenado_izquierda_0p8",
+    "acciones": [
+      -1,
+      -1
+    ],
+    "muestras": 33,
+    "ejecucion_id": "8a3efe2a6ae947d8a934815056c795dd",
+    "ultimo_tiempo_s": 2.7590000000000003
+  },
+  {
+    "secuencia": 2,
+    "nombre": "frenado_derecha_0p8",
+    "acciones": [
+      -1,
+      -1
+    ],
+    "muestras": 47,
+    "ejecucion_id": "0caad4c171be43deab2e9a4d955641bd",
+    "ultimo_tiempo_s": 2.7550000000000003
+  },
+  {
+    "secuencia": 3,
+    "nombre": "inversion_izquierda_0p8",
+    "acciones": [
+      -1,
+      -1
+    ],
+    "muestras": 42,
+    "ejecucion_id": "c9ccec5e8d954a4abc6320d890b1d991",
+    "ultimo_tiempo_s": 2.701
+  },
+  {
+    "secuencia": 4,
+    "nombre": "inversion_derecha_0p8",
+    "acciones": [
+      -1,
+      -1
+    ],
+    "muestras": 43,
+    "ejecucion_id": "9714785b49dd4a1b8603cb1959ba3282",
+    "ultimo_tiempo_s": 2.789
+  },
+  {
+    "secuencia": 5,
+    "nombre": "frenado_izquierda_2p0",
+    "acciones": [
+      -1,
+      -1
+    ],
+    "muestras": 48,
+    "ejecucion_id": "3f88f000857940d7b593f1944a0d4af5",
+    "ultimo_tiempo_s": 3.954
+  },
+  {
+    "secuencia": 6,
+    "nombre": "frenado_derecha_2p0",
+    "acciones": [
+      -1,
+      -1
+    ],
+    "muestras": 58,
+    "ejecucion_id": "6f7c333a73f7492481abb6eda37fd5e5",
+    "ultimo_tiempo_s": 3.9610000000000003
+  },
+  {
+    "secuencia": 7,
+    "nombre": "inversion_izquierda_2p0",
+    "acciones": [
+      -1,
+      -1
+    ],
+    "muestras": 54,
+    "ejecucion_id": "d311ae18f8ed4a339a201cd55dc49c48",
+    "ultimo_tiempo_s": 3.974
+  },
+  {
+    "secuencia": 8,
+    "nombre": "inversion_derecha_2p0",
+    "acciones": [
+      -1,
+      -1
+    ],
+    "muestras": 59,
+    "ejecucion_id": "e8050f4696c148a3a32caa59fd09e6e8",
+    "ultimo_tiempo_s": 3.991
+  }
+]

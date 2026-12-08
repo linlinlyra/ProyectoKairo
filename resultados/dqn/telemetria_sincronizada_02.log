@@ -1,0 +1,68 @@
+Starting >>> kairo_control
+Finished <<< kairo_control [3.22s]
+
+Summary: 1 package finished [3.67s]
+test_escenarios_con_separacion_y_camino (test_episodios.TestEpisodios.test_escenarios_con_separacion_y_camino) ... ok
+test_misma_semilla_independiente_del_orden (test_episodios.TestEpisodios.test_misma_semilla_independiente_del_orden) ... ok
+test_no_publicar_durante_reset (test_episodios.TestEpisodios.test_no_publicar_durante_reset) ... ok
+test_referencia_odom_no_cero_y_rotada (test_episodios.TestEpisodios.test_referencia_odom_no_cero_y_rotada) ... ok
+test_angulos_izquierda_derecha_y_cruce_pi (test_estado.TestEstado.test_angulos_izquierda_derecha_y_cruce_pi) ... ok
+test_configuracion_exige_marco_explicito (test_estado.TestEstado.test_configuracion_exige_marco_explicito) ... ok
+test_distancia_acotada (test_estado.TestEstado.test_distancia_acotada) ... ok
+test_entradas_invalidas (test_estado.TestEstado.test_entradas_invalidas) ... ok
+test_meta_alcanzada (test_estado.TestEstado.test_meta_alcanzada) ... ok
+test_normalizacion_y_meta_frontal (test_estado.TestEstado.test_normalizacion_y_meta_frontal) ... ok
+test_transformacion_rotada_no_solo_trasladada (test_estado.TestEstado.test_transformacion_rotada_no_solo_trasladada) ... ok
+test_colision_desde_centro_no_desde_lidar (test_monitor.TestMonitor.test_colision_desde_centro_no_desde_lidar) ... ok
+test_criterios_y_prioridad (test_monitor.TestMonitor.test_criterios_y_prioridad) ... ok
+test_descarta_invalidos_y_cobertura_incompleta (test_monitor.TestMonitor.test_descarta_invalidos_y_cobertura_incompleta) ... ok
+test_escaneo_completo_incluye_atras (test_monitor.TestMonitor.test_escaneo_completo_incluye_atras) ... ok
+test_meta_usa_pose_real_aunque_odom_indique_llegada (test_monitor.TestMonitor.test_meta_usa_pose_real_aunque_odom_indique_llegada) ... ok
+test_no_falsa_colision_por_medicion_trasera (test_monitor.TestMonitor.test_no_falsa_colision_por_medicion_trasera) ... ok
+test_pose_asincrona_no_interrumpe_episodio_con_datos_recientes (test_monitor.TestMonitor.test_pose_asincrona_no_interrumpe_episodio_con_datos_recientes) ... ok
+
+----------------------------------------------------------------------
+Ran 18 tests in 0.064s
+
+OK
+[INFO] [1794116002.833239795] [gestor_episodios]: Deteniendo Kairo y bloqueando el accionamiento
+[INFO] [1794116012.285191526] [gestor_episodios]: Episodio listo: /mnt/c/ProyectoKairo/resultados/dqn/telemetria_20261108_003318/simulacion/escenario_actual.json
+{
+  "resultado": "meta",
+  "pasos": 54,
+  "tiempo_simulado_s": 10.8,
+  "longitud_trayectoria_m": 1.384427204864974,
+  "decisiones_con_tiempo": 54,
+  "tiempo_decision_medio_ms": 0.9051347777813135
+}
+{
+  "registros_por_tipo": {
+    "mundo": 1485,
+    "odom": 628,
+    "scan": 63,
+    "estado": 58,
+    "decision": 54
+  },
+  "decisiones": 54,
+  "decisiones_emparejadas": 54,
+  "edad_observacion_s": {
+    "n": 54,
+    "media": 0.014555555555555556,
+    "p95": 0.023000000000000003,
+    "max": 0.044000000000000004
+  },
+  "error_odom_pos_m": {
+    "n": 45,
+    "media": 0.09194607140629059,
+    "p95": 0.14137330134245518,
+    "max": 0.14842069228042606
+  },
+  "error_absoluto_scan_pose_real_m": {
+    "n": 49,
+    "media": 0.006668132502002926,
+    "p95": 0.03946869530931106,
+    "max": 0.044396842170012996
+  },
+  "alcance": "Un episodio diagn\u00f3stico; no mide tasa de \u00e9xito. Pose real solo para an\u00e1lisis."
+}
+Telemetría: /mnt/c/ProyectoKairo/resultados/dqn/telemetria_20261108_003318

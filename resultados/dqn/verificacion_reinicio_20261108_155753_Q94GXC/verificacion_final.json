@@ -1,0 +1,10 @@
+{
+  "auditoria_completa": true,
+  "ensayos_con_uuid_distintos": 6,
+  "politica_sin_cambios": true,
+  "modelo_sin_cambios": true,
+  "mundo_sin_cambios": true,
+  "gestor_sin_cambios": true,
+  "pruebas_auditor": 3,
+  "limite_desplazamiento_residual_observado_mm": 0.566093297578556
+}
